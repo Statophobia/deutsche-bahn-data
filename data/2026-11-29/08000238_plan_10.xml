@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+<timetable station="Lüneburg">
+	<s id="-5725591264430913064-2611290838-5">
+		<tl t="p" o="R1" c="Bus" n="6264"/>
+		<ar pt="2611291009" pp="" l="RE3" fb="Bus RE3" ppth="Suderburg|Uelzen|Bad Bevensen|Bienenbüttel"/>
+	</s>
+	<s id="-3774090889214962418-2611290921-4">
+		<tl t="p" o="R1" c="Bus" n="6864"/>
+		<ar pt="2611291025" pp="" l="RE3" fb="Bus RE3" ppth="Uelzen|Bad Bevensen|Bienenbüttel"/>
+	</s>
+	<s id="-3680388747366275612-2611290933-10">
+		<tl f="D" t="p" o="R1" c="ME" n="81617"/>
+		<ar pt="2611291024" pp="6" l="RB31" fb="RB31" ppth="Hamburg Hbf|Hamburg-Harburg|Meckelfeld|Maschen|Stelle|Ashausen|Winsen(Luhe)|Radbruch|Bardowick"/>
+	</s>
+	<s id="1806345709137596150-2611290941-4">
+		<tl t="p" o="R1" c="Bus" n="6964"/>
+		<ar pt="2611291046" pp="" l="RE3" fb="Bus RE3" ppth="Uelzen|Bad Bevensen|Bienenbüttel"/>
+	</s>
+	<s id="1876309663323207714-2611290951-5">
+		<tl f="D" t="p" o="X1" c="erx" n="21111"/>
+		<ar pt="2611291017" pp="5" l="RE83" fb="RE83" ppth="Büchen|Lauenburg(Elbe)|Echem|Adendorf"/>
+	</s>
+	<s id="-8139104405209524471-2611291004-1">
+		<tl t="p" o="R1" c="Bus" n="6715"/>
+		<dp pt="2611291004" pp="" l="RE3" fb="Bus RE3" ppth="Bienenbüttel|Bad Bevensen|Uelzen"/>
+	</s>
+	<s id="6164456632979514367-2611291029-2">
+		<tl t="p" o="R1" c="Bus" n="6317"/>
+		<ar pt="2611291054" pp="" l="RE3" fb="Bus RE3" ppth="Winsen(Luhe)"/>
+		<dp pt="2611291055" pp="" l="RE3" fb="Bus RE3" ppth="Uelzen|Suderburg"/>
+	</s>
+	<s id="-1494893474156392079-2611291034-1">
+		<tl f="D" t="p" o="R1" c="ME" n="81616"/>
+		<dp pt="2611291034" pp="6" l="RB31" fb="RB31" ppth="Bardowick|Radbruch|Winsen(Luhe)|Ashausen|Stelle|Maschen|Meckelfeld|Hamburg-Harburg|Hamburg Hbf"/>
+	</s>
+	<s id="4977599368391812810-2611291034-1">
+		<tl t="p" o="R1" c="Bus" n="7117"/>
+		<dp pt="2611291034" pp="" l="RB31" fb="Bus RB31" ppth="Bienenbüttel|Bad Bevensen|Uelzen|Suderburg"/>
+	</s>
+	<s id="-1759452677565316283-2611291044-1">
+		<tl f="D" t="p" o="X1" c="erx" n="21114"/>
+		<dp pt="2611291044" pp="5" l="RE83" fb="RE83" ppth="Adendorf|Echem|Lauenburg(Elbe)|Büchen"/>
+	</s>
+	<s id="-2980949694549565476-2611291044-1">
+		<tl t="p" o="R1" c="Bus" n="6117"/>
+		<dp pt="2611291044" pp="" l="RE3" fb="Bus RE3" ppth="Bienenbüttel|Bad Bevensen|Uelzen"/>
+	</s>
+</timetable>
