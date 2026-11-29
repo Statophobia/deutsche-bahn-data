@@ -1,0 +1,153 @@
+<?xml version="1.0" ?>
+<timetable station="Hamburg Hbf">
+	<s id="791009188262532597-2611291214-11">
+		<tl t="p" o="FLX10" c="FLX" n="1242"/>
+		<ar pt="2611292021" pp="8" l="10" fb="FLX 1242" ppth="Stuttgart Hbf|Heidelberg Hbf|Darmstadt Hbf|Frankfurt(Main)Süd|Fulda|Erfurt Hbf|Halle(Saale)Hbf|Berlin Südkreuz|Berlin Hbf|Berlin-Spandau"/>
+	</s>
+	<s id="4628797216718709444-2611291312-15">
+		<tl f="F" t="p" o="80" c="ICE" n="706"/>
+		<ar pt="2611292010" pp="5" fb="ICE 706" ppth="München Hbf|München-Pasing|Augsburg Hbf|Donauwörth|Nürnberg Hbf|Bamberg|Erfurt Hbf|Halle(Saale)Hbf|Berlin Südkreuz|Berlin Hbf|Berlin-Spandau|Wittenberge|Ludwigslust|Büchen"/>
+		<dp pt="2611292014" pp="5" fb="ICE 706" hi="1" ppth="Hamburg-Altona"/>
+	</s>
+	<s id="-1261071308251314263-2611291353-9">
+		<tl f="F" t="p" o="80" c="ICE" n="786"/>
+		<ar pt="2611292020" pp="11" fb="ICE 786" ppth="München Hbf|Augsburg Hbf|Würzburg Hbf|Fulda|Kassel-Wilhelmshöhe|Göttingen|Hannover Hbf|Hamburg-Harburg"/>
+	</s>
+	<s id="-1302275594339840200-2611291503-8">
+		<tl f="F" t="p" o="80" c="ICE" n="576"/>
+		<ar pt="2611292045" pp="12" fb="ICE 576" ppth="Stuttgart Hbf|Heidelberg Hbf|Frankfurt(Main)Süd|Hanau Hbf|Kassel-Wilhelmshöhe|Göttingen|Hannover Hbf"/>
+	</s>
+	<s id="-4651091680957662997-2611291808-19">
+		<tl f="N" t="p" o="800155" c="RE" n="4316"/>
+		<ar pt="2611292038" pp="7A-D" l="RE1" fb="RE1" ppth="Rostock Hbf|Schwaan|Bützow|Blankenberg(Meckl)|Ventschow|Bad Kleinen|Schwerin Hbf|Schwerin Mitte|Schwerin Süd|Hagenow Land|Pritzier|Brahlstorf|Boizenburg(Elbe)|Schwanheide|Büchen|Müssen|Schwarzenbek|Hamburg-Bergedorf"/>
+	</s>
+	<s id="8552297428684472340-2611291817-12">
+		<tl f="N" t="p" o="800201" c="RE" n="11183"/>
+		<ar pt="2611292022" pp="7G-I" l="RE7" fb="RE7" ppth="Flensburg|Tarp|Jübek|Schleswig|Owschlag|Rendsburg|Nortorf|Neumünster|Elmshorn|Pinneberg|Hamburg Dammtor"/>
+	</s>
+	<s id="616463185832256372-2611291834-10">
+		<tl f="N" t="p" o="800292" c="RE" n="11431"/>
+		<ar pt="2611292000" pp="6A-C" l="RE8" fb="RE8" ppth="Lübeck-Travemünde Strand|Lübeck-Travemünde Hafen|Lübeck-Travem. Skandinavienkai|Lübeck-Kücknitz|Lübeck-Dänischburg IKEA|Lübeck Hbf|Lübeck-Moisling|Reinfeld(Holst)|Bad Oldesloe"/>
+	</s>
+	<s id="2782537299653430460-2611291857-15">
+		<tl f="D" t="p" o="R1" c="ME" n="81934"/>
+		<ar pt="2611292025" pp="13A-C" l="RB41" fb="RB41" ppth="Bremen Hbf|Bremen-Oberneuland|Sagehorn|Ottersberg(Han)|Sottrum|Rotenburg(Wümme)|Scheeßel|Lauenbrück|Tostedt|Sprötze|Buchholz(Nordheide)|Klecken|Hittfeld|Hamburg-Harburg"/>
+	</s>
+	<s id="-1776648406059141505-2611291902-11">
+		<tl f="D" t="p" o="O0" c="NBE" n="75531"/>
+		<ar pt="2611292001" pp="13D-F" l="RB61" fb="RB61" ppth="Itzehoe|Kremperheide|Krempe|Glückstadt|Herzhorn|Elmshorn|Tornesch|Prisdorf|Pinneberg|Hamburg Dammtor"/>
+	</s>
+	<s id="-2491225657618914529-2611291905-9">
+		<tl f="N" t="p" o="800201" c="RE" n="11283"/>
+		<ar pt="2611292022" pp="7G-I" l="RE7" fb="RE7" ppth="Kiel Hbf|Flintbek|Bordesholm|Einfeld|Neumünster|Elmshorn|Pinneberg|Hamburg Dammtor"/>
+	</s>
+	<s id="-6335441146611643039-2611291909-13">
+		<tl f="N" t="p" o="RSUE" c="RE" n="14528"/>
+		<ar pt="2611292056" pp="12A-B" l="RE5" fb="RE5" ppth="Cuxhaven|Otterndorf|Cadenberge|Wingst|Hemmoor|Hechthausen|Himmelpforten|Hammah|Stade|Horneburg|Buxtehude|Hamburg-Harburg"/>
+	</s>
+	<s id="-522331923690773253-2611291931-4">
+		<tl f="D" t="p" o="R1" c="ME" n="82134"/>
+		<ar pt="2611292005" pp="13A-C" l="RE3" fb="RE3" ppth="Lüneburg|Winsen(Luhe)|Hamburg-Harburg"/>
+	</s>
+	<s id="-657578417068350480-2611291933-6">
+		<tl f="D" t="p" o="R1" c="ME" n="82036"/>
+		<ar pt="2611292045" pp="13A-C" l="RE4" fb="RE4" ppth="Bremen Hbf|Rotenburg(Wümme)|Tostedt|Buchholz(Nordheide)|Hamburg-Harburg"/>
+	</s>
+	<s id="-8977158693366199082-2611291934-10">
+		<tl f="D" t="p" o="R1" c="ME" n="81634"/>
+		<ar pt="2611292020" pp="13D-F" l="RB31" fb="RB31" ppth="Lüneburg|Bardowick|Radbruch|Winsen(Luhe)|Ashausen|Stelle|Maschen|Meckelfeld|Hamburg-Harburg"/>
+	</s>
+	<s id="1653769359355988939-2611291937-8">
+		<tl f="N" t="p" o="800201" c="RE" n="11233"/>
+		<ar pt="2611292051" pp="7G-I" l="RE70" fb="RE70" ppth="Kiel Hbf|Bordesholm|Neumünster|Brokstedt|Wrist|Elmshorn|Hamburg Dammtor"/>
+	</s>
+	<s id="-4721324655961804637-2611291953-9">
+		<tl f="D" t="p" o="O0" c="NBE" n="81889"/>
+		<ar pt="2611292041" pp="13D-F" l="RB71" fb="RB71" ppth="Wrist|Dauenhof|Horst(Holst)|Elmshorn|Tornesch|Prisdorf|Pinneberg|Hamburg Dammtor"/>
+	</s>
+	<s id="6992012378128167215-2611291954-3">
+		<tl t="p" o="81" c="NJ" n="40491"/>
+		<ar pt="2611292006" pp="14" fb="NJ 40491" hi="1" ppth="Hamburg-Altona|Hamburg Dammtor"/>
+		<dp pt="2611292009" pp="14" fb="NJ 40491" ppth="Hamburg-Harburg|Hannover Hbf|Göttingen|Kassel-Wilhelmshöhe|Würzburg Hbf|Treuchtlingen|Augsburg Hbf|München Hbf|Rosenheim|Kufstein|Wörgl Hbf|Jenbach|Innsbruck Hbf"/>
+		<tra t="v" id="3897643542215039685" ref-from="-8018116824080471880-2611291954" s="a" o="p"/>
+	</s>
+	<s id="-8018116824080471880-2611291954-3">
+		<tl t="p" o="81" c="NJ" n="493"/>
+		<ar pt="2611292006" pp="14" fb="NJ 493" hi="1" wings="6992012378128167215-2611291954" ppth="Hamburg-Altona|Hamburg Dammtor"/>
+		<dp pt="2611292009" pp="14" fb="NJ 493" wings="6992012378128167215-2611291954" ppth="Hamburg-Harburg|Hannover Hbf|Göttingen|Kassel-Wilhelmshöhe|Würzburg Hbf|Treuchtlingen|München Ost|Salzburg Hbf|Linz/Donau Hbf|St.Pölten Hbf|Wien Meidling|Wien Hbf"/>
+		<tra t="v" id="3897643542215039685" ref-to="6992012378128167215-2611291954" s="a" o="p"/>
+	</s>
+	<s id="5351133746540780755-2611291955-2">
+		<tl f="F" t="p" o="80" c="ICE" n="79"/>
+		<ar pt="2611292000" pp="14" fb="ICE 79" hi="1" ppth="Hamburg Dammtor"/>
+		<dp pt="2611292002" pp="14" fb="ICE 79" ppth="Hannover Hbf|Göttingen|Kassel-Wilhelmshöhe|Frankfurt(Main)West|Frankfurt(M) Flughafen Fernbf|Mainz Hbf|Wiesbaden Hbf"/>
+	</s>
+	<s id="-6352239150255692734-2611292006-1">
+		<tl f="N" t="p" o="800292" c="RE" n="11432"/>
+		<dp pt="2611292006" pp="6A-C" l="RE8" fb="RE8" ppth="Bad Oldesloe|Reinfeld(Holst)|Lübeck-Moisling|Lübeck Hbf|Lübeck-Dänischburg IKEA|Lübeck-Kücknitz|Lübeck-Travem. Skandinavienkai|Lübeck-Travemünde Hafen|Lübeck-Travemünde Strand"/>
+	</s>
+	<s id="-5785915219462748985-2611292006-1">
+		<tl f="N" t="p" o="RSUE" c="RE" n="14533"/>
+		<dp pt="2611292006" pp="12A-B" l="RE5" fb="RE5" ppth="Hamburg-Harburg|Buxtehude|Horneburg|Stade|Hammah|Himmelpforten|Hechthausen|Hemmoor|Wingst|Cadenberge|Otterndorf|Cuxhaven"/>
+	</s>
+	<s id="1579406976060350111-2611292008-1">
+		<tl f="N" t="p" o="800201" c="RE" n="11232"/>
+		<dp pt="2611292008" pp="7G-I" l="RE70" fb="RE70" ppth="Hamburg Dammtor|Elmshorn|Wrist|Brokstedt|Neumünster|Bordesholm|Kiel Hbf"/>
+	</s>
+	<s id="8159872212412719965-2611292012-1">
+		<tl f="N" t="p" o="800293" c="RB" n="11382"/>
+		<dp pt="2611292012" pp="6D-F" l="RB81" fb="RB81" ppth="Hamburg-Tonndorf|Hamburg-Rahlstedt|Ahrensburg|Ahrensburg-Gartenholz|Bargteheide"/>
+	</s>
+	<s id="1742705930140947893-2611292015-1">
+		<tl f="D" t="p" o="R1" c="ME" n="82037"/>
+		<dp pt="2611292015" pp="13A-C" l="RE4" fb="RE4" ppth="Hamburg-Harburg|Buchholz(Nordheide)|Tostedt|Rotenburg(Wümme)|Bremen Hbf"/>
+	</s>
+	<s id="-1594939601719293815-2611292016-6">
+		<tl f="N" t="p" o="800293" c="RB" n="11383"/>
+		<ar pt="2611292050" pp="6D-F" l="RB81" fb="RB81" ppth="Bargteheide|Ahrensburg-Gartenholz|Ahrensburg|Hamburg-Rahlstedt|Hamburg-Tonndorf"/>
+	</s>
+	<s id="-277829275892688360-2611292017-1">
+		<tl f="D" t="p" o="O0" c="NBE" n="81892"/>
+		<dp pt="2611292017" pp="13D-F" l="RB71" fb="RB71" ppth="Hamburg Dammtor|Pinneberg|Prisdorf|Tornesch|Elmshorn|Horst(Holst)|Dauenhof|Wrist"/>
+	</s>
+	<s id="3499338043235512572-2611292018-3">
+		<tl f="F" t="p" o="80" c="ICE" n="609"/>
+		<ar pt="2611292031" pp="8A-F" fb="ICE 609" hi="1" ppth="Hamburg-Altona|Hamburg Dammtor"/>
+		<dp pt="2611292034" pp="8A-F" fb="ICE 609" ppth="Berlin-Spandau|Berlin Hbf|Berlin Südkreuz|Lutherstadt Wittenberg Hbf|Bitterfeld|Leipzig Hbf"/>
+	</s>
+	<s id="-7467786998768101850-2611292022-1">
+		<tl f="N" t="p" o="800155" c="RE" n="3973"/>
+		<dp pt="2611292022" pp="7A-D" l="RE1" fb="RE1" ppth="Hamburg-Bergedorf|Schwarzenbek|Müssen|Büchen|Schwanheide|Boizenburg(Elbe)|Brahlstorf|Pritzier|Hagenow Land|Holthusen|Schwerin Süd|Schwerin Mitte|Schwerin Hbf"/>
+	</s>
+	<s id="-4463983841688751065-2611292026-3">
+		<tl f="F" t="p" o="80" c="ICE" n="209"/>
+		<ar pt="2611292038" pp="14" fb="ICE 209" hi="1" ppth="Hamburg-Altona|Hamburg Dammtor"/>
+		<dp pt="2611292045" pp="14" fb="ICE 209" ppth="Hamburg-Harburg|Bremen Hbf|Diepholz|Osnabrück Hbf|Münster(Westf)Hbf|Dortmund Hbf|Düsseldorf Hbf|Köln Hbf"/>
+	</s>
+	<s id="2351802209419071159-2611292033-1">
+		<tl f="D" t="p" o="R1" c="ME" n="81639"/>
+		<dp pt="2611292033" pp="13A-C" l="RB31" fb="RB31" ppth="Hamburg-Harburg|Stelle|Ashausen|Winsen(Luhe)|Radbruch|Bardowick|Lüneburg"/>
+	</s>
+	<s id="-3784319680478025746-2611292036-1">
+		<tl f="D" t="p" o="R1" c="ME" n="81939"/>
+		<dp pt="2611292036" pp="13D-F" l="RB41" fb="RB41" ppth="Hamburg-Harburg|Hittfeld|Klecken|Buchholz(Nordheide)|Sprötze|Tostedt|Lauenbrück|Scheeßel|Rotenburg(Wümme)|Sottrum|Ottersberg(Han)|Sagehorn|Bremen-Oberneuland|Bremen Hbf"/>
+	</s>
+	<s id="1434854366317726159-2611292039-1">
+		<tl f="N" t="p" o="800201" c="RE" n="11282"/>
+		<dp pt="2611292039" pp="7G-I" l="RE7" fb="RE7" ppth="Hamburg Dammtor|Elmshorn|Neumünster|Einfeld|Bordesholm|Flintbek|Kiel Hbf"/>
+		<tra t="v" id="-1211176124067537876" ref-from="-1545033894847673963-2611292039" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-1545033894847673963-2611292039-1">
+		<tl f="N" t="p" o="800201" c="RE" n="11182"/>
+		<dp pt="2611292039" pp="7G-I" l="RE7" fb="RE7" wings="1434854366317726159-2611292039" ppth="Hamburg Dammtor|Elmshorn|Neumünster|Nortorf|Rendsburg|Owschlag|Schleswig|Jübek|Tarp|Flensburg"/>
+		<tra t="v" id="-1211176124067537876" ref-to="1434854366317726159-2611292039" s="a" o="p" jt="j"/>
+	</s>
+	<s id="-4001714976117990774-2611292056-1">
+		<tl f="D" t="p" o="R1" c="ME" n="82139"/>
+		<dp pt="2611292056" pp="13A-C" l="RE3" fb="RE3" ppth="Hamburg-Harburg|Winsen(Luhe)|Lüneburg"/>
+	</s>
+	<s id="-6054034097011748496-2611292056-1">
+		<tl f="D" t="p" o="O0" c="NBE" n="75534"/>
+		<dp pt="2611292056" pp="13D-F" l="RB61" fb="RB61" ppth="Hamburg Dammtor|Pinneberg|Prisdorf|Tornesch|Elmshorn|Herzhorn|Glückstadt|Krempe|Kremperheide|Itzehoe"/>
+	</s>
+</timetable>
