@@ -1,0 +1,69 @@
+<?xml version="1.0" ?>
+<timetable station="Erfurt Hbf">
+	<s id="8176182407586879684-2611281818-9">
+		<tl f="F" t="p" o="80" c="ICE" n="607"/>
+		<ar pt="2611282349" pp="1" fb="ICE 607" ppth="Hamburg-Altona|Hamburg Dammtor|Hamburg Hbf|Berlin-Spandau|Berlin Hbf|Berlin Südkreuz|Bitterfeld|Leipzig Hbf"/>
+	</s>
+	<s id="-8970221616640311918-2611282026-8">
+		<tl f="F" t="p" o="80" c="ICE" n="1659"/>
+		<ar pt="2611282341" pp="2" fb="ICE 1659" ppth="Wiesbaden Hbf|Frankfurt(M) Flughafen Fernbf|Hanau Hbf|Fulda|Bad Hersfeld|Eisenach Hbf|Gotha"/>
+		<dp pt="2611282349" pp="2" fb="ICE 1659" ppth="Leipzig Hbf"/>
+	</s>
+	<s id="4650056246084225547-2611282037-4">
+		<tl f="F" t="p" o="80" c="ICE" n="1107"/>
+		<ar pt="2611282306" pp="1" fb="ICE 1107" ppth="Berlin Hbf|Berlin Südkreuz|Halle(Saale)Hbf"/>
+		<dp pt="2611282308" pp="1" fb="ICE 1107" ppth="Nürnberg Hbf|Ingolstadt Hbf|München Hbf"/>
+	</s>
+	<s id="7737458053709165638-2611282109-9">
+		<tl f="N" t="p" o="8004NT" c="RE" n="3671"/>
+		<ar pt="2611282249" pp="10" l="RE1" fb="RE1" ppth="Göttingen|Heilbad Heiligenstadt|Leinefelde|Silberhausen|Mühlhausen(Thür)|Bad Langensalza|Gotha|Neudietendorf"/>
+		<dp pt="2611282301" pp="10" l="RE1" fb="RE1" ppth="Weimar|Jena West|Jena-Göschwitz|Stadtroda|Hermsdorf-Klosterlausnitz|Gera Hbf"/>
+	</s>
+	<s id="-7363861252398759561-2611282118-6">
+		<tl f="F" t="p" o="80" c="ICE" n="699"/>
+		<ar pt="2611282354" pp="1" fb="ICE 699" ppth="Berlin Gesundbrunnen|Berlin Hbf|Berlin Südkreuz|Bitterfeld|Halle(Saale)Hbf"/>
+		<dp pt="2611282356" pp="1" fb="ICE 699" ppth="Eisenach Hbf|Hanau Hbf|Frankfurt(Main)Süd|Mannheim Hbf|Heidelberg Hbf|Stuttgart Hbf|Ulm Hbf|Günzburg|Augsburg Hbf|München-Pasing|München Hbf"/>
+	</s>
+	<s id="-5782092146198109315-2611282218-12">
+		<tl f="D" t="p" o="AMRB" c="ABR" n="74641"/>
+		<ar pt="2611282303" pp="8a" l="RB20" fb="RB20" ppth="Eisenach Hbf|Wutha|Schönau(Hörsel)|Sättelstädt|Mechterstädt|Fröttstädt|Gotha|Seebergen|Wandersleben|Neudietendorf|Erfurt-Bischleben"/>
+		<dp pt="2611282309" pp="8a" l="RB20" fb="RB20" ppth="Vieselbach|Hopfgarten(Weimar)|Weimar|Oßmannstedt|Apolda|Niedertrebra|Bad Sulza|Großheringen|Bad Kösen|Naumburg(Saale)Hbf"/>
+	</s>
+	<s id="6847054538410556457-2611282220-14">
+		<tl f="D" t="p" o="SB" c="STB" n="81224"/>
+		<ar pt="2611282316" pp="7" l="RB46" fb="RB46" ppth="Ilmenau|Ilmenau Pörlitzer Höhe|Ilmenau-Roda|Elgersburg|Geraberg|Martinroda|Plaue(Thür)|Arnstadt Süd|Arnstadt Hbf|Haarhausen|Sülzenbrücken|Neudietendorf|Erfurt-Bischleben"/>
+	</s>
+	<s id="-4710756551176140951-2611282224-10">
+		<tl f="D" t="p" o="EB" c="EB" n="81010"/>
+		<ar pt="2611282321" pp="6" l="RB23" fb="RB23" ppth="Saalfeld(Saale)|Bad Blankenburg(Thüringerw)|Rottenbach|Paulinzella|Stadtilm|Niederwillingen|Marlishausen|Arnstadt Hbf|Neudietendorf"/>
+	</s>
+	<s id="7687563253059560597-2611282226-9">
+		<tl f="N" t="p" o="800487" c="RB" n="94767"/>
+		<ar pt="2611282305" pp="4" l="RE56" fb="RE56" ppth="Greußen|Gangloffsömmern|Straußfurt|Ringleben-Gebesee|Walschleben|Kühnhausen|Erfurt-Gispersleben|Erfurt Nord"/>
+	</s>
+	<s id="8462780363479994680-2611282235-8">
+		<tl f="N" t="p" o="RSMD" c="RE" n="52979"/>
+		<ar pt="2611282323" pp="8" l="RE10" fb="RE10" ppth="Artern|Heldrungen|Griefstedt|Leubingen|Sömmerda|Großrudestedt|Stotternheim"/>
+	</s>
+	<s id="-869763936551206278-2611282307-11">
+		<tl f="D" t="p" o="AMRB" c="ABR" n="74650"/>
+		<ar pt="2611282358" pp="8a" l="RB20" fb="RB20" ppth="Naumburg(Saale)Hbf|Bad Kösen|Großheringen|Bad Sulza|Niedertrebra|Apolda|Oßmannstedt|Weimar|Hopfgarten(Weimar)|Vieselbach"/>
+		<dp pt="2611290007" pp="8a" l="RB20" fb="RB20" ppth="Erfurt-Bischleben|Neudietendorf|Wandersleben|Seebergen|Gotha|Fröttstädt|Mechterstädt|Sättelstädt|Schönau(Hörsel)|Wutha|Eisenach Hbf"/>
+	</s>
+	<s id="5898079573052479431-2611282310-1">
+		<tl f="D" t="p" o="AMRB" c="ABR" n="74648"/>
+		<dp pt="2611282310" pp="3" l="RB20" fb="RB20" ppth="Erfurt-Bischleben|Neudietendorf|Wandersleben|Seebergen|Gotha|Fröttstädt|Mechterstädt|Sättelstädt|Schönau(Hörsel)|Wutha|Eisenach Hbf"/>
+	</s>
+	<s id="-5408815196237158981-2611282321-5">
+		<tl f="D" t="p" o="AMRB" c="ABR" n="74596"/>
+		<ar pt="2611282341" pp="8" l="RB59" fb="RB59" ppth="Sömmerda|Großrudestedt|Stotternheim|Erfurt Ost"/>
+	</s>
+	<s id="989045347699508941-2611282326-1">
+		<tl f="D" t="p" o="EB" c="EB" n="81009"/>
+		<dp pt="2611282326" pp="6" l="RB23" fb="RB23" ppth="Erfurt-Bischleben|Neudietendorf|Sülzenbrücken|Haarhausen|Arnstadt Hbf|Marlishausen|Niederwillingen|Stadtilm|Singen(Thür)|Paulinzella|Rottenbach|Bad Blankenburg(Thüringerw)|Saalfeld(Saale)"/>
+	</s>
+	<s id="-1376223937325046932-2611282349-1">
+		<tl f="D" t="p" o="AMRB" c="ABR" n="74579"/>
+		<dp pt="2611282349" pp="8" l="RB59" fb="RB59" ppth="Erfurt Ost|Stotternheim|Großrudestedt|Sömmerda|Leubingen|Griefstedt|Etzleben|Heldrungen|Bretleben|Reinsdorf(Artern)|Artern"/>
+	</s>
+</timetable>

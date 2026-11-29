@@ -1,0 +1,34 @@
+<?xml version="1.0" ?>
+<timetable station="Neumünster">
+	<s id="4429131433570418178-2611282208-6">
+		<tl f="N" t="p" o="800201" c="RE" n="11236"/>
+		<ar pt="2611282302" pp="3" l="RE70" fb="RE70" ppth="Hamburg Hbf|Hamburg Dammtor|Elmshorn|Wrist|Brokstedt"/>
+		<dp pt="2611282303" pp="3" l="RE70" fb="RE70" ppth="Bordesholm|Kiel Hbf"/>
+	</s>
+	<s id="-1430004201816885707-2611282239-5">
+		<tl f="N" t="p" o="800201" c="RE" n="11286"/>
+		<ar pt="2611282328" pp="3" l="RE7" fb="RE7" ppth="Hamburg Hbf|Hamburg Dammtor|Pinneberg|Elmshorn"/>
+		<dp pt="2611282336" pp="3" l="RE7" fb="RE7" ppth="Einfeld|Bordesholm|Flintbek|Kiel Hbf"/>
+	</s>
+	<s id="4965729376704363099-2611282242-12">
+		<tl f="D" t="p" o="A0" c="AKN" n="82469"/>
+		<ar pt="2611282323" pp="1" l="A2" fb="A2" ppth="Kaltenkirchen(Holst)|Holstentherme|Dodenhof|Nützen|Lentföhrden|Bad Bramstedt Kurhaus|Bad Bramstedt|Wiemersdorf|Großenaspe|Boostedt|Neumünster Süd AKN"/>
+	</s>
+	<s id="3339547988745624487-2611282302-5">
+		<tl f="D" t="p" o="O0" c="NBE" n="83789"/>
+		<ar pt="2611282325" pp="6" l="RB63" fb="RB63" ppth="Hohenwestedt|Aukrug|Wasbek|Neumünster Stadtwald"/>
+	</s>
+	<s id="4222817464971087397-2611282305-5">
+		<tl f="N" t="p" o="800201" c="RE" n="11291"/>
+		<ar pt="2611282327" pp="3" l="RE7" fb="RE7" ppth="Kiel Hbf|Flintbek|Bordesholm|Einfeld"/>
+		<dp pt="2611282331" pp="3" l="RE7" fb="RE7" ppth="Brokstedt|Wrist|Elmshorn|Pinneberg|Hamburg Dammtor|Hamburg Hbf"/>
+	</s>
+	<s id="-7006411672661026246-2611282333-1">
+		<tl f="D" t="p" o="A0" c="AKN" n="82472"/>
+		<dp pt="2611282333" pp="1" l="A2" fb="A2" ppth="Neumünster Süd AKN|Boostedt|Großenaspe|Wiemersdorf|Bad Bramstedt|Bad Bramstedt Kurhaus|Lentföhrden|Nützen|Dodenhof|Holstentherme|Kaltenkirchen(Holst)"/>
+	</s>
+	<s id="-7231043120637971758-2611282335-1">
+		<tl f="D" t="p" o="O0" c="NBE" n="83798"/>
+		<dp pt="2611282335" pp="6" l="RB63" fb="RB63" ppth="Neumünster Stadtwald|Wasbek|Aukrug|Hohenwestedt|Osterstedt|Beringstedt|Gokels|Hademarschen|Beldorf|Albersdorf|Nordhastedt|Heide(Holst)"/>
+	</s>
+</timetable>
