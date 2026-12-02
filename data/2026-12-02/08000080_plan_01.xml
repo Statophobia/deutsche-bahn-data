@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+<timetable station="Dortmund Hbf">
+	<s id="-8749796701635849431-2612011638-16">
+		<tl f="F" t="p" o="85" c="ICE" n="100"/>
+		<ar pt="2612020101" pp="18" fb="ICE 100" ppth="Chur|Landquart|Sargans|Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Baden-Baden|Karlsruhe Hbf|Mannheim Hbf|Frankfurt(M) Flughafen Fernbf|Siegburg/Bonn|Köln Hbf|Düsseldorf Hbf|Essen Hbf"/>
+	</s>
+	<s id="-799478746309829249-2612012141-9">
+		<tl f="F" t="p" o="80" c="ICE" n="22"/>
+		<ar pt="2612020153" pp="20" fb="ICE 22" ppth="Frankfurt(Main)Hbf|Frankfurt(M) Flughafen Fernbf|Mainz Hbf|Koblenz Hbf|Bonn Hbf|Köln Hbf|Düsseldorf Hbf|Essen Hbf"/>
+	</s>
+	<s id="2774174590951633862-2612012225-8">
+		<tl f="F" t="p" o="80" c="ICE" n="921"/>
+		<ar pt="2612020143" pp="16" fb="ICE 921" ppth="Hamburg-Altona|Hamburg Dammtor|Hamburg Hbf|Hamburg-Harburg|Bremen Hbf|Osnabrück Hbf|Hamm(Westf)Hbf"/>
+		<dp pt="2612020144" pp="16" fb="ICE 921" ppth="Düsseldorf Hbf|Köln Hbf|Bonn Hbf|Remagen|Andernach|Koblenz Hbf|Bingen(Rhein) Hbf|Mainz Hbf|Frankfurt(M) Flughafen Fernbf|Frankfurt(Main)Hbf"/>
+	</s>
+	<s id="6377031139559795691-2612012234-11">
+		<tl t="p" o="R2" c="Bus" n="5043"/>
+		<ar pt="2612020101" pp="" l="RB50" fb="Bus RB50" ppth="Münster(Westf)Hbf|Münster-Amelsbüren|Davensberg|Ascheberg(Westf)|Capelle(Westf)|Werne a d Lippe|Lünen Hbf|Lünen-Preußen|Dortmund-Derne|Dortmund-Kirchderne"/>
+	</s>
+	<s id="-775180737284508684-2612020015-6">
+		<tl t="p" o="NXRE" c="NX" n="92007"/>
+		<ar pt="2612020100" pp="10" l="RE6" fb="RE6" ppth="Oberhausen Hbf|Mülheim(Ruhr)Hbf|Essen Hbf|Gelsenkirchen Hbf|Herne"/>
+	</s>
+	<s id="-2629875726834749834-2612020026-15">
+		<tl f="S" t="p" o="800337" c="S" n="31199"/>
+		<ar pt="2612020107" pp="7" l="S1" fb="S1" ppth="Essen Hbf|Essen-Steele|Essen-Steele Ost|Essen-Eiberg|Wattenscheid-Höntrop|Bochum-Ehrenfeld|Bochum Hbf|Bochum-Langendreer West|Bochum-Langendreer|Dortmund-Kley|Dortmund-Oespel|Dortmund Universität|Dortmund-Dorstfeld Süd|Dortmund-Dorstfeld"/>
+	</s>
+	<s id="1306538852306502199-2612020038-6">
+		<tl t="p" o="NXRE" c="NX" n="88109"/>
+		<ar pt="2612020119" pp="8" l="RE1" fb="RE1" ppth="Oberhausen Hbf|Mülheim(Ruhr)Hbf|Essen Hbf|Gelsenkirchen Hbf|Herne"/>
+	</s>
+	<s id="-1855630118486867381-2612020038-11">
+		<tl f="N" t="p" o="8003L1" c="RB" n="31240"/>
+		<ar pt="2612020126" pp="26" l="RB32" fb="RB32" ppth="Oberhausen Hbf|Essen-Dellwig|Essen-Bergeborbeck|Essen-Altenessen|Essen-Zollverein Nord|Gelsenkirchen Hbf|Herne-Wanne-Eickel Hbf|Herne|Castrop-Rauxel Hbf|Dortmund-Mengede"/>
+	</s>
+	<s id="2123761446009231112-2612020041-4">
+		<tl t="p" o="NX" c="Bus" n="3557"/>
+		<ar pt="2612020138" pp="" l="RE6" fb="Bus RE6" ppth="Essen Hbf Kruppstraße/Am Thyssenhaus|Wattenscheid|Bochum Hbf (Buddenbergplatz)"/>
+	</s>
+	<s id="-2033770301954004568-2612020043-7">
+		<tl f="D" t="p" o="R2RB" c="ERB" n="90354"/>
+		<ar pt="2612020109" pp="4" l="RB59" fb="RB59" ppth="Unna|Holzwickede|Dortmund-Sölde|Dortmund-Aplerbeck|Dortmund-Hörde|Dortmund Signal Iduna Park"/>
+	</s>
+	<s id="931247976448303380-2612020051-8">
+		<tl f="S" t="p" o="800354" c="S" n="31501"/>
+		<ar pt="2612020122" pp="5" l="S5" fb="S5" ppth="Hagen Hbf|Hagen-Vorhalle|Wetter(Ruhr)|Witten Hbf|Witten-Annen Nord|Dortmund-Kruckel|Dortmund-Barop"/>
+	</s>
+	<s id="1568162529197942714-2612020053-14">
+		<tl f="S" t="p" o="8003L1" c="S" n="30200"/>
+		<ar pt="2612020143" pp="6" l="S2" fb="S2" ppth="Essen Hbf|Essen-Kray Nord|Gelsenkirchen-Rotthausen|Gelsenkirchen Hbf|Herne-Wanne-Eickel Hbf|Herne|Castrop-Rauxel Hbf|Dortmund-Mengede|Dortmund-Nette/Oestrich|Dortmund-Westerfilde|Dortmund-Huckarde|Dortmund-Wischlingen|Dortmund-Dorstfeld"/>
+	</s>
+	<s id="-6750371677296559324-2612020107-1">
+		<tl t="p" o="NXRE" c="NX" n="92010"/>
+		<dp pt="2612020107" pp="10" l="RE6" fb="RE6" ppth="Bochum Hbf|Wattenscheid|Essen Hbf|Mülheim(Ruhr)Hbf|Oberhausen Hbf"/>
+	</s>
+	<s id="1031466248248489431-2612020118-1">
+		<tl f="S" t="p" o="8003L1" c="S" n="30203"/>
+		<dp pt="2612020118" pp="6" l="S2" fb="S2" ppth="Dortmund-Dorstfeld|Dortmund-Wischlingen|Dortmund-Huckarde|Dortmund-Westerfilde|Dortmund-Nette/Oestrich|Dortmund-Mengede|Castrop-Rauxel Hbf|Herne|Herne-Wanne-Eickel Hbf|Gelsenkirchen Hbf|Gelsenkirchen-Rotthausen|Essen-Kray Nord|Essen Hbf"/>
+	</s>
+	<s id="2851551822660401321-2612020153-1">
+		<tl f="S" t="p" o="800337" c="S" n="30102"/>
+		<dp pt="2612020153" pp="7" l="S1" fb="S1" ppth="Dortmund-Dorstfeld|Dortmund-Dorstfeld Süd|Dortmund Universität|Dortmund-Oespel|Dortmund-Kley|Bochum-Langendreer|Bochum-Langendreer West|Bochum Hbf|Bochum-Ehrenfeld|Wattenscheid-Höntrop|Essen-Eiberg|Essen-Steele Ost|Essen-Steele|Essen Hbf"/>
+	</s>
+</timetable>

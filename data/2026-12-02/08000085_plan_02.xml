@@ -1,0 +1,21 @@
+<?xml version="1.0" ?>
+<timetable station="Düsseldorf Hbf">
+	<s id="2774174590951633862-2612012225-9">
+		<tl f="F" t="p" o="80" c="ICE" n="921"/>
+		<ar pt="2612020250" pp="15" fb="ICE 921" ppth="Hamburg-Altona|Hamburg Dammtor|Hamburg Hbf|Hamburg-Harburg|Bremen Hbf|Osnabrück Hbf|Hamm(Westf)Hbf|Dortmund Hbf"/>
+		<dp pt="2612020251" pp="15" fb="ICE 921" ppth="Köln Hbf|Bonn Hbf|Remagen|Andernach|Koblenz Hbf|Bingen(Rhein) Hbf|Mainz Hbf|Frankfurt(M) Flughafen Fernbf|Frankfurt(Main)Hbf"/>
+	</s>
+	<s id="8503777394879306018-2612012322-10">
+		<tl f="F" t="p" o="80" c="ICE" n="920"/>
+		<ar pt="2612020231" pp="17" fb="ICE 920" ppth="Frankfurt(Main)Hbf|Frankfurt(M) Flughafen Fernbf|Mainz Hbf|Bingen(Rhein) Hbf|Koblenz Hbf|Andernach|Remagen|Bonn Hbf|Köln Hbf"/>
+		<dp pt="2612020232" pp="17" fb="ICE 920" ppth="Essen Hbf|Dortmund Hbf|Hamm(Westf)Hbf|Osnabrück Hbf|Diepholz|Bremen Hbf|Hamburg-Harburg|Hamburg Hbf|Hamburg-Altona"/>
+	</s>
+	<s id="7716589129207599986-2612020124-4">
+		<tl t="p" o="NX" c="Bus" n="5106"/>
+		<ar pt="2612020230" pp="" l="RE1" fb="Bus RE1" ppth="Mülheim(Ruhr)Hbf|Duisburg Hbf|Düsseldorf Flughafen"/>
+	</s>
+	<s id="5226583080263581748-2612020150-4">
+		<tl t="p" o="NX" c="Bus" n="3902"/>
+		<ar pt="2612020255" pp="" l="RE6" fb="Bus RE6" ppth="Mülheim(Ruhr)Hbf|Duisburg Hbf|Düsseldorf Flughafen"/>
+	</s>
+</timetable>
