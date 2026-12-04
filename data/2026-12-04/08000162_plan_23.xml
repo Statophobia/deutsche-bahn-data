@@ -1,0 +1,41 @@
+<?xml version="1.0" ?>
+<timetable station="Herford">
+	<s id="1913356045703776437-2612041736-16">
+		<tl f="F" t="p" o="80" c="IC" n="2349"/>
+		<ar pt="2612042347" pp="4" fb="IC 2349" ppth="Stuttgart Hbf|Wiesloch-Walldorf|Heidelberg Hbf|Mannheim Hbf|Mainz Hbf|Koblenz Hbf|Bonn Hbf|Köln Hbf|Düsseldorf Hbf|Duisburg Hbf|Essen Hbf|Bochum Hbf|Dortmund Hbf|Gütersloh Hbf|Bielefeld Hbf"/>
+		<dp pt="2612042349" pp="4" fb="IC 2349" ppth="Bad Oeynhausen|Minden(Westf)|Hannover Hbf"/>
+	</s>
+	<s id="-7920527986180308878-2612041941-6">
+		<tl f="F" t="p" o="80" c="ICE" n="550"/>
+		<ar pt="2612042333" pp="6" fb="ICE 550" ppth="Berlin Hbf|Magdeburg Hbf|Hannover Hbf|Minden(Westf)|Bad Oeynhausen"/>
+		<dp pt="2612042334" pp="6" fb="ICE 550" ppth="Bielefeld Hbf|Gütersloh Hbf|Hamm(Westf)Hbf|Dortmund Hbf|Bochum Hbf|Essen Hbf|Duisburg Hbf|Düsseldorf Hbf|Köln Hbf"/>
+	</s>
+	<s id="-7643816199533926631-2612042221-11">
+		<tl f="D" t="p" o="R2RB" c="ERB" n="90684"/>
+		<ar pt="2612042327" pp="2" l="RB72" fb="RB72" ppth="Paderborn Hbf|Altenbeken|Steinheim-Sandebeck|Leopoldstal|Horn-Bad Meinberg|Detmold|Lage(Lippe)|Bad Salzuflen-Sylbach|Schötmar|Bad Salzuflen"/>
+	</s>
+	<s id="-7992662040880876767-2612042233-3">
+		<tl t="p" o="R2" c="Bus" n="6294"/>
+		<ar pt="2612042303" pp="" l="RB61" fb="Bus RB61" ppth="Bielefeld Hbf|Brake(b Bielefeld)"/>
+		<dp pt="2612042303" pp="" l="RB61" fb="Bus RB61" ppth="Hiddenhausen-Schweicheln|Kirchlengern|Bünde(Westf)"/>
+	</s>
+	<s id="7415184132363065936-2612042241-3">
+		<tl t="p" o="R2" c="Bus" n="7865"/>
+		<ar pt="2612042311" pp="" l="RE78" fb="Bus RE78" ppth="Bielefeld Hbf|Brake(b Bielefeld)"/>
+		<dp pt="2612042311" pp="" l="RE78" fb="Bus RE78" ppth="Löhne(Westf)"/>
+	</s>
+	<s id="-6357942264043245025-2612042321-4">
+		<tl t="p" o="R2" c="Bus" n="6303"/>
+		<ar pt="2612042353" pp="" l="RB61" fb="Bus RB61" ppth="Bünde(Westf)|Kirchlengern|Hiddenhausen-Schweicheln"/>
+		<dp pt="2612042353" pp="" l="RB61" fb="Bus RB61" ppth="Brake(b Bielefeld)|Bielefeld Hbf"/>
+	</s>
+	<s id="3961996393056911961-2612042330-2">
+		<tl t="p" o="W3" c="Bus" n="70838"/>
+		<ar pt="2612042351" pp="" l="RE70" fb="Bus RE70" ppth="Löhne(Westf)"/>
+		<dp pt="2612042351" pp="" l="RE70" fb="Bus RE70" ppth="Bielefeld Hbf"/>
+	</s>
+	<s id="6688617323959389818-2612042336-1">
+		<tl f="D" t="p" o="R2RB" c="ERB" n="90681"/>
+		<dp pt="2612042336" pp="2" l="RB72" fb="RB72" ppth="Bad Salzuflen|Schötmar|Bad Salzuflen-Sylbach|Lage(Lippe)|Detmold|Horn-Bad Meinberg|Leopoldstal|Steinheim-Sandebeck|Altenbeken|Paderborn Hbf"/>
+	</s>
+</timetable>
