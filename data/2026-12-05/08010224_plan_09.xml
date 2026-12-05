@@ -1,0 +1,101 @@
+<?xml version="1.0" ?>
+<timetable station="Magdeburg Hbf">
+	<s id="-2996767525613578510-2612050631-10">
+		<tl f="N" t="p" o="RSMD" c="RE" n="80426"/>
+		<ar pt="2612050858" pp="5 D-G" l="HBX" fb="HBX" hi="1" ppth="Berlin-Lichtenberg|Berlin Gesundbrunnen|Berlin-Wannsee|Potsdam Hbf|Groß Kreutz|Brandenburg Hbf|Genthin|Burg(Magdeburg)|Biederitz"/>
+		<dp pt="2612050909" pp="5 D-G" l="HBX" fb="HBX" ppth="Magdeburg-Buckau|Osterweddingen|Blumenberg|Oschersleben(Bode)|Nienhagen(Halberst)|Halberstadt Hbf|Wegeleben|Ditfurt|Quedlinburg|Neinstedt|Thale Musestieg|Thale Hbf"/>
+	</s>
+	<s id="2786675629760742904-2612050700-8">
+		<tl f="F" t="p" o="80" c="IC" n="2606"/>
+		<ar pt="2612050940" pp="6" fb="IC 2606" ppth="Dresden Hbf|Dresden-Neustadt|Riesa|Leipzig Hbf|Leipzig/Halle Flughafen|Halle(Saale)Hbf|Köthen"/>
+	</s>
+	<s id="6136320350357422212-2612050741-2">
+		<tl f="F" t="p" o="80" c="ICE" n="652"/>
+		<ar pt="2612050901" pp="8" fb="ICE 652" ppth="Berlin Hbf"/>
+		<dp pt="2612050903" pp="8" fb="ICE 652" ppth="Hannover Hbf|Bielefeld Hbf|Hagen Hbf|Wuppertal Hbf|Köln Hbf"/>
+	</s>
+	<s id="8016536011369243385-2612050812-14">
+		<tl f="D" t="p" o="OWRE" c="OE" n="73722"/>
+		<ar pt="2612050950" pp="5 D-G" l="RE1" fb="RE1" ppth="Berlin-Charlottenburg|Berlin-Wannsee|Potsdam Hbf|Werder(Havel)|Groß Kreutz|Götz|Brandenburg Hbf|Kirchmöser|Wusterwitz|Genthin|Güsen(b Genthin)|Burg(Magdeburg)|Magdeburg-Neustadt"/>
+	</s>
+	<s id="-4366978604622341446-2612050814-16">
+		<tl f="N" t="p" o="800489" c="RE" n="16310"/>
+		<ar pt="2612050923" pp="4" l="RE30" fb="RE30" ppth="Halle(Saale)Hbf|Zöberitz|Niemberg|Stumsdorf|Weißandt-Gölzau|Arensdorf(Köthen)|Köthen|Wulfen(Anh)|Sachsendorf(Calbe)|Calbe(Saale) Ost|Gnadau|Schönebeck-Felgeleben|Schönebeck(Elbe)|Magdeburg Südost|Magdeburg-Buckau"/>
+	</s>
+	<s id="1505119225678119181-2612050816-16">
+		<tl f="N" t="p" o="800489" c="RB" n="16413"/>
+		<ar pt="2612050928" pp="6" l="RB40" fb="RB40" ppth="Braunschweig Hbf|Weddel(Braunschw)|Schandelah|Königslutter|Frellstedt|Helmstedt|Marienborn|Wefensleben|Eilsleben(b Magdeburg)|Ovelgünne|Dreileben-Drackenstedt|Ochtmersleben|Wellen(Magdeburg)|Niederndodeleben|Magdeburg-Sudenburg"/>
+		<dp pt="2612050931" pp="6" l="RB40" fb="RB40" ppth="Magdeburg-Neustadt|Magdeburg Herrenkrug|Biederitz|Gerwisch|Möser|Burg(Magdeburg)"/>
+	</s>
+	<s id="7854669342193583654-2612050817-12">
+		<tl f="N" t="p" o="RSMD" c="RE" n="80503"/>
+		<ar pt="2612050947" pp="4 D-G" l="RE11" fb="RE11" ppth="Thale Hbf|Thale Musestieg|Neinstedt|Quedlinburg|Ditfurt|Wegeleben|Halberstadt Hbf|Nienhagen(Halberst)|Oschersleben(Bode)|Osterweddingen|Magdeburg-Buckau"/>
+	</s>
+	<s id="-3438823596735824831-2612050821-19">
+		<tl f="N" t="p" o="8004A9" c="RE" n="16112"/>
+		<ar pt="2612050955" pp="2" l="RE13" fb="RE13" ppth="Leipzig Hbf|Leipzig Messe|Delitzsch unt Bf|Bitterfeld|Wolfen(Bitterfeld)|Dessau Hbf|Roßlau(Elbe)|Rodleben|Zerbst/Anhalt|Güterglück|Lübs(Magdeburg)|Prödel|Gommern|Wahlitz|Königsborn|Biederitz|Magdeburg Herrenkrug|Magdeburg-Neustadt"/>
+	</s>
+	<s id="-4995846030704513324-2612050837-8">
+		<tl f="N" t="p" o="RSMD" c="RE" n="74842"/>
+		<ar pt="2612050944" pp="5 A-C" l="RE10" fb="RE10" ppth="Klostermansfeld|Hettstedt|Sandersleben(Anh)|Güsten|Staßfurt|Schönebeck(Elbe)|Magdeburg-Buckau"/>
+	</s>
+	<s id="7024771559125615258-2612050838-2">
+		<tl f="F" t="p" o="80" c="ICE" n="942"/>
+		<ar pt="2612050958" pp="8" fb="ICE 942" ppth="Berlin Hbf"/>
+		<dp pt="2612051000" pp="8" fb="ICE 942" ppth="Braunschweig Hbf|Hannover Hbf|Bielefeld Hbf|Hamm(Westf)Hbf|Dortmund Hbf|Bochum Hbf|Essen Hbf|Duisburg Hbf|Düsseldorf Flughafen|Düsseldorf Hbf"/>
+		<tra t="v" id="8266743311975014021" ref-from="2625224039751841654-2612050838" s="a" o="p"/>
+	</s>
+	<s id="2625224039751841654-2612050838-2">
+		<tl f="F" t="p" o="80" c="ICE" n="952"/>
+		<ar pt="2612050958" pp="8" fb="ICE 952" wings="7024771559125615258-2612050838" ppth="Berlin Hbf"/>
+		<dp pt="2612051000" pp="8" fb="ICE 952" wings="7024771559125615258-2612050838" ppth="Braunschweig Hbf|Hannover Hbf|Bielefeld Hbf|Hamm(Westf)Hbf|Hagen Hbf|Wuppertal Hbf|Köln Hbf"/>
+		<tra t="v" id="8266743311975014021" ref-to="7024771559125615258-2612050838" s="a" o="p"/>
+	</s>
+	<s id="-2500703306217493065-2612050846-9">
+		<tl f="S" t="p" o="800489" c="S" n="39008"/>
+		<ar pt="2612050908" pp="3 A-C" l="S1" fb="S1" ppth="Schönebeck-Bad Salzelmen|Schönebeck Süd|Schönebeck(Elbe)|Schönebeck-Frohse|Magdeburg Südost|Magdeburg-Salbke|Magdeburg SKET Industriepark|Magdeburg-Buckau"/>
+		<dp pt="2612050910" pp="3 A-C" l="S1" fb="S1" ppth="Magdeburg-Neustadt|Magdeburg-Eichenweiler|Magdeburg-Rothensee|Wolmirstedt"/>
+	</s>
+	<s id="2718636497752650806-2612050903-5">
+		<tl f="N" t="p" o="800489" c="RE" n="33857"/>
+		<ar pt="2612050915" pp="3" l="RE20" fb="RE20" ppth="Wolmirstedt|Magdeburg-Rothensee|Magdeburg-Eichenweiler|Magdeburg-Neustadt"/>
+	</s>
+	<s id="1406459877677031359-2612050903-8">
+		<tl f="N" t="p" o="RSMD" c="RB" n="80351"/>
+		<ar pt="2612050933" pp="5" l="RB36" fb="RB36" ppth="Haldensleben|Vahldorf|Groß Ammensleben|Meitzendorf|Barleben|Magdeburg-Eichenweiler|Magdeburg-Neustadt"/>
+	</s>
+	<s id="-8030776364040878090-2612050906-1">
+		<tl f="N" t="p" o="8004A9" c="RE" n="16111"/>
+		<dp pt="2612050906" pp="2" l="RE13" fb="RE13" ppth="Magdeburg-Neustadt|Magdeburg Herrenkrug|Biederitz|Königsborn|Wahlitz|Gommern|Prödel|Lübs(Magdeburg)|Güterglück|Zerbst/Anhalt|Rodleben|Roßlau(Elbe)|Dessau Hbf|Wolfen(Bitterfeld)|Bitterfeld|Delitzsch unt Bf|Leipzig Messe|Leipzig Hbf"/>
+	</s>
+	<s id="147607571920078365-2612050907-7">
+		<tl f="N" t="p" o="800489" c="RB" n="16410"/>
+		<ar pt="2612050929" pp="8" l="RB40" fb="RB40" ppth="Burg(Magdeburg)|Möser|Gerwisch|Biederitz|Magdeburg Herrenkrug|Magdeburg-Neustadt"/>
+		<dp pt="2612050933" pp="8" l="RB40" fb="RB40" ppth="Magdeburg-Sudenburg|Niederndodeleben|Wellen(Magdeburg)|Ochtmersleben|Dreileben-Drackenstedt|Ovelgünne|Eilsleben(b Magdeburg)|Wefensleben|Marienborn|Helmstedt|Frellstedt|Königslutter|Schandelah|Weddel(Braunschw)|Braunschweig Hbf"/>
+	</s>
+	<s id="-7195164970900323694-2612050911-1">
+		<tl f="N" t="p" o="RSMD" c="RB" n="80399"/>
+		<dp pt="2612050911" pp="9" l="RB41" fb="RB41" ppth="Magdeburg-Buckau|Schönebeck(Elbe)|Schönebeck-Bad Salzelmen|Eggersdorf|Eickendorf|Förderstedt|Staßfurt|Neundorf(Anh)|Güsten|Giersleben|Schierstedt|Aschersleben"/>
+	</s>
+	<s id="4848844711394469726-2612050912-1">
+		<tl f="D" t="p" o="OWRE" c="OE" n="73723"/>
+		<dp pt="2612050912" pp="4" l="RE1" fb="RE1" ppth="Magdeburg-Neustadt|Burg(Magdeburg)|Güsen(b Genthin)|Genthin|Wusterwitz|Kirchmöser|Brandenburg Hbf|Götz|Groß Kreutz|Werder(Havel)|Potsdam Hbf|Berlin-Wannsee|Berlin-Charlottenburg"/>
+	</s>
+	<s id="242570141494087229-2612050928-1">
+		<tl f="N" t="p" o="RSMD" c="RB" n="80354"/>
+		<dp pt="2612050928" pp="5" l="RB36" fb="RB36" ppth="Magdeburg-Neustadt|Magdeburg-Eichenweiler|Barleben|Meitzendorf|Groß Ammensleben|Vahldorf|Haldensleben|Flechtingen|Wegenstedt|Rätzlingen|Bösdorf(Sachs-Anh)|Oebisfelde"/>
+	</s>
+	<s id="-7933600643372162121-2612050931-5">
+		<tl f="S" t="p" o="800489" c="S" n="33889"/>
+		<ar pt="2612050945" pp="3" l="S1" fb="S1" ppth="Wolmirstedt|Magdeburg-Rothensee|Magdeburg-Eichenweiler|Magdeburg-Neustadt"/>
+		<dp pt="2612050947" pp="3" l="S1" fb="S1" ppth="Magdeburg-Buckau|Magdeburg SKET Industriepark|Magdeburg-Salbke|Magdeburg Südost|Schönebeck-Frohse|Schönebeck(Elbe)|Schönebeck Süd|Schönebeck-Bad Salzelmen"/>
+	</s>
+	<s id="-6671785578882500434-2612050934-1">
+		<tl f="N" t="p" o="800489" c="RE" n="16315"/>
+		<dp pt="2612050934" pp="4" l="RE30" fb="RE30" ppth="Magdeburg-Buckau|Magdeburg Südost|Schönebeck(Elbe)|Schönebeck-Felgeleben|Gnadau|Calbe(Saale) Ost|Sachsendorf(Calbe)|Wulfen(Anh)|Köthen|Arensdorf(Köthen)|Weißandt-Gölzau|Stumsdorf|Niemberg|Zöberitz|Halle(Saale)Hbf"/>
+	</s>
+	<s id="5082759573263658685-2612050941-1">
+		<tl f="N" t="p" o="800489" c="RE" n="33862"/>
+		<dp pt="2612050941" pp="3" l="RE20" fb="RE20" ppth="Magdeburg-Neustadt|Magdeburg-Eichenweiler|Magdeburg-Rothensee|Wolmirstedt"/>
+	</s>
+</timetable>

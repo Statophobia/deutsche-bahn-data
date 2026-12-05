@@ -1,0 +1,194 @@
+<?xml version="1.0" ?>
+<timetable station="Hamburg Dammtor">
+	<s id="-7058442198521206872-2612041836-14">
+		<tl t="p" o="81" c="NJ" n="492"/>
+		<ar pt="2612050846" pp="3" fb="NJ 492" ppth="Wien Hbf|Wien Meidling|St.Pölten Hbf|Linz/Donau Hbf|Salzburg Hbf|München Ost|Treuchtlingen|Würzburg Hbf|Kassel-Wilhelmshöhe|Göttingen|Hannover Hbf|Hamburg-Harburg|Hamburg Hbf"/>
+		<dp pt="2612050848" pp="3" fb="NJ 492" hi="1" ppth="Hamburg-Altona"/>
+	</s>
+	<s id="-8677182982400525824-2612042046-15">
+		<tl t="p" o="81" c="NJ" n="40420"/>
+		<ar pt="2612050846" pp="3" fb="NJ 40420" ppth="Innsbruck Hbf|Jenbach|Wörgl Hbf|Kufstein|Rosenheim|München Hbf|Augsburg Hbf|Treuchtlingen|Würzburg Hbf|Kassel-Wilhelmshöhe|Göttingen|Hannover Hbf|Hamburg-Harburg|Hamburg Hbf"/>
+		<dp pt="2612050848" pp="3" fb="NJ 40420" hi="1" ppth="Hamburg-Altona"/>
+	</s>
+	<s id="-5591597380485360579-2612042059-18">
+		<tl f="F" t="p" o="NZ" c="IC" n="60470"/>
+		<ar pt="2612050802" pp="3" fb="IC 60470" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg|Baden-Baden|Karlsruhe Hbf|Bruchsal|Heidelberg Hbf|Darmstadt Hbf|Frankfurt(Main)Süd|Hanau Hbf|Göttingen|Hannover Hbf|Bremen Hbf|Hamburg-Harburg|Hamburg Hbf"/>
+		<tra t="v" id="-3038974700265748131" ref-from="1003446772902483359-2612042059" s="a" o="p" jt="s"/>
+	</s>
+	<s id="1003446772902483359-2612042059-18">
+		<tl t="p" o="85" c="NJ" n="470"/>
+		<ar pt="2612050802" pp="3" fb="NJ 470" wings="-5591597380485360579-2612042059" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg|Baden-Baden|Karlsruhe Hbf|Bruchsal|Heidelberg Hbf|Darmstadt Hbf|Frankfurt(Main)Süd|Hanau Hbf|Göttingen|Hannover Hbf|Bremen Hbf|Hamburg-Harburg|Hamburg Hbf"/>
+		<tra t="v" id="-3038974700265748131" ref-to="-5591597380485360579-2612042059" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-1822966271854478829-2612050400-15">
+		<tl f="F" t="p" o="80" c="ICE" n="1028"/>
+		<ar pt="2612050832" pp="3" fb="ICE 1028" ppth="Köln Hbf|Köln Messe/Deutz|Düsseldorf Hbf|Düsseldorf Flughafen|Duisburg Hbf|Essen Hbf|Bochum Hbf|Dortmund Hbf|Münster(Westf)Hbf|Osnabrück Hbf|Diepholz|Bremen Hbf|Hamburg-Harburg|Hamburg Hbf"/>
+		<dp pt="2612050834" pp="3" fb="ICE 1028" hi="1" ppth="Hamburg-Altona"/>
+	</s>
+	<s id="1663072533275665667-2612050441-10">
+		<tl f="F" t="p" o="80" c="ICE" n="778"/>
+		<ar pt="2612050836" pp="3" fb="ICE 778" ppth="Frankfurt(Main)Hbf|Hanau Hbf|Fulda|Kassel-Wilhelmshöhe|Göttingen|Hannover Hbf|Celle|Lüneburg|Hamburg Hbf"/>
+		<dp pt="2612050838" pp="3" fb="ICE 778" ppth="Neumünster|Kiel Hbf"/>
+	</s>
+	<s id="-5138192615591901711-2612050617-10">
+		<tl f="N" t="p" o="800201" c="RE" n="11159"/>
+		<ar pt="2612050816" pp="4" l="RE7" fb="RE7" ppth="Flensburg|Tarp|Jübek|Schleswig|Owschlag|Rendsburg|Nortorf|Neumünster|Elmshorn"/>
+		<dp pt="2612050817" pp="4" l="RE7" fb="RE7" hi="1" ppth="Hamburg Hbf"/>
+	</s>
+	<s id="6685217433766425145-2612050622-5">
+		<tl f="F" t="p" o="80" c="ICE" n="872"/>
+		<ar pt="2612050831" pp="3" fb="ICE 872" ppth="Berlin Südkreuz|Berlin Hbf|Berlin-Spandau|Hamburg Hbf"/>
+		<dp pt="2612050833" pp="3" fb="ICE 872" hi="1" ppth="Hamburg-Altona"/>
+	</s>
+	<s id="-8657950163252962648-2612050705-7">
+		<tl f="N" t="p" o="800201" c="RE" n="11259"/>
+		<ar pt="2612050816" pp="4" l="RE7" fb="RE7" ppth="Kiel Hbf|Flintbek|Bordesholm|Einfeld|Neumünster|Elmshorn"/>
+		<dp pt="2612050817" pp="4" l="RE7" fb="RE7" hi="1" ppth="Hamburg Hbf"/>
+	</s>
+	<s id="2512226212358951491-2612050716-3">
+		<tl f="F" t="p" o="80" c="ICE" n="507"/>
+		<ar pt="2612050825" pp="4" fb="ICE 507" ppth="Kiel Hbf|Neumünster"/>
+		<dp pt="2612050827" pp="4" fb="ICE 507" ppth="Hamburg Hbf|Berlin-Spandau|Berlin Hbf|Berlin Südkreuz|Lutherstadt Wittenberg Hbf|Bitterfeld|Leipzig Hbf|Erfurt Hbf|Bamberg|Erlangen|Nürnberg Hbf"/>
+	</s>
+	<s id="-31991405263437658-2612050728-13">
+		<tl f="S" t="p" o="0S" c="S" n="47060"/>
+		<ar pt="2612050802" pp="1" l="S7" fb="S7" ppth="Aumühle|Wohltorf|Reinbek|Hamburg-Bergedorf|Hamburg-Nettelnburg|Hamburg-Allermöhe|Hamburg Mittlerer Landweg|Hamburg Billwerder-Moorfleet|Hamburg-Tiefstack|Hamburg-Rothenburgsort|Hamburg Berliner Tor|Hamburg Hbf (S-Bahn)"/>
+		<dp pt="2612050803" pp="1" l="S7" fb="S7" ppth="Hamburg-Sternschanze"/>
+	</s>
+	<s id="6220447137645637542-2612050737-7">
+		<tl f="N" t="p" o="800201" c="RE" n="11209"/>
+		<ar pt="2612050848" pp="4" l="RE70" fb="RE70" ppth="Kiel Hbf|Bordesholm|Neumünster|Brokstedt|Wrist|Elmshorn"/>
+		<dp pt="2612050849" pp="4" l="RE70" fb="RE70" hi="1" ppth="Hamburg Hbf"/>
+	</s>
+	<s id="-3716686155938957831-2612050748-10">
+		<tl f="S" t="p" o="0S" c="S" n="47062"/>
+		<ar pt="2612050812" pp="1" l="S7" fb="S7" ppth="Hamburg-Bergedorf|Hamburg-Nettelnburg|Hamburg-Allermöhe|Hamburg Mittlerer Landweg|Hamburg Billwerder-Moorfleet|Hamburg-Tiefstack|Hamburg-Rothenburgsort|Hamburg Berliner Tor|Hamburg Hbf (S-Bahn)"/>
+		<dp pt="2612050813" pp="1" l="S7" fb="S7" ppth="Hamburg-Sternschanze"/>
+	</s>
+	<s id="5316108638978019930-2612050748-13">
+		<tl f="S" t="p" o="0S" c="S" n="47064"/>
+		<ar pt="2612050822" pp="1" l="S7" fb="S7" ppth="Aumühle|Wohltorf|Reinbek|Hamburg-Bergedorf|Hamburg-Nettelnburg|Hamburg-Allermöhe|Hamburg Mittlerer Landweg|Hamburg Billwerder-Moorfleet|Hamburg-Tiefstack|Hamburg-Rothenburgsort|Hamburg Berliner Tor|Hamburg Hbf (S-Bahn)"/>
+		<dp pt="2612050823" pp="1" l="S7" fb="S7" ppth="Hamburg-Sternschanze"/>
+	</s>
+	<s id="-4750564251938971485-2612050753-8">
+		<tl f="S" t="p" o="0S" c="S" n="45063"/>
+		<ar pt="2612050808" pp="2" l="S5" fb="S5" ppth="Hamburg Elbgaustraße|Hamburg-Eidelstedt|Hamburg-Stellingen|Hamburg-Langenfelde|Hamburg Diebsteich|Hamburg Holstenstraße|Hamburg-Sternschanze"/>
+		<dp pt="2612050809" pp="2" l="S5" fb="S5" ppth="Hamburg Hbf (S-Bahn)|Hamburg Berliner Tor"/>
+	</s>
+	<s id="-6531275544337293034-2612050753-8">
+		<tl f="D" t="p" o="O0" c="NBE" n="81865"/>
+		<ar pt="2612050837" pp="4" l="RB71" fb="RB71" ppth="Wrist|Dauenhof|Horst(Holst)|Elmshorn|Tornesch|Prisdorf|Pinneberg"/>
+		<dp pt="2612050838" pp="4" l="RB71" fb="RB71" hi="1" ppth="Hamburg Hbf"/>
+	</s>
+	<s id="526039790387005858-2612050758-2">
+		<tl f="S" t="p" o="0S" c="S" n="47061"/>
+		<ar pt="2612050800" pp="2" l="S7" fb="S7" ppth="Hamburg-Sternschanze"/>
+		<dp pt="2612050801" pp="2" l="S7" fb="S7" ppth="Hamburg Hbf (S-Bahn)|Hamburg Berliner Tor|Hamburg-Rothenburgsort|Hamburg-Tiefstack|Hamburg Billwerder-Moorfleet|Hamburg Mittlerer Landweg|Hamburg-Allermöhe|Hamburg-Nettelnburg|Hamburg-Bergedorf|Reinbek|Wohltorf|Aumühle"/>
+	</s>
+	<s id="4529325751578925480-2612050802-10">
+		<tl f="D" t="p" o="O0" c="NBE" n="75509"/>
+		<ar pt="2612050857" pp="4" l="RB61" fb="RB61" ppth="Itzehoe|Kremperheide|Krempe|Glückstadt|Herzhorn|Elmshorn|Tornesch|Prisdorf|Pinneberg"/>
+		<dp pt="2612050858" pp="4" l="RB61" fb="RB61" hi="1" ppth="Hamburg Hbf"/>
+	</s>
+	<s id="3538102496754062042-2612050803-8">
+		<tl f="S" t="p" o="0S" c="S" n="45065"/>
+		<ar pt="2612050818" pp="2" l="S5" fb="S5" ppth="Hamburg Elbgaustraße|Hamburg-Eidelstedt|Hamburg-Stellingen|Hamburg-Langenfelde|Hamburg Diebsteich|Hamburg Holstenstraße|Hamburg-Sternschanze"/>
+		<dp pt="2612050819" pp="2" l="S5" fb="S5" pde="Stade" ppth="Hamburg Hbf (S-Bahn)|Hamburg-Hammerbrook|Hamburg Elbbrücken|Hamburg-Veddel|Hamburg-Wilhelmsburg|Hamburg-Harburg(S)|Hamburg-Harburg Rathaus|Hamburg-Heimfeld|Hamburg Neuwiedenthal|Hamburg-Neugraben"/>
+	</s>
+	<s id="-6129096077237892693-2612050808-2">
+		<tl f="S" t="p" o="0S" c="S" n="47063"/>
+		<ar pt="2612050810" pp="2" l="S7" fb="S7" ppth="Hamburg-Sternschanze"/>
+		<dp pt="2612050811" pp="2" l="S7" fb="S7" ppth="Hamburg Hbf (S-Bahn)|Hamburg Berliner Tor|Hamburg-Rothenburgsort|Hamburg-Tiefstack|Hamburg Billwerder-Moorfleet|Hamburg Mittlerer Landweg|Hamburg-Allermöhe|Hamburg-Nettelnburg|Hamburg-Bergedorf"/>
+	</s>
+	<s id="-8738895617038099361-2612050808-10">
+		<tl f="S" t="p" o="0S" c="S" n="47066"/>
+		<ar pt="2612050832" pp="1" l="S7" fb="S7" ppth="Hamburg-Bergedorf|Hamburg-Nettelnburg|Hamburg-Allermöhe|Hamburg Mittlerer Landweg|Hamburg Billwerder-Moorfleet|Hamburg-Tiefstack|Hamburg-Rothenburgsort|Hamburg Berliner Tor|Hamburg Hbf (S-Bahn)"/>
+		<dp pt="2612050833" pp="1" l="S7" fb="S7" ppth="Hamburg-Sternschanze"/>
+	</s>
+	<s id="-5354697027722864391-2612050808-13">
+		<tl f="S" t="p" o="0S" c="S" n="47068"/>
+		<ar pt="2612050842" pp="1" l="S7" fb="S7" ppth="Aumühle|Wohltorf|Reinbek|Hamburg-Bergedorf|Hamburg-Nettelnburg|Hamburg-Allermöhe|Hamburg Mittlerer Landweg|Hamburg Billwerder-Moorfleet|Hamburg-Tiefstack|Hamburg-Rothenburgsort|Hamburg Berliner Tor|Hamburg Hbf (S-Bahn)"/>
+		<dp pt="2612050843" pp="1" l="S7" fb="S7" ppth="Hamburg-Sternschanze"/>
+	</s>
+	<s id="5716305259432966797-2612050808-2">
+		<tl f="N" t="p" o="800201" c="RE" n="11208"/>
+		<ar pt="2612050811" pp="3" l="RE70" fb="RE70" hi="1" ppth="Hamburg Hbf"/>
+		<dp pt="2612050811" pp="3" l="RE70" fb="RE70" ppth="Elmshorn|Wrist|Brokstedt|Neumünster|Bordesholm|Kiel Hbf"/>
+	</s>
+	<s id="-7489155213552003290-2612050813-8">
+		<tl f="S" t="p" o="0S" c="S" n="45067"/>
+		<ar pt="2612050828" pp="2" l="S5" fb="S5" ppth="Hamburg Elbgaustraße|Hamburg-Eidelstedt|Hamburg-Stellingen|Hamburg-Langenfelde|Hamburg Diebsteich|Hamburg Holstenstraße|Hamburg-Sternschanze"/>
+		<dp pt="2612050829" pp="2" l="S5" fb="S5" ppth="Hamburg Hbf (S-Bahn)"/>
+	</s>
+	<s id="8084685355497162440-2612050818-2">
+		<tl f="S" t="p" o="0S" c="S" n="47065"/>
+		<ar pt="2612050820" pp="2" l="S7" fb="S7" ppth="Hamburg-Sternschanze"/>
+		<dp pt="2612050821" pp="2" l="S7" fb="S7" ppth="Hamburg Hbf (S-Bahn)|Hamburg Berliner Tor|Hamburg-Rothenburgsort|Hamburg-Tiefstack|Hamburg Billwerder-Moorfleet|Hamburg Mittlerer Landweg|Hamburg-Allermöhe|Hamburg-Nettelnburg|Hamburg-Bergedorf|Reinbek|Wohltorf|Aumühle"/>
+	</s>
+	<s id="1009373042070946218-2612050818-2">
+		<tl f="D" t="p" o="O0" c="NBE" n="81868"/>
+		<ar pt="2612050820" pp="3" l="RB71" fb="RB71" hi="1" ppth="Hamburg Hbf"/>
+		<dp pt="2612050822" pp="3" l="RB71" fb="RB71" ppth="Pinneberg|Prisdorf|Tornesch|Elmshorn|Horst(Holst)|Dauenhof|Wrist"/>
+	</s>
+	<s id="-3387026704187874513-2612050821-1">
+		<tl t="p" o="80" c="ECE" n="5"/>
+		<dp pt="2612050821" pp="4" fb="ECE 5" ppth="Hamburg Hbf|Uelzen|Hannover Hbf|Göttingen|Kassel-Wilhelmshöhe|Frankfurt(Main)Hbf|Mannheim Hbf|Karlsruhe Hbf|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB"/>
+	</s>
+	<s id="-2281752143580896898-2612050823-8">
+		<tl f="S" t="p" o="0S" c="S" n="45069"/>
+		<ar pt="2612050838" pp="2" l="S5" fb="S5" ppth="Hamburg Elbgaustraße|Hamburg-Eidelstedt|Hamburg-Stellingen|Hamburg-Langenfelde|Hamburg Diebsteich|Hamburg Holstenstraße|Hamburg-Sternschanze"/>
+		<dp pt="2612050839" pp="2" l="S5" fb="S5" ppth="Hamburg Hbf (S-Bahn)|Hamburg Berliner Tor"/>
+	</s>
+	<s id="-5703640496454004355-2612050825-2">
+		<tl f="F" t="p" o="80" c="ICE" n="107"/>
+		<ar pt="2612050832" pp="4" fb="ICE 107" hi="1" ppth="Hamburg-Altona"/>
+		<dp pt="2612050834" pp="4" fb="ICE 107" ppth="Hamburg Hbf|Hamburg-Harburg|Bremen Hbf|Osnabrück Hbf|Münster(Westf)Hbf|Dortmund Hbf|Bochum Hbf|Essen Hbf|Duisburg Hbf|Düsseldorf Hbf|Köln Hbf|Frankfurt(M) Flughafen Fernbf|Mannheim Hbf|Karlsruhe Hbf|Baden-Baden|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Liestal|Olten|Bern"/>
+	</s>
+	<s id="-3109223676116389146-2612050828-2">
+		<tl f="S" t="p" o="0S" c="S" n="47067"/>
+		<ar pt="2612050830" pp="2" l="S7" fb="S7" ppth="Hamburg-Sternschanze"/>
+		<dp pt="2612050831" pp="2" l="S7" fb="S7" ppth="Hamburg Hbf (S-Bahn)|Hamburg Berliner Tor|Hamburg-Rothenburgsort|Hamburg-Tiefstack|Hamburg Billwerder-Moorfleet|Hamburg Mittlerer Landweg|Hamburg-Allermöhe|Hamburg-Nettelnburg|Hamburg-Bergedorf"/>
+	</s>
+	<s id="-7979896076133821978-2612050828-10">
+		<tl f="S" t="p" o="0S" c="S" n="47070"/>
+		<ar pt="2612050852" pp="1" l="S7" fb="S7" ppth="Hamburg-Bergedorf|Hamburg-Nettelnburg|Hamburg-Allermöhe|Hamburg Mittlerer Landweg|Hamburg Billwerder-Moorfleet|Hamburg-Tiefstack|Hamburg-Rothenburgsort|Hamburg Berliner Tor|Hamburg Hbf (S-Bahn)"/>
+		<dp pt="2612050853" pp="1" l="S7" fb="S7" ppth="Hamburg-Sternschanze"/>
+	</s>
+	<s id="-8099585508859254930-2612050833-8">
+		<tl f="S" t="p" o="0S" c="S" n="45071"/>
+		<ar pt="2612050848" pp="2" l="S5" fb="S5" ppth="Hamburg Elbgaustraße|Hamburg-Eidelstedt|Hamburg-Stellingen|Hamburg-Langenfelde|Hamburg Diebsteich|Hamburg Holstenstraße|Hamburg-Sternschanze"/>
+		<dp pt="2612050849" pp="2" l="S5" fb="S5" ppth="Hamburg Hbf (S-Bahn)|Hamburg-Hammerbrook|Hamburg Elbbrücken|Hamburg-Veddel|Hamburg-Wilhelmsburg|Hamburg-Harburg(S)|Hamburg-Harburg Rathaus|Hamburg-Heimfeld|Hamburg Neuwiedenthal|Hamburg-Neugraben"/>
+	</s>
+	<s id="-3902034346948166535-2612050838-2">
+		<tl f="S" t="p" o="0S" c="S" n="47069"/>
+		<ar pt="2612050840" pp="2" l="S7" fb="S7" ppth="Hamburg-Sternschanze"/>
+		<dp pt="2612050841" pp="2" l="S7" fb="S7" ppth="Hamburg Hbf (S-Bahn)|Hamburg Berliner Tor|Hamburg-Rothenburgsort|Hamburg-Tiefstack|Hamburg Billwerder-Moorfleet|Hamburg Mittlerer Landweg|Hamburg-Allermöhe|Hamburg-Nettelnburg|Hamburg-Bergedorf|Reinbek|Wohltorf|Aumühle"/>
+	</s>
+	<s id="-1221851120285684798-2612050839-2">
+		<tl f="N" t="p" o="800201" c="RE" n="11258"/>
+		<ar pt="2612050842" pp="3" l="RE7" fb="RE7" hi="1" wings="365509070552487928-2612050839" ppth="Hamburg Hbf"/>
+		<dp pt="2612050842" pp="3" l="RE7" fb="RE7" wings="365509070552487928-2612050839" ppth="Elmshorn|Neumünster|Einfeld|Bordesholm|Flintbek|Kiel Hbf"/>
+		<tra t="v" id="2219210951102856593" ref-to="365509070552487928-2612050839" s="a" o="p"/>
+	</s>
+	<s id="365509070552487928-2612050839-2">
+		<tl f="N" t="p" o="800201" c="RE" n="11158"/>
+		<ar pt="2612050842" pp="3" l="RE7" fb="RE7" hi="1" ppth="Hamburg Hbf"/>
+		<dp pt="2612050842" pp="3" l="RE7" fb="RE7" ppth="Elmshorn|Neumünster|Nortorf|Rendsburg|Owschlag|Schleswig|Jübek|Tarp|Flensburg"/>
+		<tra t="v" id="2219210951102856593" ref-from="-1221851120285684798-2612050839" s="a" o="p"/>
+	</s>
+	<s id="-5282580697553756461-2612050843-8">
+		<tl f="S" t="p" o="0S" c="S" n="45073"/>
+		<ar pt="2612050858" pp="2" l="S5" fb="S5" ppth="Hamburg Elbgaustraße|Hamburg-Eidelstedt|Hamburg-Stellingen|Hamburg-Langenfelde|Hamburg Diebsteich|Hamburg Holstenstraße|Hamburg-Sternschanze"/>
+		<dp pt="2612050859" pp="2" l="S5" fb="S5" ppth="Hamburg Hbf (S-Bahn)"/>
+	</s>
+	<s id="2955873578050098767-2612050848-2">
+		<tl f="S" t="p" o="0S" c="S" n="47071"/>
+		<ar pt="2612050850" pp="2" l="S7" fb="S7" ppth="Hamburg-Sternschanze"/>
+		<dp pt="2612050851" pp="2" l="S7" fb="S7" ppth="Hamburg Hbf (S-Bahn)|Hamburg Berliner Tor|Hamburg-Rothenburgsort|Hamburg-Tiefstack|Hamburg Billwerder-Moorfleet|Hamburg Mittlerer Landweg|Hamburg-Allermöhe|Hamburg-Nettelnburg|Hamburg-Bergedorf"/>
+	</s>
+	<s id="4871146528830203642-2612050856-2">
+		<tl f="D" t="p" o="O0" c="NBE" n="75510"/>
+		<ar pt="2612050858" pp="3" l="RB61" fb="RB61" hi="1" ppth="Hamburg Hbf"/>
+		<dp pt="2612050859" pp="3" l="RB61" fb="RB61" ppth="Pinneberg|Prisdorf|Tornesch|Elmshorn|Herzhorn|Glückstadt|Krempe|Kremperheide|Itzehoe"/>
+	</s>
+</timetable>
