@@ -1,0 +1,199 @@
+<?xml version="1.0" ?>
+<timetable station="München Ost">
+	<s id="-1151057268452720658-2612061137-17">
+		<tl f="F" t="p" o="80" c="ICE" n="1205"/>
+		<ar pt="2612061932" pp="8" fb="ICE 1205" ppth="Hamburg-Altona|Hamburg Hbf|Büchen|Ludwigslust|Wittenberge|Berlin-Spandau|Berlin Hbf|Berlin Südkreuz|Lutherstadt Wittenberg Hbf|Leipzig Hbf|Erfurt Hbf|Coburg|Nürnberg Hbf|Donauwörth|Augsburg Hbf|München Hbf"/>
+		<dp pt="2612061934" pp="8" fb="ICE 1205" ppth="Rosenheim|Kufstein|Wörgl Hbf|Jenbach|Innsbruck Hbf"/>
+	</s>
+	<s id="7396583960461598380-2612061705-11">
+		<tl f="D" t="p" o="M8" c="BRB" n="79038"/>
+		<ar pt="2612061900" pp="6" l="RE5" fb="RE5" ppth="Salzburg Hbf|Freilassing|Teisendorf|Traunstein|Bergen(Oberbay)|Übersee|Bernau a Chiemsee|Prien am Chiemsee|Bad Endorf|Rosenheim"/>
+		<dp pt="2612061901" pp="6" l="RE5" fb="RE5" ppth="München Hbf Gl.5-10"/>
+	</s>
+	<s id="-2542295104078215143-2612061802-12">
+		<tl f="D" t="p" o="M8" c="BRB" n="79086"/>
+		<ar pt="2612061911" pp="6" l="RB54" fb="RB54" ppth="Kufstein|Kiefersfelden|Oberaudorf|Flintsbach|Brannenburg|Raubling|Rosenheim|Großkarolinenfeld|Ostermünchen|Aßling(Oberbay)|Grafing Bahnhof"/>
+		<dp pt="2612061913" pp="6" l="RB54" fb="RB54" ppth="München Hbf Gl.5-10"/>
+	</s>
+	<s id="7604774448480483612-2612061811-20">
+		<tl f="S" t="p" o="800725" c="S" n="6197"/>
+		<ar pt="2612061904" pp="4" l="S1" fb="S1" ppth="München Flughafen Terminal|München Flughafen Besucherpark|Neufahrn(b Freising)|Eching|Lohhof|Unterschleißheim|Oberschleißheim|München-Feldmoching|München-Fasanerie|München-Moosach|München-Laim|München Hirschgarten|München Donnersbergerbrücke|München Hackerbrücke|München Hbf (tief)|München Karlsplatz|München Marienplatz|München Isartor|München Rosenheimer Platz"/>
+		<dp pt="2612061904" pp="4" l="S1" fb="S1" ppth="München Leuchtenbergring"/>
+		<tra t="v" id="5357824961787383511" ref-from="-7165832845621400146-2612061814" s="a" o="p"/>
+	</s>
+	<s id="-7165832845621400146-2612061814-20">
+		<tl f="S" t="p" o="800725" c="S" n="6997"/>
+		<ar pt="2612061904" pp="4" l="S1" fb="S1" wings="7604774448480483612-2612061811" ppth="Freising|Pulling(b Freising)|Neufahrn(b Freising)|Eching|Lohhof|Unterschleißheim|Oberschleißheim|München-Feldmoching|München-Fasanerie|München-Moosach|München-Laim|München Hirschgarten|München Donnersbergerbrücke|München Hackerbrücke|München Hbf (tief)|München Karlsplatz|München Marienplatz|München Isartor|München Rosenheimer Platz"/>
+		<dp pt="2612061904" pp="4" l="S1" fb="S1" wings="7604774448480483612-2612061811" ppth="München Leuchtenbergring"/>
+		<tra t="v" id="5357824961787383511" ref-to="7604774448480483612-2612061811" s="a" o="p"/>
+	</s>
+	<s id="-4230099790423828631-2612061818-12">
+		<tl f="S" t="p" o="800725" c="S" n="9666"/>
+		<ar pt="2612061908" pp="13" l="S2" fb="S2" ppth="Erding|Altenerding|Aufhausen(b Erding)|St Koloman|Ottenhofen(Oberbay)|Markt Schwaben|Poing|Grub(Oberbay)|Heimstetten|Feldkirchen(b München)|München-Riem"/>
+	</s>
+	<s id="-818412635159557894-2612061822-15">
+		<tl f="S" t="p" o="800725" c="S" n="6596"/>
+		<ar pt="2612061901" pp="3" l="S5" fb="S5" ppth="Kreuzstraße|Großhelfendorf|Peiß|Aying|Dürrnhaar|Höhenkirchen-Siegertsbrunn|Wächterhof|Hohenbrunn|Ottobrunn|Neubiberg|München-Neuperlach Süd|München-Perlach|München-Giesing|München St.Martin-Str."/>
+	</s>
+	<s id="-4425676984519437689-2612061830-18">
+		<tl f="S" t="p" o="800725" c="S" n="6397"/>
+		<ar pt="2612061907" pp="4" l="S3" fb="S3" ppth="Maisach|Gernlinden|Esting|Olching|Gröbenzell|München-Lochhausen|München-Langwied|München-Pasing|München-Laim|München Hirschgarten|München Donnersbergerbrücke|München Hackerbrücke|München Hbf (tief)|München Karlsplatz|München Marienplatz|München Isartor|München Rosenheimer Platz"/>
+		<dp pt="2612061910" pp="4" l="S3" fb="S3" ppth="München St.Martin-Str.|München-Giesing|München-Fasangarten|Fasanenpark|Unterhaching|Taufkirchen|Furth(b Deisenhofen)|Deisenhofen|Sauerlach|Otterfing|Holzkirchen"/>
+	</s>
+	<s id="-5568179436483224641-2612061835-20">
+		<tl f="S" t="p" o="800725" c="S" n="6199"/>
+		<ar pt="2612061924" pp="4" l="S1" fb="S1" ppth="München Flughafen Terminal|München Flughafen Besucherpark|Neufahrn(b Freising)|Eching|Lohhof|Unterschleißheim|Oberschleißheim|München-Feldmoching|München-Fasanerie|München-Moosach|München-Laim|München Hirschgarten|München Donnersbergerbrücke|München Hackerbrücke|München Hbf (tief)|München Karlsplatz|München Marienplatz|München Isartor|München Rosenheimer Platz"/>
+		<dp pt="2612061924" pp="4" l="S1" fb="S1" ppth="München Leuchtenbergring"/>
+	</s>
+	<s id="1939511381002620753-2612061835-12">
+		<tl f="S" t="p" o="800725" c="S" n="6396"/>
+		<ar pt="2612061906" pp="3" l="S3" fb="S3" ppth="Holzkirchen|Otterfing|Sauerlach|Deisenhofen|Furth(b Deisenhofen)|Taufkirchen|Unterhaching|Fasanenpark|München-Fasangarten|München-Giesing|München St.Martin-Str."/>
+		<dp pt="2612061908" pp="3" l="S3" fb="S3" ppth="München Rosenheimer Platz|München Isartor|München Marienplatz|München Karlsplatz|München Hbf (tief)|München Hackerbrücke|München Donnersbergerbrücke|München Hirschgarten|München-Laim|München-Pasing|München-Langwied|München-Lochhausen|Gröbenzell|Olching|Esting|Gernlinden|Maisach|Malching(Oberbay)|Mammendorf"/>
+	</s>
+	<s id="4649695111931455526-2612061844-10">
+		<tl f="S" t="p" o="800725" c="S" n="6896"/>
+		<ar pt="2612061913" pp="1" l="S8" fb="S8" ppth="München Flughafen Terminal|München Flughafen Besucherpark|Hallbergmoos|Ismaning|Unterföhring|München-Johanneskirchen|München-Englschalking|München-Daglfing|München Leuchtenbergring"/>
+		<dp pt="2612061915" pp="1" l="S8" fb="S8" ppth="München Rosenheimer Platz|München Isartor|München Marienplatz|München Karlsplatz|München Hbf (tief)|München Hackerbrücke"/>
+	</s>
+	<s id="-6542638196770860528-2612061844-20">
+		<tl f="S" t="p" o="800725" c="S" n="6399"/>
+		<ar pt="2612061927" pp="4" l="S3" fb="S3" ppth="Mammendorf|Malching(Oberbay)|Maisach|Gernlinden|Esting|Olching|Gröbenzell|München-Lochhausen|München-Langwied|München-Pasing|München-Laim|München Hirschgarten|München Donnersbergerbrücke|München Hackerbrücke|München Hbf (tief)|München Karlsplatz|München Marienplatz|München Isartor|München Rosenheimer Platz"/>
+		<dp pt="2612061930" pp="4" l="S3" fb="S3" ppth="München St.Martin-Str.|München-Giesing|München-Fasangarten|Fasanenpark|Unterhaching|Taufkirchen|Furth(b Deisenhofen)|Deisenhofen"/>
+	</s>
+	<s id="-6840498018016553435-2612061851-7">
+		<tl f="S" t="p" o="800725" c="S" n="6897"/>
+		<ar pt="2612061902" pp="5" l="S8" fb="S8" ppth="München Hackerbrücke|München Hbf (tief)|München Karlsplatz|München Marienplatz|München Isartor|München Rosenheimer Platz"/>
+		<dp pt="2612061902" pp="5" l="S8" fb="S8" ppth="München Leuchtenbergring|München-Daglfing|München-Englschalking|München-Johanneskirchen|Unterföhring|Ismaning|Hallbergmoos|München Flughafen Besucherpark|München Flughafen Terminal"/>
+	</s>
+	<s id="-7534997951229337561-2612061851-20">
+		<tl f="S" t="p" o="800725" c="S" n="8101"/>
+		<ar pt="2612061944" pp="4" l="S1" fb="S1" wings="-4357496410094195573-2612061855" ppth="München Flughafen Terminal|München Flughafen Besucherpark|Neufahrn(b Freising)|Eching|Lohhof|Unterschleißheim|Oberschleißheim|München-Feldmoching|München-Fasanerie|München-Moosach|München-Laim|München Hirschgarten|München Donnersbergerbrücke|München Hackerbrücke|München Hbf (tief)|München Karlsplatz|München Marienplatz|München Isartor|München Rosenheimer Platz"/>
+		<dp pt="2612061944" pp="4" l="S1" fb="S1" wings="-4357496410094195573-2612061855" ppth="München Leuchtenbergring"/>
+		<tra t="v" id="6007402098512562135" ref-to="-4357496410094195573-2612061855" s="a" o="p"/>
+	</s>
+	<s id="-4357496410094195573-2612061855-20">
+		<tl f="S" t="p" o="800725" c="S" n="8901"/>
+		<ar pt="2612061944" pp="4" l="S1" fb="S1" ppth="Freising|Pulling(b Freising)|Neufahrn(b Freising)|Eching|Lohhof|Unterschleißheim|Oberschleißheim|München-Feldmoching|München-Fasanerie|München-Moosach|München-Laim|München Hirschgarten|München Donnersbergerbrücke|München Hackerbrücke|München Hbf (tief)|München Karlsplatz|München Marienplatz|München Isartor|München Rosenheimer Platz"/>
+		<dp pt="2612061944" pp="4" l="S1" fb="S1" ppth="München Leuchtenbergring"/>
+		<tra t="v" id="6007402098512562135" ref-from="-7534997951229337561-2612061851" s="a" o="p"/>
+	</s>
+	<s id="444444956001384161-2612061856-7">
+		<tl f="S" t="p" o="800725" c="S" n="9668"/>
+		<ar pt="2612061928" pp="13" l="S2" fb="S2" ppth="Markt Schwaben|Poing|Grub(Oberbay)|Heimstetten|Feldkirchen(b München)|München-Riem"/>
+	</s>
+	<s id="-8077887208496712955-2612061858-12">
+		<tl f="S" t="p" o="800725" c="S" n="9670"/>
+		<ar pt="2612061948" pp="13" l="S2" fb="S2" ppth="Erding|Altenerding|Aufhausen(b Erding)|St Koloman|Ottenhofen(Oberbay)|Markt Schwaben|Poing|Grub(Oberbay)|Heimstetten|Feldkirchen(b München)|München-Riem"/>
+	</s>
+	<s id="-1499178343900638039-2612061901-10">
+		<tl f="S" t="p" o="800725" c="S" n="6598"/>
+		<ar pt="2612061921" pp="3" l="S5" fb="S5" ppth="Höhenkirchen-Siegertsbrunn|Wächterhof|Hohenbrunn|Ottobrunn|Neubiberg|München-Neuperlach Süd|München-Perlach|München-Giesing|München St.Martin-Str."/>
+	</s>
+	<s id="12711369130144860-2612061902-1">
+		<tl f="S" t="p" o="800725" c="S" n="9667"/>
+		<dp pt="2612061902" pp="13" l="S2" fb="S2" ppth="München-Riem|Feldkirchen(b München)|Heimstetten|Grub(Oberbay)|Poing|Markt Schwaben|Ottenhofen(Oberbay)|St Koloman|Aufhausen(b Erding)|Altenerding|Erding"/>
+	</s>
+	<s id="7560622232601537327-2612061904-10">
+		<tl f="S" t="p" o="800725" c="S" n="6898"/>
+		<ar pt="2612061933" pp="1" l="S8" fb="S8" ppth="München Flughafen Terminal|München Flughafen Besucherpark|Hallbergmoos|Ismaning|Unterföhring|München-Johanneskirchen|München-Englschalking|München-Daglfing|München Leuchtenbergring"/>
+		<dp pt="2612061935" pp="1" l="S8" fb="S8" ppth="München Rosenheimer Platz|München Isartor|München Marienplatz|München Karlsplatz|München Hbf (tief)|München Hackerbrücke"/>
+	</s>
+	<s id="4366605347875783073-2612061904-20">
+		<tl f="S" t="p" o="800725" c="S" n="8301"/>
+		<ar pt="2612061947" pp="4" l="S3" fb="S3" ppth="Mammendorf|Malching(Oberbay)|Maisach|Gernlinden|Esting|Olching|Gröbenzell|München-Lochhausen|München-Langwied|München-Pasing|München-Laim|München Hirschgarten|München Donnersbergerbrücke|München Hackerbrücke|München Hbf (tief)|München Karlsplatz|München Marienplatz|München Isartor|München Rosenheimer Platz"/>
+		<dp pt="2612061950" pp="4" l="S3" fb="S3" ppth="München St.Martin-Str.|München-Giesing|München-Fasangarten|Fasanenpark|Unterhaching|Taufkirchen|Furth(b Deisenhofen)|Deisenhofen|Sauerlach|Otterfing|Holzkirchen"/>
+	</s>
+	<s id="380831375334517475-2612061910-9">
+		<tl f="S" t="p" o="800725" c="S" n="6398"/>
+		<ar pt="2612061926" pp="3" l="S3" fb="S3" ppth="Deisenhofen|Furth(b Deisenhofen)|Taufkirchen|Unterhaching|Fasanenpark|München-Fasangarten|München-Giesing|München St.Martin-Str."/>
+		<dp pt="2612061928" pp="3" l="S3" fb="S3" ppth="München Rosenheimer Platz|München Isartor|München Marienplatz|München Karlsplatz|München Hbf (tief)|München Hackerbrücke|München Donnersbergerbrücke|München Hirschgarten|München-Laim|München-Pasing|München-Langwied|München-Lochhausen|Gröbenzell|Olching|Esting|Gernlinden|Maisach"/>
+	</s>
+	<s id="2253580202107813295-2612061911-12">
+		<tl f="S" t="p" o="800725" c="S" n="8500"/>
+		<ar pt="2612061941" pp="3" l="S5" fb="S5" ppth="Aying|Dürrnhaar|Höhenkirchen-Siegertsbrunn|Wächterhof|Hohenbrunn|Ottobrunn|Neubiberg|München-Neuperlach Süd|München-Perlach|München-Giesing|München St.Martin-Str."/>
+	</s>
+	<s id="8542414022246241513-2612061911-7">
+		<tl f="S" t="p" o="800725" c="S" n="6899"/>
+		<ar pt="2612061922" pp="5" l="S8" fb="S8" ppth="München Hackerbrücke|München Hbf (tief)|München Karlsplatz|München Marienplatz|München Isartor|München Rosenheimer Platz"/>
+		<dp pt="2612061922" pp="5" l="S8" fb="S8" ppth="München Leuchtenbergring|München-Daglfing|München-Englschalking|München-Johanneskirchen|Unterföhring|Ismaning|Hallbergmoos|München Flughafen Besucherpark|München Flughafen Terminal"/>
+	</s>
+	<s id="-1588950420558258284-2612061911-2">
+		<tl f="S" t="p" o="800725" c="S" n="6196"/>
+		<ar pt="2612061913" pp="2" l="S1" fb="S1" wings="-7625474067953204567-2612061911" ppth="München Leuchtenbergring"/>
+		<dp pt="2612061913" pp="2" l="S1" fb="S1" wings="-7625474067953204567-2612061911" ppth="München Rosenheimer Platz|München Isartor|München Marienplatz|München Karlsplatz|München Hbf (tief)|München Hackerbrücke|München Donnersbergerbrücke|München Hirschgarten|München-Laim|München-Moosach|München-Fasanerie|München-Feldmoching|Oberschleißheim|Unterschleißheim|Lohhof|Eching|Neufahrn(b Freising)|Pulling(b Freising)|Freising"/>
+		<tra t="v" id="-4844444620678749835" ref-to="-7625474067953204567-2612061911" s="a" o="p"/>
+	</s>
+	<s id="-7625474067953204567-2612061911-2">
+		<tl f="S" t="p" o="800725" c="S" n="6996"/>
+		<ar pt="2612061913" pp="2" l="S1" fb="S1" ppth="München Leuchtenbergring"/>
+		<dp pt="2612061913" pp="2" l="S1" fb="S1" ppth="München Rosenheimer Platz|München Isartor|München Marienplatz|München Karlsplatz|München Hbf (tief)|München Hackerbrücke|München Donnersbergerbrücke|München Hirschgarten|München-Laim|München-Moosach|München-Fasanerie|München-Feldmoching|Oberschleißheim|Unterschleißheim|Lohhof|Eching|Neufahrn(b Freising)|München Flughafen Besucherpark|München Flughafen Terminal"/>
+		<tra t="v" id="-4844444620678749835" ref-from="-1588950420558258284-2612061911" s="a" o="p"/>
+	</s>
+	<s id="-3948717237592660500-2612061912-2">
+		<tl t="p" o="80" c="RJ" n="1293"/>
+		<ar pt="2612061922" pp="8" fb="RJ 1293" hi="1" ppth="München Hbf"/>
+		<dp pt="2612061924" pp="8" fb="RJ 1293" ppth="Rosenheim|Prien am Chiemsee|Traunstein|Freilassing|Salzburg Hbf"/>
+	</s>
+	<s id="-8795185061235240370-2612061915-12">
+		<tl f="S" t="p" o="800725" c="S" n="8300"/>
+		<ar pt="2612061946" pp="3" l="S3" fb="S3" ppth="Holzkirchen|Otterfing|Sauerlach|Deisenhofen|Furth(b Deisenhofen)|Taufkirchen|Unterhaching|Fasanenpark|München-Fasangarten|München-Giesing|München St.Martin-Str."/>
+		<dp pt="2612061948" pp="3" l="S3" fb="S3" ppth="München Rosenheimer Platz|München Isartor|München Marienplatz|München Karlsplatz|München Hbf (tief)|München Hackerbrücke|München Donnersbergerbrücke|München Hirschgarten|München-Laim|München-Pasing|München-Langwied|München-Lochhausen|Gröbenzell|Olching|Esting|Gernlinden|Maisach|Malching(Oberbay)|Mammendorf"/>
+	</s>
+	<s id="-8354076399260477979-2612061916-1">
+		<tl f="S" t="p" o="800725" c="S" n="6597"/>
+		<dp pt="2612061916" pp="4" l="S5" fb="S5" ppth="München St.Martin-Str.|München-Giesing|München-Perlach|München-Neuperlach Süd|Neubiberg|Ottobrunn|Hohenbrunn|Wächterhof|Höhenkirchen-Siegertsbrunn|Dürrnhaar|Aying"/>
+	</s>
+	<s id="-366552507141147396-2612061922-1">
+		<tl f="S" t="p" o="800725" c="S" n="9669"/>
+		<dp pt="2612061922" pp="13" l="S2" fb="S2" ppth="München-Riem|Feldkirchen(b München)|Heimstetten|Grub(Oberbay)|Poing|Markt Schwaben|Ottenhofen(Oberbay)|St Koloman|Aufhausen(b Erding)|Altenerding|Erding"/>
+	</s>
+	<s id="9073893419750899679-2612061924-10">
+		<tl f="S" t="p" o="800725" c="S" n="8800"/>
+		<ar pt="2612061953" pp="1" l="S8" fb="S8" ppth="München Flughafen Terminal|München Flughafen Besucherpark|Hallbergmoos|Ismaning|Unterföhring|München-Johanneskirchen|München-Englschalking|München-Daglfing|München Leuchtenbergring"/>
+		<dp pt="2612061955" pp="1" l="S8" fb="S8" ppth="München Rosenheimer Platz|München Isartor|München Marienplatz|München Karlsplatz|München Hbf (tief)|München Hackerbrücke"/>
+	</s>
+	<s id="-3504767760988412528-2612061931-7">
+		<tl f="S" t="p" o="800725" c="S" n="8801"/>
+		<ar pt="2612061942" pp="5" l="S8" fb="S8" ppth="München Hackerbrücke|München Hbf (tief)|München Karlsplatz|München Marienplatz|München Isartor|München Rosenheimer Platz"/>
+		<dp pt="2612061942" pp="5" l="S8" fb="S8" ppth="München Leuchtenbergring|München-Daglfing|München-Englschalking|München-Johanneskirchen|Unterföhring|Ismaning|Hallbergmoos|München Flughafen Besucherpark|München Flughafen Terminal"/>
+	</s>
+	<s id="4300500849233325579-2612061931-2">
+		<tl f="S" t="p" o="800725" c="S" n="6998"/>
+		<ar pt="2612061933" pp="2" l="S1" fb="S1" ppth="München Leuchtenbergring"/>
+		<dp pt="2612061933" pp="2" l="S1" fb="S1" ppth="München Rosenheimer Platz|München Isartor|München Marienplatz|München Karlsplatz|München Hbf (tief)|München Hackerbrücke|München Donnersbergerbrücke|München Hirschgarten|München-Laim|München-Moosach|München-Fasanerie|München-Feldmoching|Oberschleißheim|Unterschleißheim|Lohhof|Eching|Neufahrn(b Freising)|München Flughafen Besucherpark|München Flughafen Terminal"/>
+	</s>
+	<s id="-2988975430466961074-2612061936-1">
+		<tl f="S" t="p" o="800725" c="S" n="6599"/>
+		<dp pt="2612061936" pp="4" l="S5" fb="S5" ppth="München St.Martin-Str.|München-Giesing|München-Perlach|München-Neuperlach Süd|Neubiberg|Ottobrunn|Hohenbrunn|Wächterhof|Höhenkirchen-Siegertsbrunn"/>
+	</s>
+	<s id="359750839819851966-2612061938-2">
+		<tl f="D" t="p" o="M8" c="BRB" n="79089"/>
+		<ar pt="2612061946" pp="8" l="RB54" fb="RB54" ppth="München Hbf Gl.5-10"/>
+		<dp pt="2612061947" pp="8" l="RB54" fb="RB54" ppth="Grafing Bahnhof|Aßling(Oberbay)|Ostermünchen|Großkarolinenfeld|Rosenheim|Raubling|Brannenburg|Flintsbach|Oberaudorf|Kiefersfelden|Kufstein"/>
+	</s>
+	<s id="-3883757989998492602-2612061942-1">
+		<tl f="S" t="p" o="800725" c="S" n="9671"/>
+		<dp pt="2612061942" pp="13" l="S2" fb="S2" ppth="München-Riem|Feldkirchen(b München)|Heimstetten|Grub(Oberbay)|Poing|Markt Schwaben"/>
+	</s>
+	<s id="5415590645821435174-2612061947-2">
+		<tl f="D" t="p" o="M8" c="BRB" n="79041"/>
+		<ar pt="2612061954" pp="8" l="RE5" fb="RE5" ppth="München Hbf Gl.5-10"/>
+		<dp pt="2612061956" pp="8" l="RE5" fb="RE5" ppth="Rosenheim|Bad Endorf|Prien am Chiemsee|Bernau a Chiemsee|Übersee|Bergen(Oberbay)|Traunstein|Teisendorf|Freilassing|Salzburg Hbf"/>
+	</s>
+	<s id="4927492851915569519-2612061951-2">
+		<tl f="S" t="p" o="800725" c="S" n="8100"/>
+		<ar pt="2612061953" pp="2" l="S1" fb="S1" wings="-6129136354291512766-2612061951" ppth="München Leuchtenbergring"/>
+		<dp pt="2612061953" pp="2" l="S1" fb="S1" wings="-6129136354291512766-2612061951" ppth="München Rosenheimer Platz|München Isartor|München Marienplatz|München Karlsplatz|München Hbf (tief)|München Hackerbrücke|München Donnersbergerbrücke|München Hirschgarten|München-Laim|München-Moosach|München-Fasanerie|München-Feldmoching|Oberschleißheim|Unterschleißheim|Lohhof|Eching|Neufahrn(b Freising)|Pulling(b Freising)|Freising"/>
+		<tra t="v" id="-8756581385808786942" ref-to="-6129136354291512766-2612061951" s="a" o="p"/>
+	</s>
+	<s id="-6129136354291512766-2612061951-2">
+		<tl f="S" t="p" o="800725" c="S" n="8900"/>
+		<ar pt="2612061953" pp="2" l="S1" fb="S1" ppth="München Leuchtenbergring"/>
+		<dp pt="2612061953" pp="2" l="S1" fb="S1" ppth="München Rosenheimer Platz|München Isartor|München Marienplatz|München Karlsplatz|München Hbf (tief)|München Hackerbrücke|München Donnersbergerbrücke|München Hirschgarten|München-Laim|München-Moosach|München-Fasanerie|München-Feldmoching|Oberschleißheim|Unterschleißheim|Lohhof|Eching|Neufahrn(b Freising)|München Flughafen Besucherpark|München Flughafen Terminal"/>
+		<tra t="v" id="-8756581385808786942" ref-from="4927492851915569519-2612061951" s="a" o="p"/>
+	</s>
+	<s id="6820984213159542519-2612061956-1">
+		<tl f="S" t="p" o="800725" c="S" n="8501"/>
+		<dp pt="2612061956" pp="4" l="S5" fb="S5" ppth="München St.Martin-Str.|München-Giesing|München-Perlach|München-Neuperlach Süd|Neubiberg|Ottobrunn|Hohenbrunn|Wächterhof|Höhenkirchen-Siegertsbrunn|Dürrnhaar|Aying|Peiß|Großhelfendorf|Kreuzstraße"/>
+	</s>
+</timetable>

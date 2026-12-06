@@ -1,0 +1,92 @@
+<?xml version="1.0" ?>
+<timetable station="Bruchsal">
+	<s id="2153398283645066018-2612061936-17">
+		<tl f="N" t="p" o="SBSRB" c="RB" n="19630"/>
+		<ar pt="2612062022" pp="6" l="RB71" fb="RB71" ppth="Mühlacker|Ötisheim|Maulbronn West|Ölbronn-Dürrn|Knittlingen-Kleinvillars|Bretten-Ruit|Bretten Rechberg|Bretten|Diedelsheim|Gondelsheim(Baden)|Gondelsheim Schlossstadion|Helmsheim|Heidelsheim|Heidelsheim Nord|Bruchsal Schlachthof|Bruchsal Tunnelstraße"/>
+	</s>
+	<s id="335778454263660256-2612061940-13">
+		<tl f="D" t="p" o="A6" c="AVG" n="85261"/>
+		<ar pt="2612062006" pp="1b" l="S32" fb="S32" wings="8887106759377830378-2612061943" ppth="Menzingen(Baden)|Bahnbrücken|Gochsheim(Baden)|Münzesheim Ost|Münzesheim|Oberöwisheim|Unteröwisheim Bf|Unteröwisheim M.-Luther-Str.|Ubstadt Salzbrunnenstr|Ubstadt Ort|Bruchsal Stegwiesen|Bruchsal Schloßgarten"/>
+		<dp pt="2612062010" pp="1b" l="S32" fb="S32" wings="8887106759377830378-2612061943" ppth="Bruchsal Bildungszentrum|Untergrombach|Weingarten(Baden)|Karlsruhe-Durlach|Karlsruhe Hbf"/>
+		<tra t="v" id="-4787764543170034689" ref-to="8887106759377830378-2612061943" s="a" o="p"/>
+	</s>
+	<s id="8887106759377830378-2612061943-11">
+		<tl f="D" t="p" o="A6" c="AVG" n="85161"/>
+		<ar pt="2612062006" pp="1b" l="S31" fb="S31" ppth="Odenheim Bf|Odenheim West|Zeutern Ost|Zeutern Bf|Zeutern Sportplatz|Stettfeld(Baden)|Ubstadt Uhlandstr.|Ubstadt Ort|Bruchsal Stegwiesen|Bruchsal Schloßgarten"/>
+		<dp pt="2612062010" pp="1b" l="S31" fb="S31" ppth="Bruchsal Bildungszentrum|Untergrombach|Weingarten(Baden)|Karlsruhe-Durlach|Karlsruhe Hbf"/>
+		<tra t="v" id="-4787764543170034689" ref-from="335778454263660256-2612061940" s="a" o="p"/>
+	</s>
+	<s id="-6740352475235781878-2612061943-6">
+		<tl f="D" t="p" o="A6" c="AVG" n="85256"/>
+		<ar pt="2612062005" pp="2a" l="S31" fb="S31" ppth="Karlsruhe Hbf|Karlsruhe-Durlach|Weingarten(Baden)|Untergrombach|Bruchsal Bildungszentrum"/>
+		<dp pt="2612062012" pp="2a" l="S31" fb="S31" ppth="Bruchsal Schloßgarten|Bruchsal Stegwiesen|Ubstadt Ort|Ubstadt Uhlandstr.|Stettfeld(Baden)|Zeutern Sportplatz|Zeutern Bf|Zeutern Ost|Odenheim West|Odenheim Bf"/>
+		<tra t="v" id="-1392142835142652500" ref-from="-4569603207724384373-2612061943" s="a" o="p"/>
+	</s>
+	<s id="-4569603207724384373-2612061943-6">
+		<tl f="D" t="p" o="A6" c="AVG" n="85156"/>
+		<ar pt="2612062005" pp="2a" l="S32" fb="S32" wings="-6740352475235781878-2612061943" ppth="Karlsruhe Hbf|Karlsruhe-Durlach|Weingarten(Baden)|Untergrombach|Bruchsal Bildungszentrum"/>
+		<dp pt="2612062012" pp="2a" l="S32" fb="S32" wings="-6740352475235781878-2612061943" ppth="Bruchsal Schloßgarten|Bruchsal Stegwiesen|Ubstadt Ort|Ubstadt Salzbrunnenstr|Unteröwisheim M.-Luther-Str.|Unteröwisheim Bf|Oberöwisheim|Münzesheim|Münzesheim Ost|Gochsheim(Baden)|Bahnbrücken|Menzingen(Baden)"/>
+		<tra t="v" id="-1392142835142652500" ref-to="-6740352475235781878-2612061943" s="a" o="p"/>
+	</s>
+	<s id="5019453350994768166-2612061948-10">
+		<tl f="S" t="p" o="801539" c="S" n="16031"/>
+		<ar pt="2612062014" pp="4" l="S3" fb="S3" ppth="Heidelberg Hbf|Heidelberg-Kirchheim/Rohrbach|St Ilgen-Sandhausen|Wiesloch-Walldorf|Rot-Malsch|Bad Schönborn-Kronau|Bad Schönborn Süd|Stettfeld-Weiher|Ubstadt-Weiher"/>
+		<dp pt="2612062016" pp="4" l="S3" fb="S3" ppth="Bruchsal Bildungszentrum|Untergrombach|Weingarten(Baden)|Karlsruhe-Durlach|Karlsruhe Hbf"/>
+	</s>
+	<s id="-5789718587753223963-2612061949-11">
+		<tl f="S" t="p" o="801539" c="S" n="38480"/>
+		<ar pt="2612062021" pp="5a" l="S33" fb="S33" ppth="Germersheim|Germersheim Mitte/Rhein|Rheinsheim|Philippsburg(Baden)|Huttenheim|Graben-Neudorf Nord|Graben-Neudorf|Karlsdorf|Bruchsal Am Mantel|Bruchsal Sportzentrum"/>
+	</s>
+	<s id="219968071293818406-2612062010-4">
+		<tl f="N" t="p" o="800572" c="RE" n="15993"/>
+		<ar pt="2612062028" pp="4" l="RE73" fb="RE73" ppth="Heidelberg Hbf|Wiesloch-Walldorf|Bad Schönborn-Kronau"/>
+		<dp pt="2612062030" pp="4" l="RE73" fb="RE73" ppth="Karlsruhe-Durlach|Karlsruhe Hbf"/>
+	</s>
+	<s id="4746594305965222726-2612062013-3">
+		<tl f="N" t="p" o="800572" c="RE" n="15992"/>
+		<ar pt="2612062025" pp="3b" l="RE73" fb="RE73" ppth="Karlsruhe Hbf|Karlsruhe-Durlach"/>
+		<dp pt="2612062026" pp="3b" l="RE73" fb="RE73" ppth="Bad Schönborn-Kronau|Wiesloch-Walldorf|Heidelberg Hbf"/>
+	</s>
+	<s id="-1493460540613565292-2612062017-5">
+		<tl f="S" t="p" o="801539" c="S" n="38362"/>
+		<ar pt="2612062033" pp="1" l="S3" fb="S3" ppth="Karlsruhe Hbf|Karlsruhe-Durlach|Weingarten(Baden)|Untergrombach"/>
+		<dp pt="2612062040" pp="1" l="S3" fb="S3" ppth="Ubstadt-Weiher|Stettfeld-Weiher|Bad Schönborn Süd|Bad Schönborn-Kronau|Rot-Malsch|Wiesloch-Walldorf|St Ilgen-Sandhausen|Heidelberg-Kirchheim/Rohrbach|Heidelberg Hbf"/>
+	</s>
+	<s id="769683721977841151-2612062020-13">
+		<tl f="D" t="p" o="A6" c="AVG" n="85263"/>
+		<ar pt="2612062046" pp="1b" l="S32" fb="S32" wings="2367415444784509183-2612062023" ppth="Menzingen(Baden)|Bahnbrücken|Gochsheim(Baden)|Münzesheim Ost|Münzesheim|Oberöwisheim|Unteröwisheim Bf|Unteröwisheim M.-Luther-Str.|Ubstadt Salzbrunnenstr|Ubstadt Ort|Bruchsal Stegwiesen|Bruchsal Schloßgarten"/>
+		<dp pt="2612062051" pp="1b" l="S32" fb="S32" wings="2367415444784509183-2612062023" ppth="Bruchsal Bildungszentrum|Untergrombach|Weingarten(Baden)|Karlsruhe-Durlach|Karlsruhe Hbf"/>
+		<tra t="v" id="-7433076335013207412" ref-to="2367415444784509183-2612062023" s="a" o="p"/>
+	</s>
+	<s id="2367415444784509183-2612062023-11">
+		<tl f="D" t="p" o="A6" c="AVG" n="85163"/>
+		<ar pt="2612062046" pp="1b" l="S31" fb="S31" ppth="Odenheim Bf|Odenheim West|Zeutern Ost|Zeutern Bf|Zeutern Sportplatz|Stettfeld(Baden)|Ubstadt Uhlandstr.|Ubstadt Ort|Bruchsal Stegwiesen|Bruchsal Schloßgarten"/>
+		<dp pt="2612062051" pp="1b" l="S31" fb="S31" ppth="Bruchsal Bildungszentrum|Untergrombach|Weingarten(Baden)|Karlsruhe-Durlach|Karlsruhe Hbf"/>
+		<tra t="v" id="-7433076335013207412" ref-from="769683721977841151-2612062020" s="a" o="p"/>
+	</s>
+	<s id="4350796558144008514-2612062028-6">
+		<tl f="D" t="p" o="A6" c="AVG" n="85258"/>
+		<ar pt="2612062049" pp="3" l="S31" fb="S31" wings="-2140667124700477248-2612062028" ppth="Karlsruhe Hbf|Karlsruhe-Durlach|Weingarten(Baden)|Untergrombach|Bruchsal Bildungszentrum"/>
+		<dp pt="2612062052" pp="3" l="S31" fb="S31" wings="-2140667124700477248-2612062028" ppth="Bruchsal Schloßgarten|Bruchsal Stegwiesen|Ubstadt Ort|Ubstadt Uhlandstr.|Stettfeld(Baden)|Zeutern Sportplatz|Zeutern Bf|Zeutern Ost|Odenheim West|Odenheim Bf"/>
+		<tra t="v" id="-731683728119879468" ref-to="-2140667124700477248-2612062028" s="a" o="p"/>
+	</s>
+	<s id="-2140667124700477248-2612062028-6">
+		<tl f="D" t="p" o="A6" c="AVG" n="85158"/>
+		<ar pt="2612062049" pp="3a" l="S32" fb="S32" ppth="Karlsruhe Hbf|Karlsruhe-Durlach|Weingarten(Baden)|Untergrombach|Bruchsal Bildungszentrum"/>
+		<dp pt="2612062052" pp="3a" l="S32" fb="S32" ppth="Bruchsal Schloßgarten|Bruchsal Stegwiesen|Ubstadt Ort|Ubstadt Salzbrunnenstr|Unteröwisheim M.-Luther-Str.|Unteröwisheim Bf|Oberöwisheim|Münzesheim|Münzesheim Ost|Gochsheim(Baden)|Bahnbrücken|Menzingen(Baden)"/>
+		<tra t="v" id="-731683728119879468" ref-from="4350796558144008514-2612062028" s="a" o="p"/>
+	</s>
+	<s id="-3858702906398421002-2612062033-4">
+		<tl f="N" t="p" o="SBSRE" c="RE" n="19655"/>
+		<ar pt="2612062054" pp="4" l="RE71" fb="RE71" ppth="Heidelberg Hbf|Wiesloch-Walldorf|Bad Schönborn-Kronau"/>
+		<dp pt="2612062059" pp="4" l="RE71" fb="RE71" ppth="Bretten|Mühlacker"/>
+	</s>
+	<s id="-3733211430880434690-2612062035-1">
+		<tl f="N" t="p" o="SBSRB" c="RB" n="19637"/>
+		<dp pt="2612062035" pp="6" l="RB71" fb="RB71" ppth="Bruchsal Tunnelstraße|Bruchsal Schlachthof|Heidelsheim Nord|Heidelsheim|Helmsheim|Gondelsheim Schlossstadion|Gondelsheim(Baden)|Diedelsheim|Bretten|Bretten Rechberg|Bretten-Ruit|Knittlingen-Kleinvillars|Ölbronn-Dürrn|Maulbronn West|Ötisheim|Mühlacker"/>
+	</s>
+	<s id="-6739299580982514821-2612062040-1">
+		<tl f="S" t="p" o="801539" c="S" n="38489"/>
+		<dp pt="2612062040" pp="5a" l="S33" fb="S33" ppth="Bruchsal Sportzentrum|Bruchsal Am Mantel|Karlsdorf|Graben-Neudorf|Graben-Neudorf Nord|Huttenheim|Philippsburg(Baden)|Rheinsheim|Germersheim Mitte/Rhein|Germersheim"/>
+	</s>
+</timetable>
