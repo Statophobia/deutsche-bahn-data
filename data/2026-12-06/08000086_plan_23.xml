@@ -1,0 +1,93 @@
+<?xml version="1.0" ?>
+<timetable station="Duisburg Hbf">
+	<s id="-5851721557238592488-2612062101-6">
+		<tl t="p" o="84" c="NJ" n="403"/>
+		<ar pt="2612062304" pp="2" fb="NJ 403" hi="1" wings="7582314568044505717-2612062101" ppth="Amsterdam Centraal|Utrecht Centraal|Arnhem Centraal|Emmerich|Oberhausen Hbf"/>
+		<dp pt="2612062306" pp="2" fb="NJ 403" wings="7582314568044505717-2612062101" ppth="Düsseldorf Hbf|Köln Hbf|Bonn Hbf|Koblenz Hbf|Mainz Hbf|Frankfurt(M) Flughafen Fernbf|Frankfurt(Main)Hbf|Mannheim Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="4845328774272435757" ref-to="7582314568044505717-2612062101" s="a" o="p"/>
+	</s>
+	<s id="7582314568044505717-2612062101-6">
+		<tl f="F" t="p" o="NZ" c="IC" n="60403"/>
+		<ar pt="2612062304" pp="2" fb="IC 60403" ppth="Amsterdam Centraal|Utrecht Centraal|Arnhem Centraal|Emmerich|Oberhausen Hbf"/>
+		<dp pt="2612062306" pp="2" fb="IC 60403" ppth="Düsseldorf Hbf|Köln Hbf|Bonn Hbf|Koblenz Hbf|Mainz Hbf|Frankfurt(M) Flughafen Fernbf|Frankfurt(Main)Hbf|Mannheim Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="4845328774272435757" ref-from="-5851721557238592488-2612062101" s="a" o="p"/>
+	</s>
+	<s id="-5067285706679593203-2612062137-27">
+		<tl f="N" t="p" o="800333" c="RB" n="10342"/>
+		<ar pt="2612062326" pp="8" l="RB33" fb="RB33" ppth="Aachen Hbf|Aachen Schanz|Aachen West|Kohlscheid|Herzogenrath|Übach-Palenberg|Geilenkirchen|Lindern|Brachelen|Hückelhoven-Baal|Erkelenz|Herrath|Wickrath|Rheydt Hbf|Mönchengladbach Hbf|Viersen|Anrath|Forsthaus|Krefeld Hbf|Krefeld-Oppum|Krefeld-Linn|Krefeld-Uerdingen|Krefeld-Hohenbudberg Chempark|Rheinhausen|Rheinhausen Ost|Duisburg-Hochfeld Süd"/>
+	</s>
+	<s id="-4474415598307673983-2612062217-6">
+		<tl t="p" o="NX" c="Bus" n="3704"/>
+		<ar pt="2612062349" pp="" l="RE6" fb="Bus RE6" ppth="Dortmund Hbf|Bochum Hbf (Buddenbergplatz)|Wattenscheid|Essen Hbf Kruppstraße/Am Thyssenhaus|Mülheim(Ruhr)Hbf"/>
+		<dp pt="2612062349" pp="" l="RE6" fb="Bus RE6" ppth="Düsseldorf Flughafen|Düsseldorf Hbf"/>
+	</s>
+	<s id="1892573762693733873-2612062228-3">
+		<tl t="p" o="NX" c="Bus" n="5117"/>
+		<ar pt="2612062316" pp="" l="RE1" fb="Bus RE1" ppth="Düsseldorf Hbf|Düsseldorf Flughafen"/>
+		<dp pt="2612062316" pp="" l="RE1" fb="Bus RE1" ppth="Mülheim(Ruhr)Hbf"/>
+	</s>
+	<s id="2164813334721298154-2612062237-12">
+		<tl f="S" t="p" o="800337" c="S" n="31195"/>
+		<ar pt="2612062306" pp="9" l="S1" fb="S1" ppth="Düsseldorf Hbf|Düsseldorf Wehrhahn|Düsseldorf-Zoo|Düsseldorf-Derendorf|Düsseldorf-Unterrath|Düsseldorf Flughafen|Angermund|Duisburg-Rahm|Duisburg-Großenbaum|Duisburg-Buchholz|Duisburg-Schlenk"/>
+	</s>
+	<s id="-6723713917245596414-2612062300-5">
+		<tl t="p" o="TDRR" c="Bus" n="64676"/>
+		<ar pt="2612062359" pp="" l="RE44" fb="Bus RE44" ppth="Bottrop Hbf|Bottrop-Vonderort|Oberhausen-Osterfeld Süd|Oberhausen Hbf"/>
+	</s>
+	<s id="1910899043790590558-2612062302-2">
+		<tl t="p" o="R2" c="Bus" n="3479"/>
+		<ar pt="2612062327" pp="" l="RE3" fb="Bus RE3" ppth="Düsseldorf Flughafen"/>
+		<dp pt="2612062327" pp="" l="RE3" fb="Bus RE3" ppth="Oberhausen Hbf"/>
+	</s>
+	<s id="4783379476124698957-2612062303-9">
+		<tl f="D" t="p" o="R2RE" c="ERB" n="89902"/>
+		<ar pt="2612062348" pp="1 B-D" l="RE3" fb="RE3" ppth="Dortmund Hbf|Dortmund-Mengede|Castrop-Rauxel Hbf|Herne|Herne-Wanne-Eickel Hbf|Gelsenkirchen Hbf|Essen-Altenessen|Oberhausen Hbf"/>
+		<dp pt="2612062352" pp="1 B-D" l="RE3" fb="RE3" ppth="Düsseldorf Flughafen|Düsseldorf Hbf"/>
+	</s>
+	<s id="6156021685419226371-2612062305-1">
+		<tl t="p" o="TDRR" c="RRB" n="26040"/>
+		<dp pt="2612062305" pp="6" l="RB31" fb="RB31" ppth="Rheinhausen|Rumeln|Trompet|Moers"/>
+	</s>
+	<s id="-2844262322746267356-2612062305-3">
+		<tl t="p" o="NX" c="Bus" n="3454"/>
+		<ar pt="2612062353" pp="" l="RE6" fb="Bus RE6" ppth="Düsseldorf Hbf|Düsseldorf Flughafen"/>
+		<dp pt="2612062353" pp="" l="RE6" fb="Bus RE6" ppth="Mülheim(Ruhr)Hbf"/>
+	</s>
+	<s id="-4226335409394525329-2612062306-1">
+		<tl f="N" t="p" o="800349" c="RE" n="32076"/>
+		<dp pt="2612062306" pp="6" l="RE42" fb="RE42" ppth="Rheinhausen|Krefeld-Uerdingen|Krefeld Hbf|Viersen|Mönchengladbach Hbf"/>
+	</s>
+	<s id="3554000708093905771-2612062307-12">
+		<tl f="S" t="p" o="800337" c="S" n="31197"/>
+		<ar pt="2612062336" pp="9" l="S1" fb="S1" ppth="Düsseldorf Hbf|Düsseldorf Wehrhahn|Düsseldorf-Zoo|Düsseldorf-Derendorf|Düsseldorf-Unterrath|Düsseldorf Flughafen|Angermund|Duisburg-Rahm|Duisburg-Großenbaum|Duisburg-Buchholz|Duisburg-Schlenk"/>
+	</s>
+	<s id="2448625144707529867-2612062315-2">
+		<tl t="p" o="R4NRN" c="Bus" n="1941"/>
+		<ar pt="2612062333" pp="" l="RE19" fb="Bus RE19" ppth="Oberhausen Hbf"/>
+	</s>
+	<s id="6861922476502556689-2612062324-2">
+		<tl t="p" o="NX" c="Bus" n="5128"/>
+		<ar pt="2612062342" pp="" l="RE1" fb="Bus RE1" ppth="Mülheim(Ruhr)Hbf"/>
+		<dp pt="2612062342" pp="" l="RE1" fb="Bus RE1" ppth="Düsseldorf Flughafen|Düsseldorf Hbf"/>
+	</s>
+	<s id="9048169256482678932-2612062325-1">
+		<tl t="p" o="R4NRN" c="Bus" n="2040"/>
+		<dp pt="2612062325" pp="" l="RE19" fb="Bus RE19" ppth="Oberhausen Hbf"/>
+	</s>
+	<s id="-264101335963492674-2612062325-1">
+		<tl f="S" t="p" o="800337" c="S" n="31192"/>
+		<dp pt="2612062325" pp="6" l="S1" fb="S1" ppth="Duisburg-Schlenk|Duisburg-Buchholz|Duisburg-Großenbaum|Duisburg-Rahm|Angermund|Düsseldorf Flughafen|Düsseldorf-Unterrath|Düsseldorf-Derendorf|Düsseldorf-Zoo|Düsseldorf Wehrhahn|Düsseldorf Hbf"/>
+	</s>
+	<s id="5896740699411171164-2612062328-5">
+		<tl t="p" o="TDRR" c="RRB" n="26041"/>
+		<ar pt="2612062346" pp="8" l="RB31" fb="RB31" ppth="Moers|Trompet|Rumeln|Rheinhausen"/>
+	</s>
+	<s id="-2982859918294871248-2612062334-1">
+		<tl f="N" t="p" o="800333" c="RB" n="10349"/>
+		<dp pt="2612062334" pp="6" l="RB33" fb="RB33" ppth="Duisburg-Hochfeld Süd|Rheinhausen Ost|Rheinhausen|Krefeld-Hohenbudberg Chempark|Krefeld-Uerdingen|Krefeld-Linn|Krefeld-Oppum|Krefeld Hbf|Forsthaus|Anrath|Viersen|Mönchengladbach Hbf"/>
+	</s>
+	<s id="8917284912593523923-2612062355-1">
+		<tl f="S" t="p" o="800337" c="S" n="31194"/>
+		<dp pt="2612062355" pp="6" l="S1" fb="S1" ppth="Duisburg-Schlenk|Duisburg-Buchholz|Duisburg-Großenbaum|Duisburg-Rahm|Angermund|Düsseldorf Flughafen|Düsseldorf-Unterrath|Düsseldorf-Derendorf|Düsseldorf-Zoo|Düsseldorf Wehrhahn|Düsseldorf Hbf"/>
+	</s>
+</timetable>

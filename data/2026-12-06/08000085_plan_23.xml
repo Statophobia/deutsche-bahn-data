@@ -1,0 +1,201 @@
+<?xml version="1.0" ?>
+<timetable station="Düsseldorf Hbf">
+	<s id="-8749796701635849431-2612061638-14">
+		<tl f="F" t="p" o="85" c="ICE" n="100"/>
+		<ar pt="2612062337" pp="5" fb="ICE 100" ppth="Chur|Landquart|Sargans|Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Baden-Baden|Karlsruhe Hbf|Mannheim Hbf|Frankfurt(M) Flughafen Fernbf|Siegburg/Bonn|Köln Hbf"/>
+		<dp pt="2612062340" pp="5" fb="ICE 100" ppth="Dortmund Hbf"/>
+	</s>
+	<s id="-1854738006003716349-2612061732-9">
+		<tl f="F" t="p" o="80" c="ICE" n="542"/>
+		<ar pt="2612062311" pp="5" fb="ICE 542" ppth="Berlin Hbf|Potsdam Hbf|Braunschweig Hbf|Hannover Hbf|Minden(Westf)|Bielefeld Hbf|Hamm(Westf)Hbf|Dortmund Hbf"/>
+		<dp pt="2612062313" pp="5" fb="ICE 542" ppth="Köln Hbf"/>
+	</s>
+	<s id="5926473462606976417-2612061926-9">
+		<tl f="F" t="p" o="80" c="ICE" n="619"/>
+		<ar pt="2612062333" pp="16" fb="ICE 619" ppth="Hamburg-Altona|Hamburg Dammtor|Hamburg Hbf|Hamburg-Harburg|Bremen Hbf|Osnabrück Hbf|Münster(Westf)Hbf|Dortmund Hbf"/>
+		<dp pt="2612062336" pp="16" fb="ICE 619" ppth="Köln Hbf|Siegburg/Bonn|Frankfurt(M) Flughafen Fernbf|Frankfurt(Main)Hbf|Mannheim Hbf|Heidelberg Hbf|Stuttgart Hbf|Ulm Hbf|Günzburg|Augsburg Hbf|München Hbf"/>
+	</s>
+	<s id="-5851721557238592488-2612062101-7">
+		<tl t="p" o="84" c="NJ" n="403"/>
+		<ar pt="2612062319" pp="16" fb="NJ 403" hi="1" wings="7582314568044505717-2612062101" ppth="Amsterdam Centraal|Utrecht Centraal|Arnhem Centraal|Emmerich|Oberhausen Hbf|Duisburg Hbf"/>
+		<dp pt="2612062321" pp="16" fb="NJ 403" wings="7582314568044505717-2612062101" ppth="Köln Hbf|Bonn Hbf|Koblenz Hbf|Mainz Hbf|Frankfurt(M) Flughafen Fernbf|Frankfurt(Main)Hbf|Mannheim Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="4845328774272435757" ref-to="7582314568044505717-2612062101" s="a" o="p"/>
+	</s>
+	<s id="7582314568044505717-2612062101-7">
+		<tl f="F" t="p" o="NZ" c="IC" n="60403"/>
+		<ar pt="2612062319" pp="16" fb="IC 60403" ppth="Amsterdam Centraal|Utrecht Centraal|Arnhem Centraal|Emmerich|Oberhausen Hbf|Duisburg Hbf"/>
+		<dp pt="2612062321" pp="16" fb="IC 60403" ppth="Köln Hbf|Bonn Hbf|Koblenz Hbf|Mainz Hbf|Frankfurt(M) Flughafen Fernbf|Frankfurt(Main)Hbf|Mannheim Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="4845328774272435757" ref-from="-5851721557238592488-2612062101" s="a" o="p"/>
+	</s>
+	<s id="-74441273704802335-2612062121-14">
+		<tl t="p" o="NXRE" c="NX" n="26437"/>
+		<ar pt="2612062300" pp="7" l="RE4" fb="RE4" ppth="Aachen Hbf|Aachen Schanz|Aachen West|Herzogenrath|Übach-Palenberg|Geilenkirchen|Lindern|Hückelhoven-Baal|Erkelenz|Rheydt Hbf|Mönchengladbach Hbf|Krefeld Hbf|Düsseldorf-Bilk"/>
+		<dp pt="2612062308" pp="7" l="RE4" fb="RE4" ppth="Wuppertal-Vohwinkel|Wuppertal Hbf|Wuppertal-Barmen|Wuppertal-Oberbarmen|Schwelm|Ennepetal|Hagen Hbf|Wetter(Ruhr)|Witten Hbf|Dortmund Hbf"/>
+	</s>
+	<s id="4132234141586896447-2612062151-14">
+		<tl t="p" o="NXRE" c="NX" n="26839"/>
+		<ar pt="2612062320" pp="16" l="RE1" fb="RE1" ppth="Aachen Hbf|Aachen-Rothe Erde|Stolberg(Rheinl)Hbf|Eschweiler Hbf|Langerwehe|Düren|Horrem|Köln-Ehrenfeld|Köln Hbf|Köln Messe/Deutz|Köln-Mülheim|Leverkusen Mitte|Düsseldorf-Benrath"/>
+	</s>
+	<s id="1549750163503463272-2612062201-21">
+		<tl f="S" t="p" o="8003S" c="S" n="31645"/>
+		<ar pt="2612062258" pp="14" l="S6" fb="S6" ppth="Köln-Nippes|Köln Hansaring|Köln Hbf|Köln Messe/Deutz|Köln-Buchforst|Köln-Mülheim|Köln-Stammheim|Leverkusen Chempark|Leverkusen Mitte|Leverkusen-Küppersteg|Leverkusen-Rheindorf|Langenfeld(Rhld)|Langenfeld(Rhld)-Berghausen|Düsseldorf-Hellerhof|Düsseldorf-Garath|Düsseldorf-Benrath|Düsseldorf-Reisholz|Düsseldorf-Eller Süd|Düsseldorf-Oberbilk|Düsseldorf Volksgarten"/>
+		<dp pt="2612062300" pp="14" l="S6" fb="S6" ppth="Düsseldorf Wehrhahn|Düsseldorf-Zoo|Düsseldorf-Derendorf|Düsseldorf-Rath Mitte|Düsseldorf-Rath|Ratingen Ost|Hösel|Kettwig Stausee|Kettwig|Essen-Werden|Essen-Hügel|Essen Stadtwald|Essen Süd|Essen Hbf"/>
+	</s>
+	<s id="-4203981316908400622-2612062203-11">
+		<tl f="D" t="p" o="R2RE" c="ERB" n="89900"/>
+		<ar pt="2612062312" pp="9" l="RE3" fb="RE3" ppth="Dortmund Hbf|Dortmund-Mengede|Castrop-Rauxel Hbf|Herne|Herne-Wanne-Eickel Hbf|Gelsenkirchen Hbf|Essen-Altenessen|Oberhausen Hbf|Duisburg Hbf|Düsseldorf Flughafen"/>
+	</s>
+	<s id="-2456590407712242794-2612062209-11">
+		<tl t="p" o="NXRE" c="NX" n="26438"/>
+		<ar pt="2612062318" pp="4" l="RE4" fb="RE4" ppth="Dortmund Hbf|Witten Hbf|Wetter(Ruhr)|Hagen Hbf|Ennepetal|Schwelm|Wuppertal-Oberbarmen|Wuppertal-Barmen|Wuppertal Hbf|Wuppertal-Vohwinkel"/>
+		<dp pt="2612062321" pp="4" l="RE4" fb="RE4" ppth="Düsseldorf-Bilk|Neuss Hbf|Mönchengladbach Hbf|Rheydt Hbf|Erkelenz|Hückelhoven-Baal|Lindern|Geilenkirchen|Übach-Palenberg|Herzogenrath|Aachen West|Aachen Schanz|Aachen Hbf"/>
+	</s>
+	<s id="7226663016081571183-2612062216-26">
+		<tl f="S" t="p" o="800354" c="S" n="31838"/>
+		<ar pt="2612062330" pp="12" l="S8" fb="S8" ppth="Hagen Hbf|Hagen-Wehringhausen|Hagen-Heubing|Hagen-Westerbauer|Gevelsberg-Knapp|Gevelsberg Hbf|Gevelsberg-Kipp|Gevelsberg West|Schwelm|Schwelm West|Wuppertal-Langerfeld|Wuppertal-Oberbarmen|Wuppertal-Barmen|Wuppertal-Unterbarmen|Wuppertal Hbf|Wuppertal-Steinbeck|Wuppertal-Zoologischer Garten|Wuppertal-Sonnborn|Wuppertal-Vohwinkel|Haan-Gruiten|Hochdahl-Millrath|Hochdahl|Erkrath|Düsseldorf-Gerresheim|Düsseldorf-Flingern"/>
+	</s>
+	<s id="5923699357402188165-2612062218-15">
+		<tl f="S" t="p" o="800354" c="S" n="31836"/>
+		<ar pt="2612062300" pp="12" l="S8" fb="S8" ppth="Wuppertal-Oberbarmen|Wuppertal-Barmen|Wuppertal-Unterbarmen|Wuppertal Hbf|Wuppertal-Steinbeck|Wuppertal-Zoologischer Garten|Wuppertal-Sonnborn|Wuppertal-Vohwinkel|Haan-Gruiten|Hochdahl-Millrath|Hochdahl|Erkrath|Düsseldorf-Gerresheim|Düsseldorf-Flingern"/>
+	</s>
+	<s id="49643104197106872-2612062218-15">
+		<tl f="S" t="p" o="8003S" c="S" n="31642"/>
+		<ar pt="2612062300" pp="11" l="S6" fb="S6" ppth="Essen Hbf|Essen Süd|Essen Stadtwald|Essen-Hügel|Essen-Werden|Kettwig|Kettwig Stausee|Hösel|Ratingen Ost|Düsseldorf-Rath|Düsseldorf-Rath Mitte|Düsseldorf-Derendorf|Düsseldorf-Zoo|Düsseldorf Wehrhahn"/>
+		<dp pt="2612062302" pp="11" l="S6" fb="S6" ppth="Düsseldorf Volksgarten|Düsseldorf-Oberbilk|Düsseldorf-Eller Süd|Düsseldorf-Reisholz|Düsseldorf-Benrath|Düsseldorf-Garath|Düsseldorf-Hellerhof|Langenfeld(Rhld)-Berghausen|Langenfeld(Rhld)|Leverkusen-Rheindorf|Leverkusen-Küppersteg|Leverkusen Mitte|Leverkusen Chempark|Köln-Stammheim|Köln-Mülheim|Köln-Buchforst|Köln Messe/Deutz|Köln Hbf|Köln Hansaring|Köln-Nippes"/>
+	</s>
+	<s id="1166671853693713689-2612062224-14">
+		<tl t="p" o="TDRR" c="RRB" n="82311"/>
+		<ar pt="2612062353" pp="5" l="RE10" fb="RE10" ppth="Kleve|Bedburg-Hau|Goch|Weeze|Kevelaer|Geldern|Nieukerk|Aldekerk|Kempen(Niederrhein)|Krefeld Hbf|Krefeld-Oppum|Meerbusch-Osterath|Düsseldorf-Bilk"/>
+	</s>
+	<s id="-770936001551274407-2612062231-21">
+		<tl f="S" t="p" o="8003S" c="S" n="31647"/>
+		<ar pt="2612062328" pp="14" l="S6" fb="S6" ppth="Köln-Nippes|Köln Hansaring|Köln Hbf|Köln Messe/Deutz|Köln-Buchforst|Köln-Mülheim|Köln-Stammheim|Leverkusen Chempark|Leverkusen Mitte|Leverkusen-Küppersteg|Leverkusen-Rheindorf|Langenfeld(Rhld)|Langenfeld(Rhld)-Berghausen|Düsseldorf-Hellerhof|Düsseldorf-Garath|Düsseldorf-Benrath|Düsseldorf-Reisholz|Düsseldorf-Eller Süd|Düsseldorf-Oberbilk|Düsseldorf Volksgarten"/>
+		<dp pt="2612062330" pp="14" l="S6" fb="S6" ppth="Düsseldorf Wehrhahn|Düsseldorf-Zoo|Düsseldorf-Derendorf|Düsseldorf-Rath Mitte|Düsseldorf-Rath|Ratingen Ost|Hösel|Kettwig Stausee|Kettwig|Essen-Werden|Essen-Hügel|Essen Stadtwald|Essen Süd|Essen Hbf"/>
+	</s>
+	<s id="1162459234407649250-2612062240-7">
+		<tl t="p" o="M2" c="Bus" n="2218"/>
+		<ar pt="2612062314" pp="" l="S28" fb="Bus S28" ppth="Mettmann Stadtwald|Mettmann Zentrum|Neanderthal|Erkrath-Nord|Düsseldorf-Gerresheim|Düsseldorf-Flingern"/>
+	</s>
+	<s id="5148218112855528173-2612062247-8">
+		<tl t="p" o="M2" c="R" n="77275"/>
+		<ar pt="2612062304" pp="13" l="S28" fb="S28" ppth="Neuss Hbf|Neuss Am Kaiser|Neuss Rheinparkcenter|Düsseldorf-Hamm|Düsseldorf Völklinger Str.|Düsseldorf-Bilk|Düsseldorf Friedrichstadt"/>
+		<dp pt="2612062306" pp="13" l="S28" fb="S28" ppth="Düsseldorf-Flingern|Düsseldorf-Gerresheim"/>
+	</s>
+	<s id="5931898868578209452-2612062248-15">
+		<tl f="S" t="p" o="8003S" c="S" n="31644"/>
+		<ar pt="2612062330" pp="11" l="S6" fb="S6" ppth="Essen Hbf|Essen Süd|Essen Stadtwald|Essen-Hügel|Essen-Werden|Kettwig|Kettwig Stausee|Hösel|Ratingen Ost|Düsseldorf-Rath|Düsseldorf-Rath Mitte|Düsseldorf-Derendorf|Düsseldorf-Zoo|Düsseldorf Wehrhahn"/>
+		<dp pt="2612062332" pp="11" l="S6" fb="S6" ppth="Düsseldorf Volksgarten|Düsseldorf-Oberbilk|Düsseldorf-Eller Süd|Düsseldorf-Reisholz|Düsseldorf-Benrath|Düsseldorf-Garath|Düsseldorf-Hellerhof|Langenfeld(Rhld)-Berghausen|Langenfeld(Rhld)|Leverkusen-Rheindorf|Leverkusen-Küppersteg|Leverkusen Mitte|Leverkusen Chempark|Köln-Stammheim|Köln-Mülheim|Köln-Buchforst|Köln Messe/Deutz|Köln Hbf|Köln Hansaring|Köln-Nippes"/>
+	</s>
+	<s id="-4285156159997334404-2612062254-6">
+		<tl f="S" t="p" o="8003S" c="S" n="55944"/>
+		<ar pt="2612062306" pp="12" l="S11" fb="S11" ppth="Düsseldorf Flughafen Terminal|Düsseldorf-Unterrath|Düsseldorf-Derendorf|Düsseldorf-Zoo|Düsseldorf Wehrhahn"/>
+		<dp pt="2612062308" pp="12" l="S11" fb="S11" ppth="Düsseldorf Friedrichstadt|Düsseldorf-Bilk|Düsseldorf Völklinger Str.|Düsseldorf-Hamm|Neuss Rheinparkcenter|Neuss Am Kaiser|Neuss Hbf"/>
+	</s>
+	<s id="8397621002915121352-2612062255-12">
+		<tl f="S" t="p" o="800337" c="S" n="31190"/>
+		<ar pt="2612062323" pp="11" l="S1" fb="S1" ppth="Duisburg Hbf|Duisburg-Schlenk|Duisburg-Buchholz|Duisburg-Großenbaum|Duisburg-Rahm|Angermund|Düsseldorf Flughafen|Düsseldorf-Unterrath|Düsseldorf-Derendorf|Düsseldorf-Zoo|Düsseldorf Wehrhahn"/>
+	</s>
+	<s id="4090282892685629538-2612062300-1">
+		<tl f="S" t="p" o="800354" c="S" n="31839"/>
+		<dp pt="2612062300" pp="13" l="S8" fb="S8" ppth="Düsseldorf-Flingern|Düsseldorf-Gerresheim|Erkrath|Hochdahl|Hochdahl-Millrath|Haan-Gruiten|Wuppertal-Vohwinkel|Wuppertal-Sonnborn|Wuppertal-Zoologischer Garten|Wuppertal-Steinbeck|Wuppertal Hbf|Wuppertal-Unterbarmen|Wuppertal-Barmen|Wuppertal-Oberbarmen"/>
+	</s>
+	<s id="7866289327576932582-2612062301-21">
+		<tl f="S" t="p" o="8003S" c="S" n="31649"/>
+		<ar pt="2612062358" pp="14" l="S6" fb="S6" ppth="Köln-Nippes|Köln Hansaring|Köln Hbf|Köln Messe/Deutz|Köln-Buchforst|Köln-Mülheim|Köln-Stammheim|Leverkusen Chempark|Leverkusen Mitte|Leverkusen-Küppersteg|Leverkusen-Rheindorf|Langenfeld(Rhld)|Langenfeld(Rhld)-Berghausen|Düsseldorf-Hellerhof|Düsseldorf-Garath|Düsseldorf-Benrath|Düsseldorf-Reisholz|Düsseldorf-Eller Süd|Düsseldorf-Oberbilk|Düsseldorf Volksgarten"/>
+		<dp pt="2612070000" pp="14" l="S6" fb="S6" ppth="Düsseldorf Wehrhahn|Düsseldorf-Zoo|Düsseldorf-Derendorf|Düsseldorf-Rath Mitte|Düsseldorf-Rath|Ratingen Ost|Hösel|Kettwig Stausee|Kettwig|Essen-Werden|Essen-Hügel|Essen Stadtwald|Essen Süd|Essen Hbf"/>
+	</s>
+	<s id="-6387109874055922724-2612062305-8">
+		<tl f="S" t="p" o="8003S" c="S" n="55941"/>
+		<ar pt="2612062321" pp="13" l="S11" fb="S11" ppth="Neuss Hbf|Neuss Am Kaiser|Neuss Rheinparkcenter|Düsseldorf-Hamm|Düsseldorf Völklinger Str.|Düsseldorf-Bilk|Düsseldorf Friedrichstadt"/>
+		<dp pt="2612062323" pp="13" l="S11" fb="S11" ppth="Düsseldorf Wehrhahn|Düsseldorf-Zoo|Düsseldorf-Derendorf|Düsseldorf-Unterrath|Düsseldorf Flughafen Terminal"/>
+	</s>
+	<s id="-2844262322746267356-2612062305-1">
+		<tl t="p" o="NX" c="Bus" n="3454"/>
+		<dp pt="2612062305" pp="" l="RE6" fb="Bus RE6" ppth="Düsseldorf Flughafen|Duisburg Hbf|Mülheim(Ruhr)Hbf"/>
+	</s>
+	<s id="3554000708093905771-2612062307-1">
+		<tl f="S" t="p" o="800337" c="S" n="31197"/>
+		<dp pt="2612062307" pp="14" l="S1" fb="S1" ppth="Düsseldorf Wehrhahn|Düsseldorf-Zoo|Düsseldorf-Derendorf|Düsseldorf-Unterrath|Düsseldorf Flughafen|Angermund|Duisburg-Rahm|Duisburg-Großenbaum|Duisburg-Buchholz|Duisburg-Schlenk|Duisburg Hbf"/>
+	</s>
+	<s id="-1708346459689471038-2612062308-1">
+		<tl t="p" o="TDRR" c="RRB" n="82308"/>
+		<dp pt="2612062308" pp="5" l="RE10" fb="RE10" ppth="Düsseldorf-Bilk|Meerbusch-Osterath|Krefeld-Oppum|Krefeld Hbf|Kempen(Niederrhein)|Aldekerk|Nieukerk|Geldern|Kevelaer|Weeze|Goch|Bedburg-Hau|Kleve"/>
+	</s>
+	<s id="8969175619678462211-2612062310-7">
+		<tl t="p" o="M2" c="Bus" n="2224"/>
+		<ar pt="2612062344" pp="" l="S28" fb="Bus S28" ppth="Mettmann Stadtwald|Mettmann Zentrum|Neanderthal|Erkrath-Nord|Düsseldorf-Gerresheim|Düsseldorf-Flingern"/>
+	</s>
+	<s id="-1753822033020088640-2612062315-2">
+		<tl t="p" o="M2" c="Bus" n="9441"/>
+		<ar pt="2612062350" pp="" l="RE47X" fb="Bus RE47X" ppth="Solingen Hbf"/>
+	</s>
+	<s id="-5396016974092863078-2612062316-1">
+		<tl t="p" o="M2" c="Bus" n="2233"/>
+		<dp pt="2612062316" pp="" l="S28" fb="Bus S28" ppth="Düsseldorf-Flingern|Düsseldorf-Gerresheim|Erkrath-Nord|Neanderthal|Mettmann Zentrum|Mettmann Stadtwald"/>
+	</s>
+	<s id="-8268704551020137592-2612062317-8">
+		<tl t="p" o="M2" c="R" n="77279"/>
+		<ar pt="2612062334" pp="13" l="S28" fb="S28" ppth="Neuss Hbf|Neuss Am Kaiser|Neuss Rheinparkcenter|Düsseldorf-Hamm|Düsseldorf Völklinger Str.|Düsseldorf-Bilk|Düsseldorf Friedrichstadt"/>
+		<dp pt="2612062336" pp="13" l="S28" fb="S28" ppth="Düsseldorf-Flingern|Düsseldorf-Gerresheim"/>
+	</s>
+	<s id="4955892269566806330-2612062318-3">
+		<tl t="p" o="M2" c="R" n="77285"/>
+		<ar pt="2612062325" pp="12" l="S28" fb="S28" ppth="Düsseldorf-Gerresheim|Düsseldorf-Flingern"/>
+		<dp pt="2612062326" pp="12" l="S28" fb="S28" ppth="Düsseldorf Friedrichstadt|Düsseldorf-Bilk|Düsseldorf Völklinger Str.|Düsseldorf-Hamm|Neuss Rheinparkcenter|Neuss Am Kaiser|Neuss Hbf"/>
+	</s>
+	<s id="-3421297135371044773-2612062324-6">
+		<tl f="S" t="p" o="8003S" c="S" n="55946"/>
+		<ar pt="2612062336" pp="12" l="S11" fb="S11" ppth="Düsseldorf Flughafen Terminal|Düsseldorf-Unterrath|Düsseldorf-Derendorf|Düsseldorf-Zoo|Düsseldorf Wehrhahn"/>
+		<dp pt="2612062338" pp="12" l="S11" fb="S11" ppth="Düsseldorf Friedrichstadt|Düsseldorf-Bilk|Düsseldorf Völklinger Str.|Düsseldorf-Hamm|Neuss Rheinparkcenter|Neuss Am Kaiser|Neuss Hbf"/>
+	</s>
+	<s id="-264101335963492674-2612062325-12">
+		<tl f="S" t="p" o="800337" c="S" n="31192"/>
+		<ar pt="2612062353" pp="11" l="S1" fb="S1" ppth="Duisburg Hbf|Duisburg-Schlenk|Duisburg-Buchholz|Duisburg-Großenbaum|Duisburg-Rahm|Angermund|Düsseldorf Flughafen|Düsseldorf-Unterrath|Düsseldorf-Derendorf|Düsseldorf-Zoo|Düsseldorf Wehrhahn"/>
+	</s>
+	<s id="8716113742443377397-2612062326-1">
+		<tl f="D" t="p" o="R4NRN" c="VIA" n="20042"/>
+		<dp pt="2612062326" pp="7" l="RE19" fb="RE19" ppth="Düsseldorf Flughafen|Oberhausen Hbf|Oberhausen-Sterkrade|Oberhausen-Holten|Dinslaken|Voerde(Niederrhein)|Friedrichsfeld(Niederrhein)|Wesel|Wesel Feldmark|Mehrhoog|Haldern(Rheinl)|Empel-Rees|Millingen(b Rees)|Praest|Emmerich"/>
+	</s>
+	<s id="5987880351959364904-2612062327-2">
+		<tl f="F" t="p" o="80" c="ICE" n="1541"/>
+		<ar pt="2612062349" pp="7" fb="ICE 1541" ppth="Köln Hbf"/>
+		<dp pt="2612062351" pp="7" fb="ICE 1541" ppth="Dortmund Hbf|Hamm(Westf)Hbf|Gütersloh Hbf|Bielefeld Hbf|Minden(Westf)|Hannover Hbf|Braunschweig Hbf|Magdeburg Hbf|Brandenburg Hbf|Potsdam Hbf|Berlin-Wannsee|Berlin Hbf|Berlin Südkreuz"/>
+	</s>
+	<s id="7673535513061373581-2612062328-1">
+		<tl t="p" o="NX" c="Bus" n="5119"/>
+		<dp pt="2612062328" pp="" l="RE1" fb="Bus RE1" ppth="Düsseldorf Flughafen|Duisburg Hbf|Mülheim(Ruhr)Hbf"/>
+	</s>
+	<s id="1615774170465185904-2612062330-1">
+		<tl f="S" t="p" o="800354" c="S" n="31841"/>
+		<dp pt="2612062330" pp="13" l="S8" fb="S8" ppth="Düsseldorf-Flingern|Düsseldorf-Gerresheim|Erkrath|Hochdahl|Hochdahl-Millrath|Haan-Gruiten|Wuppertal-Vohwinkel|Wuppertal-Sonnborn|Wuppertal-Zoologischer Garten|Wuppertal-Steinbeck|Wuppertal Hbf|Wuppertal-Unterbarmen|Wuppertal-Barmen|Wuppertal-Oberbarmen|Wuppertal-Langerfeld|Schwelm West|Schwelm|Gevelsberg West|Gevelsberg-Kipp|Gevelsberg Hbf|Gevelsberg-Knapp|Hagen-Westerbauer|Hagen-Heubing|Hagen-Wehringhausen|Hagen Hbf"/>
+	</s>
+	<s id="5812224749339991139-2612062332-1">
+		<tl t="p" o="R4NRN" c="Bus" n="2042"/>
+		<dp pt="2612062332" pp="" l="RE19" fb="Bus RE19" ppth="Düsseldorf Flughafen|Duisburg Hbf|Oberhausen Hbf"/>
+	</s>
+	<s id="4729961634972453659-2612062335-8">
+		<tl f="S" t="p" o="8003S" c="S" n="55943"/>
+		<ar pt="2612062351" pp="14" l="S11" fb="S11" ppth="Neuss Hbf|Neuss Am Kaiser|Neuss Rheinparkcenter|Düsseldorf-Hamm|Düsseldorf Völklinger Str.|Düsseldorf-Bilk|Düsseldorf Friedrichstadt"/>
+		<dp pt="2612062353" pp="14" l="S11" fb="S11" ppth="Düsseldorf Wehrhahn|Düsseldorf-Zoo|Düsseldorf-Derendorf|Düsseldorf-Unterrath|Düsseldorf Flughafen Terminal"/>
+	</s>
+	<s id="1357697637198735008-2612062337-1">
+		<tl f="S" t="p" o="800337" c="S" n="31199"/>
+		<dp pt="2612062337" pp="14" l="S1" fb="S1" ppth="Düsseldorf Wehrhahn|Düsseldorf-Zoo|Düsseldorf-Derendorf|Düsseldorf-Unterrath|Düsseldorf Flughafen|Angermund|Duisburg-Rahm|Duisburg-Großenbaum|Duisburg-Buchholz|Duisburg-Schlenk|Duisburg Hbf"/>
+	</s>
+	<s id="-8495707871906829671-2612062340-1">
+		<tl t="p" o="NXRE" c="NX" n="26838"/>
+		<dp pt="2612062340" pp="16" l="RE1" fb="RE1" ppth="Düsseldorf-Benrath|Leverkusen Mitte|Köln-Mülheim|Köln Messe/Deutz|Köln Hbf|Köln-Ehrenfeld|Horrem|Düren|Langerwehe|Eschweiler Hbf|Stolberg(Rheinl)Hbf|Aachen-Rothe Erde|Aachen Hbf"/>
+	</s>
+	<s id="-3877542518574514652-2612062346-1">
+		<tl t="p" o="M2" c="Bus" n="2237"/>
+		<dp pt="2612062346" pp="" l="S28" fb="Bus S28" ppth="Düsseldorf-Flingern|Düsseldorf-Gerresheim|Erkrath-Nord|Neanderthal|Mettmann Zentrum|Mettmann Stadtwald"/>
+	</s>
+	<s id="-5973330297534420958-2612062346-1">
+		<tl f="D" t="p" o="R2RE" c="ERB" n="89903"/>
+		<dp pt="2612062346" pp="9" l="RE3" fb="RE3" ppth="Düsseldorf Flughafen|Oberhausen Hbf|Essen-Altenessen|Gelsenkirchen Hbf|Herne-Wanne-Eickel Hbf|Herne|Castrop-Rauxel Hbf|Dortmund-Mengede|Dortmund Hbf"/>
+	</s>
+	<s id="-540678529712996470-2612062354-1">
+		<tl f="D" t="p" o="R4WEST" c="VIA" n="56639"/>
+		<dp pt="2612062354" pp="6" l="RB39" fb="RB39" ppth="Düsseldorf-Bilk|Neuss Hbf|Holzheim(b Neuss)|Kapellen-Wevelinghoven|Grevenbroich"/>
+	</s>
+</timetable>
