@@ -1,0 +1,38 @@
+<?xml version="1.0" ?>
+<timetable station="Stuttgart Hbf">
+	<s id="6194893901306646476-2612071726-16">
+		<tl f="F" t="p" o="80" c="ICE" n="617"/>
+		<ar pt="2612080126" pp="16" fb="ICE 617" ppth="Hamburg-Altona|Hamburg Dammtor|Hamburg Hbf|Hamburg-Harburg|Bremen Hbf|Osnabrück Hbf|Münster(Westf)Hbf|Dortmund Hbf|Bochum Hbf|Essen Hbf|Duisburg Hbf|Düsseldorf Hbf|Köln Hbf|Frankfurt(M) Flughafen Fernbf|Mannheim Hbf"/>
+	</s>
+	<s id="7108274583246193747-2612072246-5">
+		<tl f="F" t="p" o="80" c="ICE" n="698"/>
+		<ar pt="2612080055" pp="9" fb="ICE 698" ppth="München Hbf|München-Pasing|Augsburg Hbf|Ulm Hbf"/>
+		<dp pt="2612080101" pp="9" fb="ICE 698" ppth="Heidelberg Hbf|Mannheim Hbf|Frankfurt(M) Flughafen Fernbf|Frankfurt(Main)Hbf|Eisenach Hbf|Erfurt Hbf|Halle(Saale)Hbf|Bitterfeld|Lutherstadt Wittenberg Hbf|Berlin Südkreuz|Berlin Hbf|Berlin Gesundbrunnen"/>
+	</s>
+	<s id="-8779942431205091862-2612072354-21">
+		<tl t="p" o="GAMEX" c="ARV" n="19188"/>
+		<ar pt="2612080116" pp="12" l="MEX16" fb="MEX16" ppth="Beimerstetten|Westerstetten|Lonsee|Urspring|Amstetten(Württ)|Geislingen(Steige)|Geislingen(Steige)West|Kuchen|Gingen(Fils)|Süßen|Salach|Eislingen(Fils)|Göppingen|Faurndau|Uhingen|Ebersbach(Fils)|Reichenbach(Fils)|Plochingen|Esslingen(Neckar)|Stuttgart-Bad Cannstatt"/>
+	</s>
+	<s id="-2061221675389726440-2612080016-10">
+		<tl f="S" t="p" o="800643" c="S" n="39908"/>
+		<ar pt="2612080054" pp="12" l="S1" fb="S1" ppth="Herrenberg|Nufringen|Gärtringen|Ehningen(b Böblingen)|Hulb|Böblingen|Goldberg(Württ)|Stuttgart-Rohr|Stuttgart-Vaihingen"/>
+		<dp pt="2612080100" pp="12" l="S1" fb="S1" ppth="Stuttgart-Bad Cannstatt|Stuttgart Neckarpark|Stuttgart-Untertürkheim|Stuttgart-Obertürkheim|Esslingen-Mettingen|Esslingen(Neckar)|Oberesslingen|Esslingen-Zell|Altbach|Plochingen|Wernau(Neckar)|Wendlingen(Neckar)|Kirchheim(Teck)-Ötlingen|Kirchheim(Teck)"/>
+	</s>
+	<s id="-8749223055149249672-2612080020-15">
+		<tl f="S" t="p" o="800643" c="S" n="39913"/>
+		<ar pt="2612080100" pp="11" l="S1" fb="S1" ppth="Kirchheim(Teck)|Kirchheim(Teck)-Ötlingen|Wendlingen(Neckar)|Wernau(Neckar)|Plochingen|Altbach|Esslingen-Zell|Oberesslingen|Esslingen(Neckar)|Esslingen-Mettingen|Stuttgart-Obertürkheim|Stuttgart-Untertürkheim|Stuttgart Neckarpark|Stuttgart-Bad Cannstatt"/>
+		<dp pt="2612080106" pp="11" l="S1" fb="S1" ppth="Stuttgart-Vaihingen|Stuttgart-Rohr|Goldberg(Württ)|Böblingen|Hulb|Ehningen(b Böblingen)|Gärtringen|Nufringen|Herrenberg"/>
+	</s>
+	<s id="-7998316032752396609-2612080037-5">
+		<tl f="N" t="p" o="8006D6" c="RB" n="17598"/>
+		<ar pt="2612080105" pp="14" l="MEX19" fb="MEX19" ppth="Backnang|Winnenden|Waiblingen|Stuttgart-Bad Cannstatt"/>
+	</s>
+	<s id="-5038180826055651422-2612080037-12">
+		<tl t="p" o="GAMEX" c="ARV" n="19446"/>
+		<ar pt="2612080139" pp="13" l="MEX13" fb="MEX13" ppth="Aalen Hbf|Mögglingen(Gmünd)|Böbingen(Rems)|Schwäbisch Gmünd|Lorch(Württ)|Waldhausen(b Schorndorf)|Plüderhausen|Urbach(b Schorndorf)|Grunbach|Waiblingen|Stuttgart-Bad Cannstatt"/>
+	</s>
+	<s id="7525780460691541142-2612080107-1">
+		<tl f="S" t="p" o="800643" c="S" n="7478"/>
+		<dp pt="2612080107" pp="1" l="S4" fb="S4" ppth="Stuttgart Nordbahnhof|Stuttgart-Feuerbach|Stuttgart-Zuffenhausen|Kornwestheim Pbf|Ludwigsburg|Favoritepark|Freiberg(Neckar)|Benningen(Neckar)|Marbach(Neckar)"/>
+	</s>
+</timetable>

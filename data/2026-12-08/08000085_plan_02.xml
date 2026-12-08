@@ -1,0 +1,42 @@
+<?xml version="1.0" ?>
+<timetable station="Düsseldorf Hbf">
+	<s id="2774174590951633862-2612072225-9">
+		<tl f="F" t="p" o="80" c="ICE" n="921"/>
+		<ar pt="2612080238" pp="5" fb="ICE 921" ppth="Hamburg-Altona|Hamburg Dammtor|Hamburg Hbf|Hamburg-Harburg|Bremen Hbf|Osnabrück Hbf|Münster(Westf)Hbf|Dortmund Hbf"/>
+		<dp pt="2612080239" pp="5" fb="ICE 921" ppth="Köln Hbf|Bonn Hbf|Remagen|Andernach|Koblenz Hbf|Bingen(Rhein) Hbf|Mainz Hbf|Frankfurt(M) Flughafen Fernbf|Frankfurt(Main)Hbf"/>
+	</s>
+	<s id="8503777394879306018-2612072322-10">
+		<tl f="F" t="p" o="80" c="ICE" n="920"/>
+		<ar pt="2612080231" pp="17" fb="ICE 920" ppth="Frankfurt(Main)Hbf|Frankfurt(M) Flughafen Fernbf|Mainz Hbf|Bingen(Rhein) Hbf|Koblenz Hbf|Andernach|Remagen|Bonn Hbf|Köln Hbf"/>
+		<dp pt="2612080232" pp="17" fb="ICE 920" ppth="Dortmund Hbf|Hamm(Westf)Hbf|Bremen Hbf|Hamburg-Harburg|Hamburg Hbf|Hamburg-Altona"/>
+	</s>
+	<s id="2663721649863634015-2612072324-13">
+		<tl t="p" o="TDRR" c="Bus" n="60313"/>
+		<ar pt="2612080219" pp="" l="RE10" fb="Bus RE10" ppth="Kleve|Bedburg-Hau|Goch|Weeze|Kevelaer|Geldern|Nieukerk|Aldekerk|Kempen(Niederrhein)|Krefeld Hbf|Krefeld-Oppum|Meerbusch-Osterath"/>
+	</s>
+	<s id="-8190485373162310712-2612080004-13">
+		<tl t="p" o="TDRR" c="Bus" n="61313"/>
+		<ar pt="2612080259" pp="" l="RE10" fb="Bus RE10" ppth="Kleve|Bedburg-Hau|Goch|Weeze|Kevelaer|Geldern|Nieukerk|Aldekerk|Kempen(Niederrhein)|Krefeld Hbf|Krefeld-Oppum|Meerbusch-Osterath"/>
+	</s>
+	<s id="-6547069169190436023-2612080103-7">
+		<tl t="p" o="NX" c="Bus" n="5107"/>
+		<ar pt="2612080228" pp="" l="RE1" fb="Bus RE1" ppth="Köln Hbf (Breslauer Platz)|Köln Messe/Deutz|Köln-Mülheim|Mülheim Wiener Platz, Köln|Leverkusen Mitte|Düsseldorf-Benrath"/>
+		<dp pt="2612080228" pp="" l="RE1" fb="Bus RE1" ppth="Düsseldorf Flughafen|Duisburg Hbf|Mülheim(Ruhr)Hbf"/>
+	</s>
+	<s id="7716589129207599986-2612080124-4">
+		<tl t="p" o="NX" c="Bus" n="5106"/>
+		<ar pt="2612080230" pp="" l="RE1" fb="Bus RE1" ppth="Mülheim(Ruhr)Hbf|Duisburg Hbf|Düsseldorf Flughafen"/>
+	</s>
+	<s id="3535502922361569880-2612080146-16">
+		<tl f="S" t="p" o="8003S" c="S" n="31657"/>
+		<ar pt="2612080228" pp="14" l="S6" fb="S6" ppth="Köln-Mülheim|Köln-Stammheim|Leverkusen Chempark|Leverkusen Mitte|Leverkusen-Küppersteg|Leverkusen-Rheindorf|Langenfeld(Rhld)|Langenfeld(Rhld)-Berghausen|Düsseldorf-Hellerhof|Düsseldorf-Garath|Düsseldorf-Benrath|Düsseldorf-Reisholz|Düsseldorf-Eller Süd|Düsseldorf-Oberbilk|Düsseldorf Volksgarten"/>
+	</s>
+	<s id="5226583080263581748-2612080150-4">
+		<tl t="p" o="NX" c="Bus" n="3902"/>
+		<ar pt="2612080255" pp="" l="RE6" fb="Bus RE6" ppth="Mülheim(Ruhr)Hbf|Duisburg Hbf|Düsseldorf Flughafen"/>
+	</s>
+	<s id="-5425326580053446413-2612080155-12">
+		<tl f="S" t="p" o="800337" c="S" n="30100"/>
+		<ar pt="2612080223" pp="11" l="S1" fb="S1" ppth="Duisburg Hbf|Duisburg-Schlenk|Duisburg-Buchholz|Duisburg-Großenbaum|Duisburg-Rahm|Angermund|Düsseldorf Flughafen|Düsseldorf-Unterrath|Düsseldorf-Derendorf|Düsseldorf-Zoo|Düsseldorf Wehrhahn"/>
+	</s>
+</timetable>
