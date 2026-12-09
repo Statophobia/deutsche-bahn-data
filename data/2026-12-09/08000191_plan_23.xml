@@ -1,0 +1,92 @@
+<?xml version="1.0" ?>
+<timetable station="Karlsruhe Hbf">
+	<s id="-6439185077160185089-2612091821-9">
+		<tl f="F" t="p" o="80" c="ICE" n="77"/>
+		<ar pt="2612092323" pp="2" fb="ICE 77" ppth="Hamburg Dammtor|Hamburg Hbf|Uelzen|Hannover Hbf|Göttingen|Kassel-Wilhelmshöhe|Frankfurt(Main)Hbf|Mannheim Hbf"/>
+		<dp pt="2612092326" pp="2" fb="ICE 77" ppth="Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB"/>
+	</s>
+	<s id="8757276497855035879-2612091843-8">
+		<tl f="F" t="p" o="80" c="ICE" n="677"/>
+		<ar pt="2612092359" pp="2" fb="ICE 677" ppth="Berlin Hbf|Halle(Saale)Hbf|Erfurt Hbf|Fulda|Hanau Hbf|Frankfurt(Main)Hbf|Mannheim Hbf"/>
+	</s>
+	<s id="-2494453527783146128-2612091959-6">
+		<tl f="F" t="p" o="NZ" c="IC" n="60409"/>
+		<ar pt="2612092304" pp="3" fb="IC 60409" wings="-32974304396741632-2612091959" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg"/>
+		<dp pt="2612092309" pp="3" fb="IC 60409" wings="-32974304396741632-2612091959" ppth="Mannheim Hbf|Frankfurt(Main)Süd|Fulda|Erfurt Hbf|Leipzig Hbf|Berlin Südkreuz|Berlin Hbf"/>
+		<tra t="v" id="-8384483732033748607" ref-from="5981134875112714787-2612091959" s="a" o="p"/>
+		<tra t="v" id="-609278373664405115" ref-to="-32974304396741632-2612091959" s="a" o="p"/>
+		<tra t="v" id="707604210001498023" ref-from="1961181705396261168-2612091959" s="a" o="p"/>
+	</s>
+	<s id="-32974304396741632-2612091959-6">
+		<tl t="p" o="85NZ" c="NJ" n="409"/>
+		<ar pt="2612092304" pp="3" fb="NJ 409" hi="1" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg"/>
+		<dp pt="2612092309" pp="3" fb="NJ 409" ppth="Mannheim Hbf|Frankfurt(Main)Süd|Fulda|Erfurt Hbf|Leipzig Hbf|Berlin Südkreuz|Berlin Hbf"/>
+		<tra t="v" id="-2292932326664081587" ref-from="1961181705396261168-2612091959" s="a" o="p"/>
+		<tra t="v" id="-609278373664405115" ref-from="-2494453527783146128-2612091959" s="a" o="p"/>
+		<tra t="v" id="7472259174042720600" ref-from="5981134875112714787-2612091959" s="a" o="p"/>
+	</s>
+	<s id="5981134875112714787-2612091959-6">
+		<tl f="F" t="p" o="85" c="EC" n="459"/>
+		<ar pt="2612092304" pp="3" fb="EC 459" hi="1" wings="-2494453527783146128-2612091959|-32974304396741632-2612091959|1961181705396261168-2612091959" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg"/>
+		<dp pt="2612092309" pp="3" fb="EC 459" wings="-2494453527783146128-2612091959|-32974304396741632-2612091959|1961181705396261168-2612091959" ppth="Mannheim Hbf|Frankfurt(Main)Süd|Fulda|Erfurt Hbf|Leipzig Hbf|Riesa|Dresden-Neustadt|Dresden Hbf|Bad Schandau|Decin hl.n.|Usti nad Labem hl.n.|Praha-Holesovice|Praha hl.n."/>
+		<tra t="v" id="-8384483732033748607" ref-to="-2494453527783146128-2612091959" s="a" o="p"/>
+		<tra t="v" id="-6054279262966234084" ref-to="1961181705396261168-2612091959" s="a" o="p"/>
+		<tra t="v" id="7472259174042720600" ref-to="-32974304396741632-2612091959" s="a" o="p"/>
+	</s>
+	<s id="1961181705396261168-2612091959-6">
+		<tl f="F" t="p" o="81" c="EN" n="40459"/>
+		<ar pt="2612092304" pp="3" fb="EN 40459" hi="1" wings="-2494453527783146128-2612091959|-32974304396741632-2612091959" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg"/>
+		<dp pt="2612092309" pp="3" fb="EN 40459" wings="-2494453527783146128-2612091959|-32974304396741632-2612091959" ppth="Mannheim Hbf|Frankfurt(Main)Süd|Fulda|Erfurt Hbf|Leipzig Hbf|Riesa|Dresden-Neustadt|Dresden Hbf|Bad Schandau|Decin hl.n.|Usti nad Labem hl.n.|Praha-Holesovice|Praha hl.n."/>
+		<tra t="v" id="-6054279262966234084" ref-from="5981134875112714787-2612091959" s="a" o="p"/>
+		<tra t="v" id="-2292932326664081587" ref-to="-32974304396741632-2612091959" s="a" o="p"/>
+		<tra t="v" id="707604210001498023" ref-to="-2494453527783146128-2612091959" s="a" o="p"/>
+	</s>
+	<s id="6877821871416133092-2612092050-27">
+		<tl f="N" t="p" o="8006C5" c="RE" n="17032"/>
+		<ar pt="2612092325" pp="12" l="RE7" fb="RE7" ppth="Basel Bad Bf|Weil am Rhein|Haltingen|Efringen-Kirchen|Bad Bellingen|Schliengen|Müllheim im Markgräflerland|Heitersheim|Bad Krozingen|Schallstadt|Freiburg(Breisgau) Hbf|Denzlingen|Emmendingen|Riegel-Malterdingen|Kenzingen|Herbolzheim(Breisg)|Ringsheim/Europa-Park|Orschweier|Lahr(Schwarzw)|Offenburg|Appenweier|Renchen|Achern|Bühl(Baden)|Baden-Baden|Rastatt"/>
+	</s>
+	<s id="3370650207830632329-2612092114-33">
+		<tl f="S" t="p" o="801539" c="S" n="38375"/>
+		<ar pt="2612092334" pp="6" l="S3" fb="S3" pde="Bruchsal" ppth="Germersheim|Lingenfeld|Heiligenstein(Pfalz)|Berghausen(Pfalz)|Speyer Hbf|Speyer Nord-West|Schifferstadt Süd|Schifferstadt|Limburgerhof|Ludwigshafen-Rheingönheim|Ludwigshafen-Mundenheim|Ludwigshafen(Rh)Hbf|Ludwigshafen(Rhein) Mitte|Mannheim Hbf|Mannheim ARENA/Maimarkt|Mannheim-Seckenheim|Mannheim-Friedrichsfeld Süd|Heidelberg-Pfaffengrund/Wieblingen|Heidelberg Hbf|Heidelberg-Kirchheim/Rohrbach|St Ilgen-Sandhausen|Wiesloch-Walldorf|Rot-Malsch|Bad Schönborn-Kronau|Bad Schönborn Süd|Stettfeld-Weiher|Ubstadt-Weiher|Bruchsal|Bruchsal Bildungszentrum|Untergrombach|Weingarten(Baden)|Karlsruhe-Durlach"/>
+	</s>
+	<s id="899345297956938698-2612092220-10">
+		<tl f="N" t="p" o="800571" c="RB" n="15921"/>
+		<ar pt="2612092302" pp="7" l="RB44" fb="RB44" ppth="Baden-Baden|Baden-Baden Haueneberstein|Rastatt|Muggensturm|Muggensturm Badesee|Malsch Süd|Malsch|Bruchhausen(b Ettlingen)|Ettlingen West"/>
+	</s>
+	<s id="-1869388940819405391-2612092226-19">
+		<tl f="N" t="p" o="8005L1" c="RB" n="12425"/>
+		<ar pt="2612092337" pp="101" l="RB51" fb="RB51" ppth="Neustadt(Weinstr)Hbf|Neustadt(Weinstr) Süd|Maikammer-Kirrweiler|Edenkoben|Edesheim(Pfalz)|Knöringen-Essingen|Landau(Pfalz)Hbf|Insheim|Rohrbach(Pfalz)|Steinweiler|Winden(Pfalz)|Kandel|Wörth(Rhein) Mozartstraße|Wörth(Rhein)|Maximiliansau West|Karlsruhe-Knielingen|Karlsruhe-Mühlburg|Karlsruhe West"/>
+	</s>
+	<s id="8360011642813021894-2612092232-7">
+		<tl t="p" o="GARE" c="ARV" n="19034"/>
+		<ar pt="2612092325" pp="14" l="RE1" fb="RE1" ppth="Stuttgart Hbf|Vaihingen(Enz)|Mühlacker|Pforzheim Hbf|Wilferdingen-Singen|Karlsruhe-Durlach"/>
+	</s>
+	<s id="-3512880751188781690-2612092234-16">
+		<tl f="N" t="p" o="800571" c="RE" n="15866"/>
+		<ar pt="2612092347" pp="9" l="RE45" fb="RE45" ppth="Heilbronn Hbf|Leingarten|Schwaigern(Württ)|Stetten am Heuchelberg|Gemmingen|Eppingen|Sulzfeld(Baden)|Zaisenhausen|Oberderdingen-Flehingen|Gölshausen|Bretten Stadtmitte|Bretten|Wössingen Ost|Jöhlingen|Karlsruhe-Durlach"/>
+	</s>
+	<s id="-820759340831396660-2612092302-15">
+		<tl f="N" t="p" o="800571" c="RB" n="15923"/>
+		<ar pt="2612092359" pp="14" l="RB44" fb="RB44" ppth="Achern|Bühl(Baden)|Baden-Baden Rebland|Sinzheim|Sinzheim Nord|Baden-Baden|Baden-Baden Haueneberstein|Rastatt|Muggensturm|Muggensturm Badesee|Malsch Süd|Malsch|Bruchhausen(b Ettlingen)|Ettlingen West"/>
+	</s>
+	<s id="-1864087516321090386-2612092309-1">
+		<tl f="N" t="p" o="8006C5" c="RE" n="17031"/>
+		<dp pt="2612092309" pp="10" l="RE7" fb="RE7" ppth="Ettlingen West|Bruchhausen(b Ettlingen)|Malsch|Muggensturm|Rastatt|Baden-Baden|Bühl(Baden)|Achern|Renchen|Appenweier|Offenburg"/>
+	</s>
+	<s id="-6342382568126164390-2612092312-1">
+		<tl t="p" o="GARE" c="ARV" n="19037"/>
+		<dp pt="2612092312" pp="12" l="RE1" fb="RE1" ppth="Karlsruhe-Durlach|Wilferdingen-Singen|Pforzheim Hbf|Mühlacker|Vaihingen(Enz)|Bietigheim-Bissingen|Ludwigsburg|Stuttgart Hbf"/>
+	</s>
+	<s id="-7570589155907579882-2612092315-1">
+		<tl f="N" t="p" o="800571" c="RE" n="15867"/>
+		<dp pt="2612092315" pp="11" l="RE45" fb="RE45" ppth="Karlsruhe-Durlach|Jöhlingen|Wössingen Ost|Bretten|Bretten Stadtmitte|Gölshausen|Oberderdingen-Flehingen|Zaisenhausen|Sulzfeld(Baden)|Eppingen|Gemmingen|Stetten am Heuchelberg|Schwaigern(Württ)|Leingarten|Heilbronn Hbf"/>
+	</s>
+	<s id="-1573778632600691382-2612092318-1">
+		<tl f="N" t="p" o="800571" c="RB" n="15926"/>
+		<dp pt="2612092318" pp="7" l="RB44" fb="RB44" ppth="Ettlingen West|Bruchhausen(b Ettlingen)|Malsch|Malsch Süd|Muggensturm Badesee|Muggensturm|Rastatt|Baden-Baden Haueneberstein|Baden-Baden"/>
+	</s>
+	<s id="-982728409620112608-2612092320-1">
+		<tl f="N" t="p" o="8005L1" c="RB" n="12446"/>
+		<dp pt="2612092320" pp="101" l="RB51" fb="RB51" ppth="Wörth(Rhein)|Kandel|Winden(Pfalz)|Steinweiler|Rohrbach(Pfalz)|Insheim|Landau(Pfalz)Hbf|Knöringen-Essingen|Edesheim(Pfalz)|Edenkoben|Maikammer-Kirrweiler|Neustadt(Weinstr) Süd|Neustadt(Weinstr)Hbf"/>
+	</s>
+</timetable>
