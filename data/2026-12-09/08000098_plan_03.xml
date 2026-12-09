@@ -1,0 +1,21 @@
+<?xml version="1.0" ?>
+<timetable station="Essen Hbf">
+	<s id="-6058665356135913865-2612090209-14">
+		<tl f="N" t="p" o="800349" c="RE" n="10244"/>
+		<ar pt="2612090318" pp="1" l="RE2" fb="RE2" ppth="Münster(Westf)Hbf|Münster-Albachten|Senden-Bösensell|Nottuln-Appelhülsen|Buldern|Dülmen|Sythen|Haltern am See|Marl-Sinsen|Recklinghausen Hbf|Recklinghausen Süd|Herne-Wanne-Eickel Hbf|Gelsenkirchen Hbf"/>
+	</s>
+	<s id="-8362702617857889512-2612090245-4">
+		<tl t="p" o="NXRE" c="NX" n="88114"/>
+		<ar pt="2612090307" pp="2" l="RE1" fb="RE1" ppth="Dortmund Hbf|Bochum Hbf|Wattenscheid"/>
+		<dp pt="2612090309" pp="2" l="RE1" fb="RE1" ppth="Mülheim(Ruhr)Hbf|Oberhausen Hbf"/>
+	</s>
+	<s id="-6135772496710160406-2612090306-3">
+		<tl f="D" t="p" o="R2RE" c="ERB" n="89910"/>
+		<ar pt="2612090325" pp="2" l="RE3" fb="RE3" ppth="Dortmund Hbf|Bochum Hbf"/>
+		<dp pt="2612090327" pp="2" l="RE3" fb="RE3" ppth="Duisburg Hbf|Düsseldorf Flughafen|Düsseldorf Hbf"/>
+	</s>
+	<s id="-8785932234809686363-2612090336-1">
+		<tl f="S" t="p" o="800337" c="S" n="69454"/>
+		<dp pt="2612090336" pp="7" l="S1" fb="S1" ppth="Essen West|Essen-Frohnhausen|Mülheim(Ruhr)Hbf|Mülheim(Ruhr)Styrum"/>
+	</s>
+</timetable>

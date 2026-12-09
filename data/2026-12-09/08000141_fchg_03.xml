@@ -1,0 +1,389 @@
+<?xml version="1.0" ?><timetable station="Tübingen Hbf" eva="8000141">
+
+<s id="6063195474556611109-2612090445-1" eva="8000141">
+    <dp ct="2612090445" l="RE6a"/>
+</s>
+
+
+<s id="-6574691864383154011-2612090414-1" eva="8000141">
+    <dp ct="2612090414" l="MEX12"/>
+</s>
+
+
+<s id="3282817060879740599-2612090429-19" eva="8000141">
+    <ar ct="2612090624" l="MEX18"/>
+</s>
+
+
+<s id="-4769247935025705926-2612090421-17" eva="8000141">
+    <ar ct="2612090517" l="RB63"/>
+</s>
+
+
+<s id="-6491793160727462036-2612090048-12" eva="8000141">
+    <ar ppth="Stuttgart Hbf|Stuttgart-Bad Cannstatt|Esslingen(Neckar)|Plochingen|Wernau(Neckar)|Wendlingen(Neckar)|Oberboihingen|Nürtingen|Bempflingen|Metzingen(Württ)|Reutlingen Hbf" cp="3" pp="5" ct="2612090250" pt="2612090150" l="MEX12" fb="MEX12"/>
+    <tl f="N" t="p" o="SBSMEX" c="RE" n="19343"/>
+</s>
+
+
+<s id="6088145074569125270-2612082323-11" eva="8000141">
+    <ar ppth="Stuttgart Hbf|Stuttgart-Bad Cannstatt|Esslingen(Neckar)|Plochingen|Wendlingen(Neckar)|Oberboihingen|Nürtingen|Bempflingen|Metzingen(Württ)|Reutlingen Hbf" cp="3" pp="2" ct="2612090205" pt="2612090025" l="MEX18" fb="MEX18">
+        <m id="7734206158012197785-7027144784433460037" t="d" c="47" ts="2612082324" ts-tts="26-12-08 23:24:26.856"/>
+    </ar>
+    <tl f="N" t="p" o="SBSMEX" c="RE" n="19339"/>
+</s>
+
+
+<s id="1656867670440282958-2612082036-32" eva="8000141">
+    <ar ppth="Osterburken|Adelsheim Ost|Sennfeld|Roigheim|Möckmühl|Züttlingen|Siglingen|Neudenau|Herbolzheim(Jagst)|Untergriesheim|Bad Friedrichshall Hbf|Neckarsulm|Heilbronn Sülmertor|Heilbronn Hbf|Nordheim(Württ)|Lauffen(Neckar)|Kirchheim(Neckar)|Walheim(Württ)|Besigheim|Bietigheim-Bissingen|Ludwigsburg|Stuttgart Hbf|Stuttgart-Bad Cannstatt|Esslingen(Neckar)|Plochingen|Wendlingen(Neckar)|Oberboihingen|Nürtingen|Bempflingen|Metzingen(Württ)|Reutlingen Hbf" pp="2" ct="2612090117" pt="2612082329" l="MEX18" fb="MEX18">
+        <m id="5870436849843064440-" t="f" c="2000" ts="2612080030" ts-tts="26-12-08 00:30:03.917"/>
+        <m id="-1445618432644592181--4371623510157314424" t="d" c="44" ts="2612082318" ts-tts="26-12-08 23:18:01.804"/>
+        <m id="-5924012538862088603-" t="f" c="2000" ts="2612082347" ts-tts="26-12-08 23:47:52.662"/>
+    </ar>
+    <tl f="N" t="p" o="SBSMEX" c="RE" n="19337"/>
+</s>
+
+
+<s id="400577681657712873-2612082321-17" eva="8000141">
+    <ar ppth="Bad Urach|Bad Urach Ermstalklinik|Bad Urach Wasserfall|Dettingen Gsaidt|Dettingen Freibad|Dettingen-Mitte|Dettingen Lehen|Metzingen-Neuhausen|Metzingen(Württ)|Reutlingen-Sondelfingen|Reutlingen Hbf|Reutlingen West|Reutlingen-Betzingen|Wannweil|Kirchentellinsfurt|Tübingen-Lustnau" pp="6" ct="2612090102" pt="2612090018" l="RB63" fb="RB63"/>
+    <tl f="N" t="p" o="8006D2" c="RB" n="22895"/>
+</s>
+
+
+<s id="4427528524516068922-2612082005-1" eva="8000141">
+    <m id="1dd39287-19a4-4eca-9042-aa4511b62cb5" t="h" from="2612081430" to="2612090100" cat="TECHNISCHES_PROBLEM_FAHRZEUG" ts="2612090100" ts-tts="26-12-09 01:00:38.438" pr="3" del="1"/>
+    <m id="9df75b1c-9a12-4625-ae6e-d00816294810" t="h" from="2612081800" to="2612082359" cat="TECHNISCHES_PROBLEM_FAHRZEUG" ts="2612082359" ts-tts="26-12-08 23:59:15.247" pr="3" del="1"/>
+    <dp ct="2612082005" l="MEX12">
+        <m id="-3966150736526832587--9115161836840236269" t="q" c="93" ts="2612081428" ts-tts="26-12-08 14:28:44.335"/>
+        <m id="2013493877142428369--8307903382165315286" t="q" c="85" ts="2612081612" ts-tts="26-12-08 16:12:17.489"/>
+    </dp>
+</s>
+
+
+<s id="-2262821663572106176-2612082333-1" eva="8000141">
+    <dp cpth="Nürtingen|Oberboihingen|Wendlingen(Neckar)|Plochingen|Esslingen(Neckar)|Stuttgart-Bad Cannstatt|Stuttgart Hbf" ppth="Reutlingen Hbf|Metzingen(Württ)|Bempflingen|Nürtingen|Oberboihingen|Wendlingen(Neckar)|Plochingen|Esslingen(Neckar)|Stuttgart-Bad Cannstatt|Stuttgart Hbf" pp="5" ct="2612090046" pt="2612082333" cs="c" clt="2612082317" l="MEX18" fb="MEX18">
+        <m id="-3676986268267554806--8184223548492646811" t="d" c="31" ts="2612082317" ts-tts="26-12-08 23:17:29.540"/>
+        <m id="7682680779390338540-" t="f" c="2000" ts="2612082317" ts-tts="26-12-08 23:17:43.510"/>
+        <m id="9123084974578909972--1809151295499805538" t="q" c="78" ts="2612090035" ts-tts="26-12-09 00:35:48.295"/>
+    </dp>
+    <tl f="N" t="p" o="SBSMEX" c="RE" n="19342"/>
+</s>
+
+
+<s id="6784535695618041655-2612091636-30" eva="8000141">
+    <ar l="MEX18">
+        <m id="8972390510281015078-" t="f" c="2000" ts="2612082030" ts-tts="26-12-08 20:30:21.566"/>
+    </ar>
+</s>
+
+
+<s id="-3283039404041553551-2612082106-12" eva="8000141">
+    <m id="6e0cd38d-d177-4ed7-81f3-1c93ddb95c34" t="h" from="2612081924" to="2612082359" cat="TECHNISCHES_PROBLEM_FAHRZEUG" ts="2612082359" ts-tts="26-12-08 23:59:15.255" pr="3" del="1"/>
+    <ar ct="2612082315" l="RE6a">
+        <m id="2872260653961291902--1054866961319412392" t="q" c="85" ts="2612081740" ts-tts="26-12-08 17:40:57.547"/>
+    </ar>
+</s>
+
+
+<s id="4568727594204898080-2612081905-1" eva="8000141">
+    <m id="9df75b1c-9a12-4625-ae6e-d00816294810" t="h" from="2612081800" to="2612082359" cat="TECHNISCHES_PROBLEM_FAHRZEUG" ts="2612082359" ts-tts="26-12-08 23:59:15.251" pr="3" del="1"/>
+    <dp ct="2612081909" l="MEX12">
+        <m id="-3843073865797225125--5076985034725037074" t="q" c="85" ts="2612081708" ts-tts="26-12-08 17:08:08.661"/>
+    </dp>
+</s>
+
+
+<s id="-8903962837791180425-2612081933-1" eva="8000141">
+    <m id="9df75b1c-9a12-4625-ae6e-d00816294810" t="h" from="2612081800" to="2612082359" cat="TECHNISCHES_PROBLEM_FAHRZEUG" ts="2612082359" ts-tts="26-12-08 23:59:15.213" pr="3" del="1"/>
+    <dp ct="2612081933" l="MEX18">
+        <m id="8106464523340878155-5637451333691837832" t="q" c="85" ts="2612081532" ts-tts="26-12-08 15:32:17.173"/>
+    </dp>
+</s>
+
+
+<s id="-2130476128285931754-2612082133-1" eva="8000141">
+    <m id="9df75b1c-9a12-4625-ae6e-d00816294810" t="h" from="2612081800" to="2612082359" cat="TECHNISCHES_PROBLEM_FAHRZEUG" ts="2612082359" ts-tts="26-12-08 23:59:15.209" pr="3" del="1"/>
+    <dp ct="2612082133" l="MEX18">
+        <m id="8299730402034809004-2315554821125359670" t="q" c="85" ts="2612081759" ts-tts="26-12-08 17:59:30.282"/>
+    </dp>
+</s>
+
+
+<s id="4232463172694737169-2612082105-1" eva="8000141">
+    <m id="9df75b1c-9a12-4625-ae6e-d00816294810" t="h" from="2612081800" to="2612082359" cat="TECHNISCHES_PROBLEM_FAHRZEUG" ts="2612082359" ts-tts="26-12-08 23:59:15.208" pr="3" del="1"/>
+    <dp cp="5" ct="2612082129" l="MEX12">
+        <m id="-2937363152344477841-1273390424104455733" t="q" c="85" ts="2612081759" ts-tts="26-12-08 17:59:11.701"/>
+    </dp>
+</s>
+
+
+<s id="-274436282602308625-2612082207-3" eva="8000141">
+    <ar cpth="Esslingen(Neckar)" ppth="Stuttgart Hbf|Reutlingen Hbf" pp="2" ct="2612090145" pt="2612082303" cs="c" clt="2612082354" l="RE6a" fb="RE6a">
+        <m id="4626938678963151111--5633512141432038084" t="d" c="31" ts="2612082140" ts-tts="26-12-08 21:40:05.647"/>
+        <m id="8330020928835398348-" t="f" c="2000" ts="2612082250" ts-tts="26-12-08 22:50:48.932"/>
+        <m id="3101387874436989054-" t="f" c="2000" ts="2612082350" ts-tts="26-12-08 23:50:11.349"/>
+        <m id="-2911288303011589271-" t="f" c="2000" ts="2612082354" ts-tts="26-12-08 23:54:26.982"/>
+    </ar>
+    <tl f="N" t="p" o="800693" c="RE" n="3267"/>
+</s>
+
+
+<s id="7245035410354459346-2612082333-1" eva="8000141">
+    <dp ppth="Reutlingen Hbf|Metzingen(Württ)|Bempflingen|Nürtingen|Oberboihingen|Wendlingen(Neckar)|Plochingen" pt="2612082333" l="MEX18" fb="Bus MEX18"/>
+    <tl t="e" o="B6" c="Bus" n="193421"/>
+    <ref>
+        <tl f="N" t="p" o="SBSMEX" c="RE" n="19342"/>
+    </ref>
+</s>
+
+
+<s id="-6218240927439961316-2612082333-1" eva="8000141">
+    <dp ct="2612082333" l="RB66"/>
+</s>
+
+
+<s id="9117966488978894920-2612082233-1" eva="8000141">
+    <dp cp="2" ct="2612082233" l="MEX18">
+        <m id="8158939974171485918-1245535658474601643" t="d" c="31" ts="2612082231" ts-tts="26-12-08 22:31:45.402"/>
+        <m id="7202674454068470882-" t="f" c="2000" ts="2612082319" ts-tts="26-12-08 23:19:52.876"/>
+        <m id="4194014657749955669-" t="f" c="2000" ts="2612082331" ts-tts="26-12-08 23:31:01.463"/>
+    </dp>
+</s>
+
+
+<s id="-8297807496545425161-2612082311-1" eva="8000141">
+    <m id="6e0cd38d-d177-4ed7-81f3-1c93ddb95c34" t="h" from="2612081744" to="2612082359" cat="TECHNISCHES_PROBLEM_FAHRZEUG" ts="2612081924" ts-tts="26-12-08 19:24:35.006" pr="3" del="1"/>
+    <dp ct="2612082322" l="RE6a">
+        <m id="8186224022492839862--7465390063199566082" t="q" c="85" ts="2612081741" ts-tts="26-12-08 17:41:19.134"/>
+        <m id="-7935416126505926699" t="q" c="84" ts="2612081922" ts-tts="26-12-08 19:22:21.321"/>
+        <m id="-8647911286283103930-" t="f" c="2000" ts="2612081922" ts-tts="26-12-08 19:22:21.321"/>
+        <m id="-1709809781838025352-5331794786335433273" t="d" c="48" ts="2612082323" ts-tts="26-12-08 23:23:26.043"/>
+    </dp>
+</s>
+
+
+<s id="-7829092647364387470-2612081936-32" eva="8000141">
+    <ar cpth="Osterburken|Adelsheim Ost|Sennfeld|Roigheim|Möckmühl|Züttlingen|Siglingen|Neudenau|Herbolzheim(Jagst)|Untergriesheim|Bad Friedrichshall Hbf|Neckarsulm|Heilbronn Sülmertor|Heilbronn Hbf|Nordheim(Württ)|Lauffen(Neckar)|Kirchheim(Neckar)|Walheim(Württ)|Besigheim|Bietigheim-Bissingen|Ludwigsburg|Stuttgart Hbf|Stuttgart-Bad Cannstatt|Esslingen(Neckar)|Plochingen|Wendlingen(Neckar)|Oberboihingen|Nürtingen" ppth="Osterburken|Adelsheim Ost|Sennfeld|Roigheim|Möckmühl|Züttlingen|Siglingen|Neudenau|Herbolzheim(Jagst)|Untergriesheim|Bad Friedrichshall Hbf|Neckarsulm|Heilbronn Sülmertor|Heilbronn Hbf|Nordheim(Württ)|Lauffen(Neckar)|Kirchheim(Neckar)|Walheim(Württ)|Besigheim|Bietigheim-Bissingen|Ludwigsburg|Stuttgart Hbf|Stuttgart-Bad Cannstatt|Esslingen(Neckar)|Plochingen|Wendlingen(Neckar)|Oberboihingen|Nürtingen|Bempflingen|Metzingen(Württ)|Reutlingen Hbf" cp="5" pp="3" ct="2612090113" pt="2612082229" cs="c" clt="2612082317" l="MEX18" fb="MEX18">
+        <m id="-5070789018281817093-7158767552035246176" t="d" c="47" ts="2612082027" ts-tts="26-12-08 20:27:26.476"/>
+        <m id="2301282172505511886-" t="f" c="2000" ts="2612082317" ts-tts="26-12-08 23:17:04.490"/>
+        <m id="-4027199937442790804--5614631294273454972" t="d" c="31" ts="2612082317" ts-tts="26-12-08 23:17:35.566"/>
+    </ar>
+    <tl f="N" t="p" o="SBSMEX" c="RE" n="19335"/>
+</s>
+
+
+<s id="2099775527429445925-2612082233-1" eva="8000141">
+    <dp ct="2612082242" l="RB66"/>
+</s>
+
+
+<s id="9022618455478756105-2612082047-20" eva="8000141">
+    <ar ct="2612082238" l="RB66"/>
+</s>
+
+
+<s id="8730867314174353663-2612082111-5" eva="8000141">
+    <ar cp="2" ct="2612082204" l="RE6"/>
+</s>
+
+
+<s id="8382187992903264693-2612081957-19" eva="8000141">
+    <ar cp="5" ct="2612082201" l="MEX12"/>
+</s>
+
+
+<s id="219211570333097637-2612082143-3" eva="8000141">
+    <ar ct="2612082154" l="RE6b"/>
+</s>
+
+
+<s id="3606964217102766435-2612082018-17" eva="8000141">
+    <ar ct="2612082148" l="RB66"/>
+</s>
+
+
+<s id="5468004188142824624-2612082141-1" eva="8000141">
+    <dp ct="2612082141" l="RB63"/>
+</s>
+
+
+<s id="-390269210218881882-2612090620-1" eva="8000141">
+    <dp l="RE6">
+        <m id="-5646309285710799653-7436107582060051778" t="q" c="85" ts="2612082139" ts-tts="26-12-08 21:39:29.171"/>
+    </dp>
+</s>
+
+
+<s id="-4972928248855685854-2612090603-1" eva="8000141">
+    <dp l="MEX12">
+        <m id="-5639664578796990945--2242648457493802576" t="q" c="85" ts="2612082138" ts-tts="26-12-08 21:38:09.578"/>
+    </dp>
+</s>
+
+
+<s id="-5498784286407697390-2612081918-6" eva="8000141">
+    <ar cpth="Sigmaringen|Albstadt-Ebingen|Balingen(Württ)|Hechingen|Mössingen" ct="2612082050" l="RE6a">
+        <m id="-2327953875087094214-" t="f" c="2000" ts="2612082136" ts-tts="26-12-08 21:36:25.402"/>
+        <m id="-4437254296182907015-" t="f" c="2000" ts="2612082136" ts-tts="26-12-08 21:36:48.101"/>
+        <m id="-257995868270226097-" t="f" c="2000" ts="2612082137" ts-tts="26-12-08 21:37:09.807"/>
+    </ar>
+    <dp cpth="Reutlingen Hbf|Esslingen(Neckar)" ct="2612082100" l="RE6a">
+        <m id="-2327953875087094214-" t="f" c="2000" ts="2612082136" ts-tts="26-12-08 21:36:25.402"/>
+        <m id="-4437254296182907015-" t="f" c="2000" ts="2612082136" ts-tts="26-12-08 21:36:48.101"/>
+        <m id="-257995868270226097-" t="f" c="2000" ts="2612082137" ts-tts="26-12-08 21:37:09.807"/>
+    </dp>
+</s>
+
+
+<s id="6052271521951120598-2612081836-30" eva="8000141">
+    <ar ct="2612082131" l="MEX18"/>
+</s>
+
+
+<s id="-8040061019734089135-2612082129-1" eva="8000141">
+    <dp ct="2612082129" l="RB66"/>
+</s>
+
+
+<s id="8275315832976233086-2612082129-1" eva="8000141">
+    <dp cp="2  F-G" ct="2612082129" l="RB74"/>
+</s>
+
+
+<s id="3351578681270891887-2612082052-8" eva="8000141">
+    <ar ct="2612082126" l="RB74"/>
+</s>
+
+
+<s id="-7977039131388172031-2612081857-19" eva="8000141">
+    <ar ppth="Heilbronn Hbf|Nordheim(Württ)|Lauffen(Neckar)|Kirchheim(Neckar)|Walheim(Württ)|Besigheim|Bietigheim-Bissingen|Ludwigsburg|Stuttgart Hbf|Stuttgart-Bad Cannstatt|Esslingen(Neckar)|Plochingen|Wendlingen(Neckar)|Oberboihingen|Nürtingen|Bempflingen|Metzingen(Württ)|Reutlingen Hbf" pp="5" ct="2612082123" pt="2612082053" l="MEX12" fb="MEX12">
+        <m id="-7510798808552359933--3831930930796815988" t="d" c="47" ts="2612081901" ts-tts="26-12-08 19:01:16.469"/>
+    </ar>
+    <tl f="N" t="p" o="SBSMEX" c="RE" n="19241"/>
+</s>
+
+
+<s id="8139391170105512340-2612082049-10" eva="8000141">
+    <ar ct="2612082118" l="RB63"/>
+</s>
+
+
+<s id="-2438006598886458568-2612082021-17" eva="8000141">
+    <ar ct="2612082118" l="RB63"/>
+</s>
+
+
+<s id="2537429730329656697-2612091336-30" eva="8000141">
+    <ar l="MEX18">
+        <m id="-766586418455707436-" t="f" c="2000" ts="2612081730" ts-tts="26-12-08 17:30:01.877"/>
+    </ar>
+</s>
+
+
+<s id="1074882191789160867-2612082111-1" eva="8000141">
+    <dp ct="2612082111" l="RB63"/>
+</s>
+
+
+<s id="8004625226321323460-2612082007-3" eva="8000141">
+    <ar ct="2612082059" l="RE6a"/>
+    <dp ct="2612082109" l="RE6a"/>
+</s>
+
+
+<s id="1187394900273759575-2612082007-3" eva="8000141">
+    <ar ct="2612082059" l="RE6b"/>
+    <dp ct="2612082104" l="RE6b"/>
+</s>
+
+
+<s id="-989615090492183092-2612082044-3" eva="8000141">
+    <ar ct="2612082101" l="RB74"/>
+</s>
+
+
+<s id="-5129015833725431272-2612082033-1" eva="8000141">
+    <dp ct="2612082051" l="MEX18">
+        <m id="-7398181118245014684--4812425929022873731" t="d" c="47" ts="2612082034" ts-tts="26-12-08 20:34:20.731"/>
+    </dp>
+</s>
+
+
+<s id="-3713288251534579682-2612082041-1" eva="8000141">
+    <dp ct="2612082042" l="RB63"/>
+</s>
+
+
+<s id="1043403726367028032-2612082041-1" eva="8000141">
+    <dp ct="2612082041" l="RB63"/>
+</s>
+
+
+<s id="-5890771192044515046-2612082034-1" eva="8000141">
+    <dp ct="2612082039" l="RB74"/>
+</s>
+
+
+<s id="6272330987217970843-2612091111-5" eva="8000141">
+    <ar l="RE6">
+        <m id="6804916067117288797-" t="f" c="2000" ts="2612082039" ts-tts="26-12-08 20:39:09.168"/>
+    </ar>
+</s>
+
+
+<s id="2602307893128558687-2612082029-1" eva="8000141">
+    <dp ct="2612082032" l="RB66"/>
+</s>
+
+
+<s id="5127296555604559795-2612091036-30" eva="8000141">
+    <ar l="MEX18">
+        <m id="-7917501402845554077-" t="f" c="2000" ts="2612082029" ts-tts="26-12-08 20:29:13.143"/>
+    </ar>
+</s>
+
+
+<s id="-5025124260235505458-2612091033-1" eva="8000141">
+    <dp l="MEX18">
+        <m id="-2498769770137342131-" t="f" c="2000" ts="2612082027" ts-tts="26-12-08 20:27:38.422"/>
+    </dp>
+</s>
+
+
+<s id="8007304093116335759-2612091233-1" eva="8000141">
+    <dp l="MEX18">
+        <m id="-4492697086570205641-" t="f" c="2000" ts="2612081630" ts-tts="26-12-08 16:30:01.733"/>
+    </dp>
+</s>
+
+
+<s id="-7854217190002439959-2612081929-1" eva="8000141">
+    <dp ct="2612081937" l="RB66"/>
+</s>
+
+
+<s id="-5303007228478990257-2612081929-1" eva="8000141">
+    <dp ct="2612081929" dc="1" l="RB74"/>
+</s>
+
+
+<s id="-6062491554965787761-2612081833-1" eva="8000141">
+    <dp ct="2612081833" l="MEX18"/>
+</s>
+
+
+<s id="-8883784591384961529-2612090732-1" eva="8000141">
+    <dp l="MEX18">
+        <m id="4426490961777618858-" t="f" c="2000" ts="2612081130" ts-tts="26-12-08 11:30:02.648"/>
+    </dp>
+</s>
+
+
+<s id="1009149986564206918-2612090659-33" eva="8000141">
+    <ar l="MEX18">
+        <m id="2211709827588087069-" t="f" c="2000" ts="2612081030" ts-tts="26-12-08 10:30:02.129"/>
+        <m id="-6085645414057902186-" t="f" c="2000" ts="2612081030" ts-tts="26-12-08 10:30:02.129"/>
+    </ar>
+</s>
+
+</timetable>
