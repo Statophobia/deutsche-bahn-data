@@ -1,0 +1,138 @@
+<?xml version="1.0" ?>
+<timetable station="Hannover Hbf">
+	<s id="-7971996062035411059-2612141438-25">
+		<tl f="F" t="p" o="85" c="ICE" n="102"/>
+		<ar pt="2612150036" pp="7" fb="ICE 102" ppth="Chur|Landquart|Sargans|Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg|Baden-Baden|Karlsruhe Hbf|Mannheim Hbf|Frankfurt(M) Flughafen Fernbf|Köln Hbf|Düsseldorf Hbf|Duisburg Hbf|Essen Hbf|Bochum Hbf|Dortmund Hbf|Hamm(Westf)Hbf|Gütersloh Hbf|Bielefeld Hbf|Herford|Bad Oeynhausen|Minden(Westf)"/>
+	</s>
+	<s id="-566732643625155291-2612141921-7">
+		<tl f="F" t="p" o="80" c="ICE" n="582"/>
+		<ar pt="2612150003" pp="8" fb="ICE 582" ppth="München Hbf|Nürnberg Hbf|Würzburg Hbf|Fulda|Kassel-Wilhelmshöhe|Göttingen"/>
+	</s>
+	<s id="3915801585133935916-2612142039-21">
+		<tl f="N" t="p" o="800295" c="RE" n="4439"/>
+		<ar pt="2612150052" pp="10" l="RE1" fb="RE1" ppth="Norddeich Mole|Norddeich|Norden|Marienhafe|Emden Hbf|Leer(Ostfriesl)|Augustfehn|Westerstede-Ocholt|Bad Zwischenahn|Oldenburg(Oldb)Hbf|Hude|Delmenhorst|Bremen Hbf|Rotenburg(Wümme)|Verden(Aller)|Dörverden|Eystrup|Nienburg(Weser)|Neustadt am Rübenberge|Wunstorf"/>
+	</s>
+	<s id="1073689619194562798-2612142123-12">
+		<tl f="N" t="p" o="800295" c="RE" n="4437"/>
+		<ar pt="2612150002" pp="10" l="RE8" fb="RE8" ppth="Bremerhaven-Lehe|Bremerhaven Hbf|Osterholz-Scharmbeck|Bremen Hbf|Rotenburg(Wümme)|Verden(Aller)|Dörverden|Eystrup|Nienburg(Weser)|Neustadt am Rübenberge|Wunstorf"/>
+	</s>
+	<s id="-1983721842456414002-2612142156-5">
+		<tl f="F" t="p" o="80" c="IC" n="60471"/>
+		<ar pt="2612150014" pp="9" fb="IC 60471" ppth="Hamburg-Altona|Hamburg Dammtor|Hamburg Hbf|Hamburg-Harburg"/>
+		<dp pt="2612150017" pp="9" fb="IC 60471" ppth="Göttingen|Kassel-Wilhelmshöhe|Frankfurt(Main)West|Mannheim Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="-1824425131604661128" ref-from="-521217330813819261-2612142156" s="a" o="p"/>
+	</s>
+	<s id="-521217330813819261-2612142156-5">
+		<tl t="p" o="81" c="NJ" n="471"/>
+		<ar pt="2612150014" pp="9" fb="NJ 471" wings="-1983721842456414002-2612142156" ppth="Hamburg-Altona|Hamburg Dammtor|Hamburg Hbf|Hamburg-Harburg"/>
+		<dp pt="2612150017" pp="9" fb="NJ 471" wings="-1983721842456414002-2612142156" ppth="Göttingen|Kassel-Wilhelmshöhe|Frankfurt(Main)West|Mannheim Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="-1824425131604661128" ref-to="-1983721842456414002-2612142156" s="a" o="p"/>
+	</s>
+	<s id="9085727864968212007-2612142211-8">
+		<tl f="F" t="p" o="80" c="ICE" n="1081"/>
+		<ar pt="2612150000" pp="4" fb="ICE 1081" ppth="Hamburg-Altona|Hamburg Dammtor|Hamburg Hbf|Hamburg-Harburg|Lüneburg|Uelzen|Celle"/>
+		<dp pt="2612150003" pp="4" fb="ICE 1081" ppth="Göttingen|Würzburg Hbf|Nürnberg Hbf|Ingolstadt Hbf|München Hbf"/>
+	</s>
+	<s id="-4531544782222592287-2612142213-19">
+		<tl f="N" t="p" o="RSNM" c="RB" n="14439"/>
+		<ar pt="2612150008" pp="1" l="RB38" fb="RB38" ppth="Buchholz(Nordheide)|Suerhop|Holm-Seppensen|Büsenbachtal|Handeloh|Wintermoor|Schneverdingen|Wolterdingen(Han)|Soltau Nord|Soltau(Han)|Dorfmark|Bad Fallingbostel|Walsrode|Hodenhagen|Schwarmstedt|Lindwedel|Mellendorf|Langenhagen Mitte"/>
+	</s>
+	<s id="-4291170146108151843-2612142215-17">
+		<tl t="p" o="TDHS" c="SBH" n="34596"/>
+		<ar pt="2612150003" pp="2" l="S5" fb="S5" ppth="Paderborn Hbf|Altenbeken|Steinheim(Westf)|Schieder|Lügde|Bad Pyrmont|Emmerthal|Hameln|Bad Münder(Deister)|Springe|Völksen/Eldagsen|Bennigsen|Holtensen/Linderte|Weetzen|Hannover-Linden/Fischerhof|Hannover Bismarckstr."/>
+		<dp pt="2612150005" pp="2" l="S5" fb="S5" ppth="Hannover-Nordstadt|Hannover-Ledeburg|Hannover-Vinnhorst|Langenhagen Mitte|Langenhagen Pferdemarkt|Hannover Flughafen"/>
+	</s>
+	<s id="3543731599180013172-2612142231-13">
+		<tl f="D" t="p" o="W3" c="WFB" n="95839"/>
+		<ar pt="2612150007" pp="12" l="RE70" fb="RE70" ppth="Bielefeld Hbf|Herford|Löhne(Westf)|Bad Oeynhausen|Porta Westfalica|Minden(Westf)|Bückeburg|Kirchhorsten|Stadthagen|Lindhorst(Schaumb-Lippe)|Haste|Wunstorf"/>
+	</s>
+	<s id="9069983786449867443-2612142251-13">
+		<tl f="D" t="p" o="X2" c="erx" n="83488"/>
+		<ar pt="2612150014" pp="8" l="RE10" fb="RE10" ppth="Bad Harzburg|Goslar|Salzgitter-Ringelheim|Baddeckenstedt|Derneburg(Han)|Hildesheim Ost|Hildesheim Hbf|Emmerke|Barnten|Sarstedt|Rethen(Leine)|Hannover Messe/Laatzen"/>
+	</s>
+	<s id="543136091307521408-2612142308-9">
+		<tl f="N" t="p" o="800248" c="RE" n="82841"/>
+		<ar pt="2612150017" pp="4" l="RE2" fb="RE2" ppth="Uelzen|Suderburg|Unterlüß|Eschede|Celle|Großburgwedel|Isernhagen|Langenhagen Mitte"/>
+	</s>
+	<s id="-6186238958811614267-2612142311-12">
+		<tl f="N" t="p" o="800248" c="RE" n="82848"/>
+		<ar pt="2612150026" pp="8" l="RE2" fb="RE2" ppth="Göttingen|Nörten-Hardenberg|Northeim(Han)|Einbeck-Salzderhelden|Kreiensen|Freden(Leine)|Alfeld(Leine)|Banteln|Elze(Han)|Nordstemmen|Sarstedt"/>
+		<dp pt="2612150040" pp="8" l="RE2" fb="RE2" ppth="Langenhagen Mitte|Isernhagen|Großburgwedel|Celle|Eschede|Unterlüß|Suderburg|Uelzen"/>
+	</s>
+	<s id="5845049446990543970-2612142314-11">
+		<tl t="p" o="R0" c="ENO" n="83538"/>
+		<ar pt="2612150011" pp="13" l="RE30" fb="RE30" ppth="Wolfsburg Hbf|Fallersleben|Calberlah|Gifhorn|Leiferde(b Gifhorn)|Meinersen|Dedenhausen|Dollbergen|Immensen-Arpke|Lehrte"/>
+	</s>
+	<s id="4731596700926155152-2612142317-7">
+		<tl f="D" t="p" o="W3" c="WFB" n="95790"/>
+		<ar pt="2612150004" pp="9" l="RE70" fb="RE70" ppth="Braunschweig Hbf|Vechelde|Peine|Vöhrum|Hämelerwald|Lehrte"/>
+		<dp pt="2612150008" pp="9" l="RE70" fb="RE70" ppth="Wunstorf|Haste|Stadthagen|Bückeburg|Minden(Westf)"/>
+	</s>
+	<s id="-4589905789316312469-2612142330-9">
+		<tl t="p" o="TDHS" c="SBH" n="34239"/>
+		<ar pt="2612150000" pp="1" l="S2" fb="S2" ppth="Neustadt am Rübenberge|Poggenhagen|Wunstorf|Dedensen-Gümmer|Seelze|Letter|Hannover-Leinhausen|Hannover-Nordstadt"/>
+	</s>
+	<s id="-3490421649262662493-2612142337-16">
+		<tl t="p" o="TDHS" c="SBH" n="34196"/>
+		<ar pt="2612150025" pp="2" l="S1" fb="S1" ppth="Haste|Bad Nenndorf|Bantorf|Winninghausen|Barsinghausen|Kirchdorf(Deister)|Egestorf(Deister)|Wennigsen(Deister)|Lemmie|Weetzen|Ronnenberg|Empelde|Hannover-Bornum|Hannover-Linden/Fischerhof|Hannover Bismarckstr."/>
+	</s>
+	<s id="2383363580158164119-2612142343-10">
+		<tl t="p" o="TDHS" c="SBH" n="34338"/>
+		<ar pt="2612150027" pp="14" l="S3" fb="S3" ppth="Hildesheim Hbf|Harsum|Algermissen|Sehnde|Lehrte|Ahlten|Hannover Anderten-Misburg|Hannover Karl-Wiechert-Allee|Hannover-Kleefeld"/>
+	</s>
+	<s id="3997210940073617998-2612142351-10">
+		<tl t="p" o="TDHS" c="SBH" n="34479"/>
+		<ar pt="2612150017" pp="1" l="S4" fb="S4" ppth="Bennemühlen|Mellendorf|Bissendorf|Langenhagen-Kaltenweide|Langenhagen Pferdemarkt|Langenhagen Mitte|Hannover-Vinnhorst|Hannover-Ledeburg|Hannover-Nordstadt"/>
+	</s>
+	<s id="3305512524259396969-2612150004-1">
+		<tl t="p" o="TDHS" c="SBH" n="34700"/>
+		<dp pt="2612150004" pp="14" l="S7" fb="S7" ppth="Hannover-Kleefeld|Hannover Karl-Wiechert-Allee|Hannover Anderten-Misburg|Ahlten|Lehrte|Aligse|Burgdorf|Otze|Ehlershausen|Celle"/>
+	</s>
+	<s id="-5096329262615907274-2612150006-7">
+		<tl t="p" o="TDHS" c="SBH" n="34501"/>
+		<ar pt="2612150024" pp="3" l="S5" fb="S5" ppth="Hannover Flughafen|Langenhagen Pferdemarkt|Langenhagen Mitte|Hannover-Vinnhorst|Hannover-Ledeburg|Hannover-Nordstadt"/>
+	</s>
+	<s id="-5511510486813814626-2612150010-7">
+		<tl t="p" o="TDHS" c="SBH" n="28274"/>
+		<ar pt="2612150030" pp="1" l="S1" fb="S1" tra="-579362603731619088-2612150033-1" ppth="Wunstorf|Dedensen-Gümmer|Seelze|Letter|Hannover-Leinhausen|Hannover-Nordstadt"/>
+		<tra t="d" id="1291013982913436022" ref-to="-579362603731619088-2612150033-1" s="a" o="p"/>
+	</s>
+	<s id="-430306391697164748-2612150014-1">
+		<tl f="D" t="p" o="W3" c="WFB" n="95793"/>
+		<dp pt="2612150014" pp="12" l="RE70" fb="RE70" ppth="Lehrte|Hämelerwald|Vöhrum|Peine|Vechelde|Braunschweig Hbf"/>
+	</s>
+	<s id="3231992158165970552-2612150020-1">
+		<tl f="N" t="p" o="800295" c="RE" n="17280"/>
+		<dp pt="2612150020" pp="10" l="RE8" fb="RE8" ppth="Wunstorf|Neustadt am Rübenberge|Nienburg(Weser)"/>
+	</s>
+	<s id="-4449277257559658946-2612150028-1">
+		<tl t="p" o="TDHS" c="SBH" n="34146"/>
+		<dp pt="2612150028" pp="2" l="S1" fb="S1" ppth="Hannover-Nordstadt|Hannover-Leinhausen|Letter|Seelze|Dedensen-Gümmer|Wunstorf|Haste|Lindhorst(Schaumb-Lippe)|Stadthagen|Kirchhorsten|Bückeburg|Minden(Westf)"/>
+	</s>
+	<s id="-579362603731619088-2612150033-1">
+		<tl t="p" o="TDHS" c="SBH" n="34197"/>
+		<dp pt="2612150033" pp="1" l="S1" fb="S1" tra="-5511510486813814626-2612150010-7" ppth="Hannover Bismarckstr.|Hannover-Linden/Fischerhof|Hannover-Bornum|Empelde|Ronnenberg|Weetzen|Lemmie|Wennigsen(Deister)|Egestorf(Deister)|Kirchdorf(Deister)|Barsinghausen|Winninghausen|Bantorf|Bad Nenndorf|Haste"/>
+		<tra t="d" id="1291013982913436022" ref-from="-5511510486813814626-2612150010-7" s="a" o="p"/>
+	</s>
+	<s id="-2871696018252350987-2612150034-1">
+		<tl t="p" o="TDHS" c="SBH" n="34301"/>
+		<dp pt="2612150034" pp="14" l="S3" fb="S3" ppth="Hannover-Kleefeld|Hannover Karl-Wiechert-Allee|Hannover Anderten-Misburg|Ahlten|Lehrte|Sehnde|Algermissen|Harsum|Hildesheim Hbf"/>
+	</s>
+	<s id="-4934101583701363495-2612150035-1">
+		<tl t="p" o="TDHS" c="SBH" n="34502"/>
+		<dp pt="2612150035" pp="3" l="S5" fb="S5" ppth="Hannover-Nordstadt|Hannover-Ledeburg|Hannover-Vinnhorst|Langenhagen Mitte|Langenhagen Pferdemarkt|Hannover Flughafen"/>
+	</s>
+	<s id="6353895533824371959-2612150036-7">
+		<tl t="p" o="TDHS" c="SBH" n="34503"/>
+		<ar pt="2612150053" pp="1" l="S5" fb="S5" ppth="Hannover Flughafen|Langenhagen Pferdemarkt|Langenhagen Mitte|Hannover-Vinnhorst|Hannover-Ledeburg|Hannover-Nordstadt"/>
+		<dp pt="2612150055" pp="1" l="S5" fb="S5" ppth="Hannover Bismarckstr.|Hannover-Linden/Fischerhof|Hannover-Bornum|Empelde|Ronnenberg|Weetzen|Holtensen/Linderte|Bennigsen|Völksen/Eldagsen|Springe|Bad Münder(Deister)|Hameln"/>
+	</s>
+	<s id="3775611755938752337-2612150040-1">
+		<tl t="p" o="TDHS" c="SBH" n="34402"/>
+		<dp pt="2612150040" pp="2" l="S4" fb="S4" ppth="Hannover-Nordstadt|Hannover-Ledeburg|Hannover-Vinnhorst|Langenhagen Mitte|Langenhagen Pferdemarkt|Langenhagen-Kaltenweide|Bissendorf|Mellendorf|Bennemühlen"/>
+	</s>
+	<s id="-6171250346380856343-2612150048-1">
+		<tl t="p" o="R0" c="ENO" n="83541"/>
+		<dp pt="2612150048" pp="13" l="RE30" fb="RE30" ppth="Lehrte|Immensen-Arpke|Dollbergen|Dedenhausen|Meinersen|Leiferde(b Gifhorn)|Gifhorn|Calberlah|Fallersleben|Wolfsburg Hbf"/>
+	</s>
+</timetable>

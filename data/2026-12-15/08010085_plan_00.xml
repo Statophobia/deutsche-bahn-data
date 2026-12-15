@@ -1,0 +1,63 @@
+<?xml version="1.0" ?>
+<timetable station="Dresden Hbf">
+	<s id="43078507137456428-2612141645-14">
+		<tl t="p" o="FLX30" c="FLX" n="1329"/>
+		<ar pt="2612150017" pp="3" l="30" fb="FLX 1329" ppth="Köln Hbf|Düsseldorf Hbf|Duisburg Hbf|Essen Hbf|Bochum Hbf|Dortmund Hbf|Hamm(Westf)Hbf|Bielefeld Hbf|Hannover Hbf|Magdeburg Hbf|Berlin Hbf|Berlin Südkreuz|Dresden-Neustadt"/>
+	</s>
+	<s id="-5251979787845317603-2612141826-13">
+		<tl f="F" t="p" o="80" c="ICE" n="1657"/>
+		<ar pt="2612150007" pp="3" fb="ICE 1657" ppth="Wiesbaden Hbf|Mainz Hbf|Frankfurt(M) Flughafen Fernbf|Frankfurt(Main)Hbf|Fulda|Bad Hersfeld|Eisenach Hbf|Gotha|Erfurt Hbf|Leipzig Hbf|Riesa|Dresden-Neustadt"/>
+	</s>
+	<s id="2380917270413709215-2612142243-34">
+		<tl f="D" t="p" o="CXRB" c="MRB" n="74079"/>
+		<ar pt="2612150050" pp="8" l="RB30" fb="RB30" ppth="Zwickau(Sachs)Hbf|Zwickau-Pölbitz|Oberrothenbach|Mosel|Glauchau-Schönbörnchen|Glauchau(Sachs)|St Egidien|Hohenstein-Ernstthal|Wüstenbrand|Grüna(Sachs)Hp|Chemnitz-Siegmar|Chemnitz-Schönau|Chemnitz Mitte|Chemnitz Süd|Chemnitz Hbf|Chemnitz-Hilbersdorf|Niederwiesa|Flöha|Falkenau(Sachs)Süd|Oederan|Frankenstein(Sachs)|Kleinschirma|Freiberg(Sachs)|Muldenhütten|Niederbobritzsch|Klingenberg-Colmnitz|Edle Krone|Tharandt|Freital-Hainsberg West|Freital-Hainsberg|Freital-Deuben|Freital-Potschappel|Dresden-Plauen"/>
+	</s>
+	<s id="-2924213385615666436-2612142301-28">
+		<tl t="p" o="LDTL" c="TL" n="76558"/>
+		<ar pt="2612150057" pp="10" l="RB61" fb="RB61" wings="1651819905818869314-2612142317" ppth="Zittau|Mittelherwigsdorf|Niederoderwitz|Oberoderwitz|Oberoderwitz Oberdorf|Eibau|Neugersdorf|Ebersbach(Sachs)|Neusalza-Spremberg|Taubenheim(Spree)|Sohland|Schirgiswalde-Kirschau|Wilthen|Neukirch(Lausitz)Ost|Neukirch(Lausitz)West|Putzkau|Schmölln(Ol)|Bischofswerda|Weickersdorf(Sachs)|Großharthau|Arnsdorf(Dresden)|Radeberg|Langebrück(Sachs)|Dresden-Klotzsche|Dresden Industriegelände|Dresden-Neustadt|Dresden Mitte"/>
+		<tra t="v" id="6995146011727582164" ref-to="1651819905818869314-2612142317" s="a" o="p" jt="s"/>
+	</s>
+	<s id="7233618050490680461-2612142307-17">
+		<tl f="N" t="p" o="800456" c="RE" n="16539"/>
+		<ar pt="2612150036" pp="11" l="RE50" fb="RE50" ppth="Leipzig Hbf|Leipzig-Engelsdorf|Borsdorf(Sachs)|Wurzen|Kühren|Dahlen(Sachs)|Oschatz|Riesa|Glaubitz(Riesa)|Nünchritz|Priestewitz|Niederau|Weinböhla Hp|Coswig(b Dresden)|Dresden-Neustadt|Dresden Mitte"/>
+	</s>
+	<s id="-2271920085331621501-2612142314-15">
+		<tl f="S" t="p" o="800469" c="S" n="31778"/>
+		<ar pt="2612142358" pp="14" l="S1" fb="S1" ppth="Bad Schandau|Königstein(Sächs Schw)|Kurort Rathen|Stadt Wehlen(Sachs)|Obervogelgesang|Pirna|Heidenau-Großsedlitz|Heidenau Süd|Heidenau|Dresden-Zschachwitz|Dresden-Niedersedlitz|Dresden-Dobritz|Dresden-Reick|Dresden-Strehlen"/>
+		<dp pt="2612150000" pp="14" l="S1" fb="S1" ppth="Dresden Freiberger Straße|Dresden Mitte|Dresden-Neustadt|Dresden Bischofsplatz|Dresden-Pieschen|Dresden-Trachau|Radebeul Ost|Radebeul-Weintraube|Radebeul-Kötzschenbroda|Radebeul-Zitzschewig|Coswig(b Dresden)|Neusörnewitz|Meißen|Meißen Altstadt|Meißen Triebischtal"/>
+	</s>
+	<s id="1651819905818869314-2612142317-23">
+		<tl t="p" o="LDTL" c="TL" n="76536"/>
+		<ar pt="2612150057" pp="10" l="RB60" fb="RB60" ppth="Görlitz|Görlitz-Rauschwalde|Gersdorf(Görlitz)|Reichenbach(Oberlausitz)|Zoblitz|Löbau(Sachs)|Breitendorf|Pommritz|Kubschütz|Bautzen|Seitschen|Demitz-Thumitz|Bischofswerda|Weickersdorf(Sachs)|Großharthau|Arnsdorf(Dresden)|Radeberg|Langebrück(Sachs)|Dresden-Klotzsche|Dresden Industriegelände|Dresden-Neustadt|Dresden Mitte"/>
+		<tra t="v" id="6995146011727582164" ref-from="-2924213385615666436-2612142301" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-955888652553247367-2612142317-16">
+		<tl f="S" t="p" o="800469" c="S" n="31779"/>
+		<ar pt="2612142356" pp="13" l="S1" fb="S1" ppth="Meißen Triebischtal|Meißen Altstadt|Meißen|Neusörnewitz|Coswig(b Dresden)|Radebeul-Zitzschewig|Radebeul-Kötzschenbroda|Radebeul-Weintraube|Radebeul Ost|Dresden-Trachau|Dresden-Pieschen|Dresden Bischofsplatz|Dresden-Neustadt|Dresden Mitte|Dresden Freiberger Straße"/>
+		<dp pt="2612150012" pp="13" l="S1" fb="S1" ppth="Dresden-Strehlen|Dresden-Reick|Dresden-Dobritz|Dresden-Niedersedlitz|Dresden-Zschachwitz|Heidenau|Pirna|Obervogelgesang|Stadt Wehlen(Sachs)|Kurort Rathen|Königstein(Sächs Schw)|Bad Schandau"/>
+	</s>
+	<s id="6271774454975038533-2612142347-8">
+		<tl f="S" t="p" o="800469" c="S" n="32779"/>
+		<ar pt="2612150008" pp="14" l="S2" fb="S2" ppth="Dresden Flughafen|Dresden Grenzstraße|Dresden-Klotzsche|Dresden Industriegelände|Dresden-Neustadt|Dresden Mitte|Dresden Freiberger Straße"/>
+	</s>
+	<s id="2482689642124391232-2612150003-7">
+		<tl f="S" t="p" o="800469" c="S" n="33039"/>
+		<ar pt="2612150021" pp="7" l="S3" fb="S3" ppth="Tharandt|Freital-Hainsberg West|Freital-Hainsberg|Freital-Deuben|Freital-Potschappel|Dresden-Plauen"/>
+	</s>
+	<s id="-2033594018530375436-2612150014-7">
+		<tl f="S" t="p" o="800469" c="S" n="31780"/>
+		<ar pt="2612150028" pp="13" l="S1" fb="S1" ppth="Heidenau|Dresden-Zschachwitz|Dresden-Niedersedlitz|Dresden-Dobritz|Dresden-Reick|Dresden-Strehlen"/>
+	</s>
+	<s id="4180856850390013622-2612150014-13">
+		<tl f="S" t="p" o="800469" c="S" n="31782"/>
+		<ar pt="2612150058" pp="12" l="S1" fb="S1" ppth="Bad Schandau|Königstein(Sächs Schw)|Kurort Rathen|Stadt Wehlen(Sachs)|Obervogelgesang|Pirna|Heidenau|Dresden-Zschachwitz|Dresden-Niedersedlitz|Dresden-Dobritz|Dresden-Reick|Dresden-Strehlen"/>
+	</s>
+	<s id="-2814547763680515988-2612150017-16">
+		<tl f="S" t="p" o="800469" c="S" n="31781"/>
+		<ar pt="2612150057" pp="14" l="S1" fb="S1" ppth="Meißen Triebischtal|Meißen Altstadt|Meißen|Neusörnewitz|Coswig(b Dresden)|Radebeul-Zitzschewig|Radebeul-Kötzschenbroda|Radebeul-Weintraube|Radebeul Ost|Dresden-Trachau|Dresden-Pieschen|Dresden Bischofsplatz|Dresden-Neustadt|Dresden Mitte|Dresden Freiberger Straße"/>
+	</s>
+	<s id="3021966570895273563-2612150024-1">
+		<tl f="D" t="p" o="CXRB" c="MRB" n="74082"/>
+		<dp pt="2612150024" pp="8" l="RB30" fb="RB30" ppth="Dresden-Plauen|Freital-Potschappel|Freital-Deuben|Freital-Hainsberg|Freital-Hainsberg West|Tharandt|Edle Krone|Klingenberg-Colmnitz|Niederbobritzsch|Muldenhütten|Freiberg(Sachs)"/>
+	</s>
+</timetable>

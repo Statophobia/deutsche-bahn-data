@@ -1,0 +1,42 @@
+<?xml version="1.0" ?>
+<timetable station="Magdeburg Hbf">
+	<s id="-4159983225951688493-2612141836-12">
+		<tl f="F" t="p" o="80" c="ICE" n="790"/>
+		<ar pt="2612150000" pp="8" fb="ICE 790" ppth="Stuttgart Hbf|Heidelberg Hbf|Weinheim(Bergstr)Hbf|Bensheim|Darmstadt Hbf|Frankfurt(Main)Süd|Fulda|Kassel-Wilhelmshöhe|Göttingen|Hildesheim Hbf|Braunschweig Hbf"/>
+		<dp pt="2612150002" pp="8" fb="ICE 790" ppth="Potsdam Hbf|Berlin Zoologischer Garten|Berlin Hbf|Berlin Ostbahnhof"/>
+	</s>
+	<s id="3778695356863398992-2612141950-11">
+		<tl f="F" t="p" o="80" c="ICE" n="947"/>
+		<ar pt="2612150003" pp="7" fb="ICE 947" ppth="Düsseldorf Hbf|Düsseldorf Flughafen|Duisburg Hbf|Essen Hbf|Bochum Hbf|Dortmund Hbf|Hamm(Westf)Hbf|Bielefeld Hbf|Hannover Hbf|Braunschweig Hbf"/>
+		<dp pt="2612150005" pp="7" fb="ICE 947" ppth="Potsdam Hbf|Berlin Zoologischer Garten|Berlin Hbf|Berlin Ostbahnhof"/>
+	</s>
+	<s id="5822388474533008951-2612142125-32">
+		<tl f="D" t="p" o="OWRE" c="OE" n="73792"/>
+		<ar pt="2612150041" pp="7" l="RE1" fb="RE1" ppth="Frankfurt(Oder)|Frankfurt(Oder)-Rosengarten|Pillgram|Jacobsdorf(Mark)|Briesen(Mark)|Berkenbrück|Fürstenwalde(Spree)|Hangelsberg|Fangschleuse|Erkner|Berlin Ostkreuz|Berlin Ostbahnhof|Berlin Alexanderplatz|Berlin Friedrichstraße|Berlin Hbf|Berlin Zoologischer Garten|Berlin-Charlottenburg|Berlin-Wannsee|Potsdam Hbf|Potsdam Charlottenhof|Potsdam Park Sanssouci|Werder(Havel)|Groß Kreutz|Götz|Brandenburg Hbf|Kirchmöser|Wusterwitz|Genthin|Güsen(b Genthin)|Burg(Magdeburg)|Magdeburg-Neustadt"/>
+	</s>
+	<s id="7630315185751079111-2612142257-5">
+		<tl f="F" t="p" o="80" c="ICE" n="273"/>
+		<ar pt="2612150028" pp="8" fb="ICE 273" ppth="Berlin Ostbahnhof|Berlin Hbf|Berlin Zoologischer Garten|Potsdam Hbf"/>
+		<dp pt="2612150030" pp="8" fb="ICE 273" ppth="Braunschweig Hbf|Hannover Hbf|Göttingen|Fulda|Hanau Hbf|Frankfurt(Main)Hbf|Mannheim Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+	</s>
+	<s id="4524241235555249641-2612142319-14">
+		<tl f="N" t="p" o="8004A9" c="RE" n="16140"/>
+		<ar pt="2612150013" pp="8" l="RE13" fb="RE13" ppth="Dessau Hbf|Roßlau(Elbe)|Rodleben|Zerbst/Anhalt|Güterglück|Lübs(Magdeburg)|Prödel|Gommern|Wahlitz|Königsborn|Biederitz|Magdeburg Herrenkrug|Magdeburg-Neustadt"/>
+	</s>
+	<s id="-818969756114670817-2612142320-14">
+		<tl f="N" t="p" o="RSMD" c="RB" n="80385"/>
+		<ar pt="2612150032" pp="5 D-G" l="RB36" fb="RB36" ppth="Wolfsburg Hbf|Oebisfelde|Bösdorf(Sachs-Anh)|Rätzlingen|Wegenstedt|Flechtingen|Haldensleben|Vahldorf|Groß Ammensleben|Meitzendorf|Barleben|Magdeburg-Eichenweiler|Magdeburg-Neustadt"/>
+	</s>
+	<s id="-8938124554125853436-2612142323-6">
+		<tl f="N" t="p" o="800489" c="RE" n="16340"/>
+		<ar pt="2612150016" pp="3 D-G" l="RE30" fb="RE30" ppth="Halle(Saale)Hbf|Köthen|Calbe(Saale) Ost|Schönebeck(Elbe)|Magdeburg-Buckau"/>
+	</s>
+	<s id="2757151696284905279-2612150002-1">
+		<tl f="N" t="p" o="800489" c="RB" n="16438"/>
+		<dp pt="2612150002" pp="9" l="RB40" fb="RB40" ppth="Magdeburg-Sudenburg|Niederndodeleben|Wellen(Magdeburg)|Ochtmersleben|Dreileben-Drackenstedt|Ovelgünne|Eilsleben(b Magdeburg)|Wefensleben|Marienborn|Helmstedt"/>
+	</s>
+	<s id="-8770931568711444288-2612150016-9">
+		<tl f="S" t="p" o="800489" c="S" n="39038"/>
+		<ar pt="2612150037" pp="3" l="S1" fb="S1" ppth="Schönebeck-Bad Salzelmen|Schönebeck Süd|Schönebeck(Elbe)|Schönebeck-Frohse|Magdeburg Südost|Magdeburg-Salbke|Magdeburg SKET Industriepark|Magdeburg-Buckau"/>
+	</s>
+</timetable>

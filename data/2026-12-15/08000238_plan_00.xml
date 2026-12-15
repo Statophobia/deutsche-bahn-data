@@ -1,0 +1,31 @@
+<?xml version="1.0" ?>
+<timetable station="Lüneburg">
+	<s id="-6956726565451817-2612141923-8">
+		<tl f="F" t="p" o="80" c="ICE" n="1172"/>
+		<ar pt="2612150002" pp="2" fb="ICE 1172" ppth="Stuttgart Hbf|Mannheim Hbf|Frankfurt(Main)Hbf|Kassel-Wilhelmshöhe|Göttingen|Hannover Hbf|Celle"/>
+		<dp pt="2612150003" pp="2" fb="ICE 1172" ppth="Hamburg Hbf"/>
+	</s>
+	<s id="6460993900723984023-2612142333-10">
+		<tl f="D" t="p" o="R1" c="ME" n="81645"/>
+		<ar pt="2612150024" pp="1" l="RB31" fb="RB31" ppth="Hamburg Hbf|Hamburg-Harburg|Meckelfeld|Maschen|Stelle|Ashausen|Winsen(Luhe)|Radbruch|Bardowick"/>
+		<dp pt="2612150025" pp="1" l="RB31" fb="RB31" ppth="Bienenbüttel|Bad Bevensen|Uelzen"/>
+	</s>
+	<s id="3149009030301701179-2612142348-5">
+		<tl f="D" t="p" o="X1" c="erx" n="21139"/>
+		<ar pt="2612150015" pp="5" l="RE83" fb="RE83" ppth="Büchen|Lauenburg(Elbe)|Echem|Adendorf"/>
+	</s>
+	<s id="4760651137475633059-2612142356-4">
+		<tl f="D" t="p" o="R1" c="ME" n="81644"/>
+		<ar pt="2612150017" pp="2" l="RB31" fb="RB31" ppth="Uelzen|Bad Bevensen|Bienenbüttel"/>
+		<dp pt="2612150018" pp="2" l="RB31" fb="RB31" ppth="Bardowick|Radbruch|Winsen(Luhe)|Ashausen|Stelle|Maschen|Meckelfeld|Hamburg-Harburg|Hamburg Hbf"/>
+	</s>
+	<s id="7536974494336783343-2612142356-5">
+		<tl f="F" t="p" o="80" c="ICE" n="571"/>
+		<ar pt="2612150043" pp="1" fb="ICE 571" ppth="Hamburg-Altona|Hamburg Dammtor|Hamburg Hbf|Hamburg-Harburg"/>
+		<dp pt="2612150045" pp="1" fb="ICE 571" ppth="Uelzen|Hannover Hbf|Kassel-Wilhelmshöhe|Fulda|Hanau Hbf|Frankfurt(Main)Hbf|Mannheim Hbf|Stuttgart Hbf"/>
+	</s>
+	<s id="-6420450281675465763-2612150043-1">
+		<tl f="D" t="p" o="X1" c="erx" n="21142"/>
+		<dp pt="2612150043" pp="5" l="RE83" fb="RE83" ppth="Adendorf|Echem|Lauenburg(Elbe)|Büchen"/>
+	</s>
+</timetable>
