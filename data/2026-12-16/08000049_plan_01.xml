@@ -1,0 +1,16 @@
+<?xml version="1.0" ?>
+<timetable station="Braunschweig Hbf">
+	<s id="7630315185751079111-2612152252-6">
+		<tl f="F" t="p" o="80" c="ICE" n="273"/>
+		<ar pt="2612160115" pp="6" fb="ICE 273" ppth="Berlin Ostbahnhof|Berlin Hbf|Berlin Zoologischer Garten|Potsdam Hbf|Magdeburg Hbf"/>
+		<dp pt="2612160117" pp="6" fb="ICE 273" ppth="Hannover Hbf|Göttingen|Fulda|Hanau Hbf|Frankfurt(Main)Hbf|Mannheim Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+	</s>
+	<s id="-430306391697164748-2612160014-7">
+		<tl f="D" t="p" o="W3" c="WFB" n="95793"/>
+		<ar pt="2612160105" pp="5" l="RE70" fb="RE70" ppth="Hannover Hbf|Lehrte|Hämelerwald|Vöhrum|Peine|Vechelde"/>
+	</s>
+	<s id="444508609118514203-2612160100-1">
+		<tl t="p" o="R0" c="Bus" n="5191"/>
+		<dp pt="2612160100" pp="" l="RE50" fb="Bus RE50" ppth="Weddel(Braunschw)|Fallersleben|Wolfsburg Hbf"/>
+	</s>
+</timetable>

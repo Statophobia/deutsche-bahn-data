@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+<timetable station="Darmstadt Hbf">
+	<s id="1003446772902483359-2612152059-10">
+		<tl t="p" o="85" c="NJ" n="470"/>
+		<ar pt="2612160158" pp="5" fb="NJ 470" wings="214969237117189702-2612152059" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg|Baden-Baden|Karlsruhe Hbf|Bruchsal|Heidelberg Hbf"/>
+		<dp pt="2612160200" pp="5" fb="NJ 470" wings="214969237117189702-2612152059" ppth="Frankfurt(Main)West|Kassel-Wilhelmshöhe|Göttingen|Hannover Hbf|Hamburg-Harburg|Hamburg Hbf|Hamburg Dammtor|Hamburg-Altona"/>
+		<tra t="v" id="-1178109720235310775" ref-to="214969237117189702-2612152059" s="a" o="p"/>
+	</s>
+	<s id="214969237117189702-2612152059-10">
+		<tl f="F" t="p" o="85NZ" c="IC" n="60470"/>
+		<ar pt="2612160158" pp="5" fb="IC 60470" ppth="Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf|Offenburg|Baden-Baden|Karlsruhe Hbf|Bruchsal|Heidelberg Hbf"/>
+		<dp pt="2612160200" pp="5" fb="IC 60470" ppth="Frankfurt(Main)West|Kassel-Wilhelmshöhe|Göttingen|Hannover Hbf|Hamburg-Harburg|Hamburg Hbf|Hamburg Dammtor|Hamburg-Altona"/>
+		<tra t="v" id="-1178109720235310775" ref-from="1003446772902483359-2612152059" s="a" o="p"/>
+	</s>
+	<s id="-180321424141978281-2612160022-3">
+		<tl f="N" t="p" o="800574" c="RB" n="15341"/>
+		<ar pt="2612160101" pp="10" l="RB68" fb="RB68" ppth="Frankfurt(Main)Hbf|Langen(Hess)"/>
+		<dp pt="2612160103" pp="10" l="RB68" fb="RB68" ppth="Darmstadt Süd|Darmstadt-Eberstadt|Bickenbach(Bergstr)|Hähnlein-Alsbach|Zwingenberg(Bergstr)|Bensheim-Auerbach|Bensheim|Heppenheim(Bergstr)|Laudenbach(Bergstr)|Hemsbach|Weinheim-Sulzbach|Weinheim(Bergstr)Hbf|Weinheim-Lützelsachsen|Heddesheim/Hirschberg|Ladenburg|Neu-Edingen/Friedrichsfeld|Heidelberg-Pfaffengrund/Wieblingen|Heidelberg Hbf"/>
+	</s>
+	<s id="3923553182466476119-2612160025-27">
+		<tl f="S" t="p" o="800528" c="S" n="36683"/>
+		<ar pt="2612160126" pp="3" l="S6" fb="S6" ppth="Bad Vilbel|Bad Vilbel Süd|Frankfurt-Berkersheim|Frankfurt-Frankfurter Berg|Frankfurt-Eschersheim|Frankfurt-Ginnheim|Frankfurt(Main)West|Frankfurt(Main)Messe|Frankfurt(M)Galluswarte|Frankfurt Hbf (tief)|Frankfurt(M)Taunusanlage|Frankfurt(M)Hauptwache|Frankfurt(M)Konstablerwache|Frankfurt(M)Ostendstraße|Frankfurt(M)Lokalbahnhof|Frankfurt(Main)Süd|Frankfurt(M)Stresemannallee|Frankfurt-Louisa|Neu-Isenburg|Dreieich-Buchschlag|Langen-Flugsicherung|Langen(Hess)|Egelsbach|Erzhausen|Darmstadt-Wixhausen|Darmstadt-Arheilgen"/>
+	</s>
+	<s id="-6744825649472455991-2612160053-27">
+		<tl f="S" t="p" o="800528" c="S" n="36685"/>
+		<ar pt="2612160156" pp="3" l="S6" fb="S6" ppth="Bad Vilbel|Bad Vilbel Süd|Frankfurt-Berkersheim|Frankfurt-Frankfurter Berg|Frankfurt-Eschersheim|Frankfurt-Ginnheim|Frankfurt(Main)West|Frankfurt(Main)Messe|Frankfurt(M)Galluswarte|Frankfurt Hbf (tief)|Frankfurt(M)Taunusanlage|Frankfurt(M)Hauptwache|Frankfurt(M)Konstablerwache|Frankfurt(M)Ostendstraße|Frankfurt(M)Lokalbahnhof|Frankfurt(Main)Süd|Frankfurt(M)Stresemannallee|Frankfurt-Louisa|Neu-Isenburg|Dreieich-Buchschlag|Langen-Flugsicherung|Langen(Hess)|Egelsbach|Erzhausen|Darmstadt-Wixhausen|Darmstadt-Arheilgen"/>
+	</s>
+	<s id="-760846583069649736-2612160105-1">
+		<tl f="S" t="p" o="800528" c="S" n="36686"/>
+		<dp pt="2612160105" pp="3" l="S6" fb="S6" ppth="Darmstadt-Arheilgen|Darmstadt-Wixhausen|Erzhausen|Egelsbach|Langen(Hess)|Langen-Flugsicherung|Dreieich-Buchschlag|Neu-Isenburg|Frankfurt-Louisa|Frankfurt(M)Stresemannallee|Frankfurt(Main)Süd|Frankfurt(M)Lokalbahnhof|Frankfurt(M)Ostendstraße|Frankfurt(M)Konstablerwache|Frankfurt(M)Hauptwache|Frankfurt(M)Taunusanlage|Frankfurt Hbf (tief)|Frankfurt-Griesheim"/>
+	</s>
+</timetable>
