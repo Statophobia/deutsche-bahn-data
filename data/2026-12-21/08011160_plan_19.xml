@@ -1,0 +1,91 @@
+<?xml version="1.0" ?>
+<timetable station="Berlin Hbf">
+	<s id="6365385521946896242-2612210927-25">
+		<tl f="F" t="p" o="51" c="EC" n="58"/>
+		<ar pt="2612211907" pp="13" fb="EC 58" ppth="Przemysl Glowny|Przemysl Zasanie|Jaroslaw|Przeworsk|Lancut|Rzeszow Glowny|Debica|Tarnow|Bochnia|Krakow Plaszow|Krakow Glowny|Katowice|Zabrze|Gliwice|Kedzierzyn Kozle|Opole Glowne|Wroclaw Glowny|Legnica|Lubin|Glogow|Zielona Gora Glowna|Rzepin|Frankfurt(Oder)|Berlin Ostbahnhof"/>
+	</s>
+	<s id="-4020550040361167307-2612211344-9">
+		<tl f="F" t="p" o="80" c="ICE" n="951"/>
+		<ar pt="2612211917" pp="11" fb="ICE 951" ppth="Köln Hbf|Wuppertal Hbf|Hagen Hbf|Hamm(Westf)Hbf|Bielefeld Hbf|Hannover Hbf|Braunschweig Hbf|Magdeburg Hbf"/>
+		<dp pt="2612211921" pp="11" fb="ICE 951" hi="1" ppth="Berlin Ostbahnhof"/>
+	</s>
+	<s id="-1360629902197387952-2612211350-12">
+		<tl f="F" t="p" o="80" c="ICE" n="941"/>
+		<ar pt="2612211917" pp="11" fb="ICE 941" ppth="Düsseldorf Hbf|Düsseldorf Flughafen|Duisburg Hbf|Essen Hbf|Bochum Hbf|Dortmund Hbf|Hamm(Westf)Hbf|Bielefeld Hbf|Hannover Hbf|Braunschweig Hbf|Magdeburg Hbf"/>
+		<dp pt="2612211921" pp="11" fb="ICE 941" hi="1" ppth="Berlin Ostbahnhof"/>
+	</s>
+	<s id="-6573355617804345477-2612211735-11">
+		<tl f="D" t="p" o="OWRE" c="OE" n="73744"/>
+		<ar pt="2612211859" pp="13" l="RE1" fb="RE1" ppth="Eisenhüttenstadt|Frankfurt(Oder)|Briesen(Mark)|Fürstenwalde(Spree)|Fangschleuse|Erkner|Berlin Ostkreuz|Berlin Ostbahnhof|Berlin Alexanderplatz|Berlin Friedrichstraße"/>
+		<dp pt="2612211901" pp="13" l="RE1" fb="RE1" ppth="Berlin Zoologischer Garten|Berlin-Charlottenburg|Berlin-Wannsee|Potsdam Hbf|Werder(Havel)|Groß Kreutz|Götz|Brandenburg Hbf|Kirchmöser|Wusterwitz|Genthin|Güsen(b Genthin)|Burg(Magdeburg)|Magdeburg-Neustadt|Magdeburg Hbf"/>
+	</s>
+	<s id="5072364414259528218-2612211805-18">
+		<tl f="N" t="p" o="800165" c="RE" n="3732"/>
+		<ar pt="2612211943" pp="11" l="RE7" fb="RE7" ppth="Dessau Hbf|Roßlau(Elbe)|Jeber-Bergfrieden|Wiesenburg(Mark)|Bad Belzig|Baitz|Brück(Mark)|Borkheide|Beelitz-Heilstätten|Seddin|Michendorf|Wilhelmshorst|Potsdam-Rehbrücke|Potsdam Medienstadt Babelsberg|Berlin-Wannsee|Berlin-Charlottenburg|Berlin Zoologischer Garten"/>
+		<dp pt="2612211945" pp="11" l="RE7" fb="RE7" ppth="Berlin Friedrichstraße|Berlin Alexanderplatz|Berlin Ostbahnhof|Berlin Ostkreuz|Königs Wusterhausen|Zeesen|Bestensee|Groß Köris|Halbe|Oderin|Brand Tropical Islands"/>
+	</s>
+	<s id="-3489426435689347223-2612211811-10">
+		<tl f="N" t="p" o="800165" c="RB" n="18627"/>
+		<ar pt="2612211901" pp="12" l="RB14" fb="RB14" ppth="Nauen|Brieselang|Finkenkrug|Falkensee|Seegefeld|Albrechtshof|Berlin-Spandau|Berlin-Charlottenburg|Berlin Zoologischer Garten"/>
+		<dp pt="2612211903" pp="12" l="RB14" fb="RB14" ppth="Berlin Friedrichstraße|Berlin Alexanderplatz|Berlin Ostbahnhof"/>
+	</s>
+	<s id="1723053951324430102-2612211812-16">
+		<tl f="D" t="p" o="OWRE" c="OE" n="73741"/>
+		<ar pt="2612211957" pp="11" l="RE1" fb="RE1" ppth="Magdeburg Hbf|Magdeburg-Neustadt|Burg(Magdeburg)|Güsen(b Genthin)|Genthin|Wusterwitz|Kirchmöser|Brandenburg Hbf|Götz|Groß Kreutz|Werder(Havel)|Potsdam Hbf|Berlin-Wannsee|Berlin-Charlottenburg|Berlin Zoologischer Garten"/>
+		<dp pt="2612211959" pp="11" l="RE1" fb="RE1" ppth="Berlin Friedrichstraße|Berlin Alexanderplatz|Berlin Ostbahnhof|Berlin Ostkreuz|Erkner|Fangschleuse|Fürstenwalde(Spree)|Briesen(Mark)|Frankfurt(Oder)"/>
+	</s>
+	<s id="6860920578221399621-2612211813-12">
+		<tl f="N" t="p" o="800165" c="RE" n="3735"/>
+		<ar pt="2612211914" pp="14" l="RE7" fb="RE7" ppth="Brand Tropical Islands|Oderin|Halbe|Groß Köris|Bestensee|Zeesen|Königs Wusterhausen|Berlin Ostkreuz|Berlin Ostbahnhof|Berlin Alexanderplatz|Berlin Friedrichstraße"/>
+		<dp pt="2612211916" pp="14" l="RE7" fb="RE7" ppth="Berlin Zoologischer Garten|Berlin-Charlottenburg|Berlin-Wannsee|Potsdam Medienstadt Babelsberg|Potsdam-Rehbrücke|Wilhelmshorst|Michendorf|Seddin|Beelitz-Heilstätten|Borkheide|Brück(Mark)|Baitz|Bad Belzig|Wiesenburg(Mark)|Medewitz(Mark)|Jeber-Bergfrieden|Roßlau(Elbe)|Dessau Hbf"/>
+	</s>
+	<s id="-4057670820851538580-2612211823-9">
+		<tl f="D" t="p" o="OWRE" c="OE" n="73781"/>
+		<ar pt="2612211914" pp="12" l="RE1" fb="RE1" ppth="Brandenburg Hbf|Werder(Havel)|Potsdam Park Sanssouci|Potsdam Charlottenhof|Potsdam Hbf|Berlin-Wannsee|Berlin-Charlottenburg|Berlin Zoologischer Garten"/>
+		<dp pt="2612211916" pp="12" l="RE1" fb="RE1" ppth="Berlin Friedrichstraße|Berlin Alexanderplatz|Berlin Ostbahnhof|Berlin Ostkreuz|Erkner|Fangschleuse|Hangelsberg|Fürstenwalde(Spree)|Berkenbrück|Jacobsdorf(Mark)|Pillgram|Frankfurt(Oder)-Rosengarten|Frankfurt(Oder)"/>
+	</s>
+	<s id="3729040726794682538-2612211827-9">
+		<tl f="N" t="p" o="800165" c="RE" n="18530"/>
+		<ar pt="2612211935" pp="14" l="RE2" fb="RE2" ppth="Lübben(Spreewald)|Brand Tropical Islands|Bestensee|Königs Wusterhausen|Berlin Ostkreuz|Berlin Ostbahnhof|Berlin Alexanderplatz|Berlin Friedrichstraße"/>
+		<dp pt="2612211937" pp="14" l="RE2" fb="RE2" ppth="Berlin Zoologischer Garten|Berlin-Charlottenburg|Berlin-Spandau|Albrechtshof|Seegefeld|Falkensee|Finkenkrug|Brieselang|Nauen"/>
+	</s>
+	<s id="-6295488363027174746-2612211827-14">
+		<tl f="D" t="p" o="OWRE" c="OE" n="73786"/>
+		<ar pt="2612211940" pp="13" l="RE1" fb="RE1" ppth="Frankfurt(Oder)|Frankfurt(Oder)-Rosengarten|Pillgram|Jacobsdorf(Mark)|Berkenbrück|Fürstenwalde(Spree)|Hangelsberg|Fangschleuse|Erkner|Berlin Ostkreuz|Berlin Ostbahnhof|Berlin Alexanderplatz|Berlin Friedrichstraße"/>
+		<dp pt="2612211942" pp="13" l="RE1" fb="RE1" ppth="Berlin Zoologischer Garten|Berlin-Charlottenburg|Berlin-Wannsee|Potsdam Hbf|Potsdam Charlottenhof|Potsdam Park Sanssouci|Werder(Havel)|Brandenburg Hbf"/>
+	</s>
+	<s id="-6308907750672772509-2612211835-11">
+		<tl f="D" t="p" o="OWRE" c="OE" n="73746"/>
+		<ar pt="2612211959" pp="13" l="RE1" fb="RE1" ppth="Eisenhüttenstadt|Frankfurt(Oder)|Briesen(Mark)|Fürstenwalde(Spree)|Fangschleuse|Erkner|Berlin Ostkreuz|Berlin Ostbahnhof|Berlin Alexanderplatz|Berlin Friedrichstraße"/>
+		<dp pt="2612212001" pp="13" l="RE1" fb="RE1" ppth="Berlin Zoologischer Garten|Berlin-Charlottenburg|Berlin-Wannsee|Potsdam Hbf|Werder(Havel)|Groß Kreutz|Götz|Brandenburg Hbf|Kirchmöser|Wusterwitz|Genthin|Güsen(b Genthin)|Burg(Magdeburg)|Magdeburg-Neustadt|Magdeburg Hbf"/>
+	</s>
+	<s id="-603630981839300311-2612211839-10">
+		<tl f="N" t="p" o="800165" c="RE" n="18533"/>
+		<ar pt="2612211923" pp="11" l="RE2" fb="RE2" ppth="Nauen|Brieselang|Finkenkrug|Falkensee|Seegefeld|Albrechtshof|Berlin-Spandau|Berlin-Charlottenburg|Berlin Zoologischer Garten"/>
+		<dp pt="2612211925" pp="11" l="RE2" fb="RE2" ppth="Berlin Friedrichstraße|Berlin Alexanderplatz|Berlin Ostbahnhof|Berlin Ostkreuz|Königs Wusterhausen|Bestensee|Brand Tropical Islands|Lübben(Spreewald)"/>
+	</s>
+	<s id="3465626026756246991-2612211909-4">
+		<tl f="D" t="p" o="OWRE" c="OE" n="73822"/>
+		<ar pt="2612211919" pp="13" l="RE1" fb="RE1" ppth="Berlin Ostbahnhof|Berlin Alexanderplatz|Berlin Friedrichstraße"/>
+		<dp pt="2612211921" pp="13" l="RE1" fb="RE1" ppth="Berlin Zoologischer Garten|Berlin-Charlottenburg"/>
+	</s>
+	<s id="-6040350043200287757-2612211909-10">
+		<tl f="N" t="p" o="800165" c="RB" n="18629"/>
+		<ar pt="2612211952" pp="12" l="RB14" fb="RB14" ppth="Nauen|Brieselang|Finkenkrug|Falkensee|Seegefeld|Albrechtshof|Berlin-Spandau|Berlin-Charlottenburg|Berlin Zoologischer Garten"/>
+		<dp pt="2612211953" pp="12" l="RB14" fb="RB14" ppth="Berlin Friedrichstraße|Berlin Alexanderplatz|Berlin Ostbahnhof"/>
+	</s>
+	<s id="2869769973922245820-2612211917-2">
+		<tl f="F" t="p" o="80" c="ICE" n="540"/>
+		<ar pt="2612211923" pp="13" fb="ICE 540" hi="1" ppth="Berlin Ostbahnhof"/>
+		<dp pt="2612211927" pp="13" fb="ICE 540" ppth="Berlin Zoologischer Garten|Potsdam Hbf|Magdeburg Hbf|Braunschweig Hbf|Hannover Hbf"/>
+	</s>
+	<s id="790472913112492677-2612211933-1">
+		<tl t="p" o="5188" c="ES" n="476"/>
+		<dp pt="2612211933" pp="13" fb="ES 476" ppth="Hamburg-Harburg|Liège-Guillemins|Bruxelles Midi|Mons|Aulnoye Aymeries|St-Quentin(Aisne)|Paris Nord"/>
+	</s>
+	<s id="6664649713988588514-2612211943-4">
+		<tl f="N" t="p" o="800165" c="RB" n="18630"/>
+		<ar pt="2612211954" pp="14" l="RB14" fb="RB14" ppth="Berlin Ostbahnhof|Berlin Alexanderplatz|Berlin Friedrichstraße"/>
+		<dp pt="2612211956" pp="14" l="RB14" fb="RB14" ppth="Berlin Zoologischer Garten|Berlin-Charlottenburg|Berlin-Spandau|Albrechtshof|Seegefeld|Falkensee|Finkenkrug|Brieselang|Nauen"/>
+	</s>
+</timetable>

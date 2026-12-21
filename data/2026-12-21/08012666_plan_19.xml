@@ -1,0 +1,70 @@
+<?xml version="1.0" ?>
+<timetable station="Potsdam Hbf">
+	<s id="-1112232010571603015-2612211727-18">
+		<tl f="D" t="p" o="OWRE" c="OE" n="73784"/>
+		<ar pt="2612211906" pp="3" l="RE1" fb="RE1" ppth="Frankfurt(Oder)|Frankfurt(Oder)-Rosengarten|Pillgram|Jacobsdorf(Mark)|Berkenbrück|Fürstenwalde(Spree)|Hangelsberg|Fangschleuse|Erkner|Berlin Ostkreuz|Berlin Ostbahnhof|Berlin Alexanderplatz|Berlin Friedrichstraße|Berlin Hbf|Berlin Zoologischer Garten|Berlin-Charlottenburg|Berlin-Wannsee"/>
+		<dp pt="2612211908" pp="3" l="RE1" fb="RE1" ppth="Potsdam Charlottenhof|Potsdam Park Sanssouci|Werder(Havel)|Brandenburg Hbf"/>
+	</s>
+	<s id="-6573355617804345477-2612211735-15">
+		<tl f="D" t="p" o="OWRE" c="OE" n="73744"/>
+		<ar pt="2612211929" pp="3" l="RE1" fb="RE1" ppth="Eisenhüttenstadt|Frankfurt(Oder)|Briesen(Mark)|Fürstenwalde(Spree)|Fangschleuse|Erkner|Berlin Ostkreuz|Berlin Ostbahnhof|Berlin Alexanderplatz|Berlin Friedrichstraße|Berlin Hbf|Berlin Zoologischer Garten|Berlin-Charlottenburg|Berlin-Wannsee"/>
+		<dp pt="2612211931" pp="3" l="RE1" fb="RE1" ppth="Werder(Havel)|Groß Kreutz|Götz|Brandenburg Hbf|Kirchmöser|Wusterwitz|Genthin|Güsen(b Genthin)|Burg(Magdeburg)|Magdeburg-Neustadt|Magdeburg Hbf"/>
+	</s>
+	<s id="-4696192839927473210-2612211805-10">
+		<tl f="N" t="p" o="800165" c="RB" n="18477"/>
+		<ar pt="2612211914" pp="4" l="RB20" fb="RB20" ppth="Oranienburg|Birkenwerder(b Berlin)|Hohen Neuendorf West|Hennigsdorf(b Berlin)|Priort|Marquardt|Golm|Potsdam Park Sanssouci|Potsdam Charlottenhof"/>
+		<dp pt="2612211916" pp="4" l="RB20" fb="RB20" ppth="Potsdam Griebnitzsee"/>
+		<tra t="v" id="6231655844813214934" ref-from="5019218286873016082-2612211808" s="a" o="p"/>
+	</s>
+	<s id="5019218286873016082-2612211808-9">
+		<tl f="N" t="p" o="800165" c="RB" n="18127"/>
+		<ar pt="2612211914" pp="4" l="RB22" fb="RB22" wings="-4696192839927473210-2612211805" ppth="Königs Wusterhausen|Flughafen BER|Ludwigsfelde-Struveshof|Saarmund|Potsdam Pirschheide|Golm|Potsdam Park Sanssouci|Potsdam Charlottenhof"/>
+		<dp pt="2612211916" pp="4" l="RB22" fb="RB22" wings="-4696192839927473210-2612211805" ppth="Potsdam Griebnitzsee"/>
+		<tra t="v" id="6231655844813214934" ref-to="-4696192839927473210-2612211805" s="a" o="p"/>
+	</s>
+	<s id="1723053951324430102-2612211812-12">
+		<tl f="D" t="p" o="OWRE" c="OE" n="73741"/>
+		<ar pt="2612211929" pp="4" l="RE1" fb="RE1" ppth="Magdeburg Hbf|Magdeburg-Neustadt|Burg(Magdeburg)|Güsen(b Genthin)|Genthin|Wusterwitz|Kirchmöser|Brandenburg Hbf|Götz|Groß Kreutz|Werder(Havel)"/>
+		<dp pt="2612211932" pp="4" l="RE1" fb="RE1" ppth="Berlin-Wannsee|Berlin-Charlottenburg|Berlin Zoologischer Garten|Berlin Hbf|Berlin Friedrichstraße|Berlin Alexanderplatz|Berlin Ostbahnhof|Berlin Ostkreuz|Erkner|Fangschleuse|Fürstenwalde(Spree)|Briesen(Mark)|Frankfurt(Oder)"/>
+	</s>
+	<s id="-6781373489913831436-2612211815-13">
+		<tl f="N" t="p" o="800165" c="RB" n="18269"/>
+		<ar pt="2612211926" pp="1" l="RB21" fb="RB21" ppth="Berlin Gesundbrunnen|Berlin Jungfernheide|Berlin-Spandau|Berlin-Staaken|Dallgow-Döberitz|Elstal|Wustermark|Priort|Marquardt|Golm|Potsdam Park Sanssouci|Potsdam Charlottenhof"/>
+	</s>
+	<s id="-316218586365516270-2612211856-2">
+		<tl f="N" t="p" o="800165" c="RB" n="18168"/>
+		<ar pt="2612211900" pp="3" l="RB23" fb="RB23" ppth="Potsdam Griebnitzsee"/>
+		<dp pt="2612211902" pp="3" l="RB23" fb="RB23" ppth="Potsdam Charlottenhof|Potsdam Park Sanssouci|Golm"/>
+	</s>
+	<s id="2869769973922245820-2612211917-4">
+		<tl f="F" t="p" o="80" c="ICE" n="540"/>
+		<ar pt="2612211951" pp="" fb="ICE 540" ppth="Berlin Ostbahnhof|Berlin Hbf|Berlin Zoologischer Garten"/>
+		<dp pt="2612211953" pp="" fb="ICE 540" ppth="Magdeburg Hbf|Braunschweig Hbf|Hannover Hbf"/>
+	</s>
+	<s id="265997371841578616-2612211923-5">
+		<tl f="D" t="p" o="OWRE" c="OE" n="73783"/>
+		<ar pt="2612211948" pp="4" l="RE1" fb="RE1" ppth="Brandenburg Hbf|Werder(Havel)|Potsdam Park Sanssouci|Potsdam Charlottenhof"/>
+		<dp pt="2612211950" pp="4" l="RE1" fb="RE1" ppth="Berlin-Wannsee|Berlin-Charlottenburg|Berlin Zoologischer Garten|Berlin Hbf|Berlin Friedrichstraße|Berlin Alexanderplatz|Berlin Ostbahnhof|Berlin Ostkreuz|Erkner|Fangschleuse|Hangelsberg|Fürstenwalde(Spree)|Berkenbrück|Jacobsdorf(Mark)|Pillgram|Frankfurt(Oder)-Rosengarten|Frankfurt(Oder)"/>
+	</s>
+	<s id="-47530352989642192-2612211931-4">
+		<tl f="N" t="p" o="800165" c="RB" n="18169"/>
+		<ar pt="2612211941" pp="4" l="RB23" fb="RB23" ppth="Golm|Potsdam Park Sanssouci|Potsdam Charlottenhof"/>
+		<dp pt="2612211943" pp="4" l="RB23" fb="RB23" ppth="Potsdam Griebnitzsee"/>
+	</s>
+	<s id="-1843217256996335197-2612211935-1">
+		<tl f="N" t="p" o="800165" c="RB" n="18270"/>
+		<dp pt="2612211935" pp="1" l="RB21" fb="RB21" ppth="Potsdam Charlottenhof|Potsdam Park Sanssouci|Golm|Marquardt|Priort|Wustermark|Elstal|Dallgow-Döberitz|Berlin-Staaken|Berlin-Spandau|Berlin Jungfernheide|Berlin Gesundbrunnen"/>
+	</s>
+	<s id="-1958728093294620143-2612211940-2">
+		<tl f="N" t="p" o="800165" c="RB" n="18132"/>
+		<ar pt="2612211944" pp="3" l="RB22" fb="RB22" ppth="Potsdam Griebnitzsee"/>
+		<dp pt="2612211947" pp="3" l="RB22" fb="RB22" ppth="Potsdam Charlottenhof|Potsdam Park Sanssouci|Golm|Potsdam Pirschheide|Saarmund|Ludwigsfelde-Struveshof|Flughafen BER|Königs Wusterhausen"/>
+		<tra t="v" id="-4285470329057367318" ref-from="-3049403395488669153-2612211940" s="a" o="p"/>
+	</s>
+	<s id="-3049403395488669153-2612211940-2">
+		<tl f="N" t="p" o="800165" c="RB" n="18480"/>
+		<ar pt="2612211944" pp="3" l="RB20" fb="RB20" wings="-1958728093294620143-2612211940" ppth="Potsdam Griebnitzsee"/>
+		<dp pt="2612211947" pp="3" l="RB20" fb="RB20" wings="-1958728093294620143-2612211940" ppth="Potsdam Charlottenhof|Potsdam Park Sanssouci|Golm|Marquardt|Priort|Hennigsdorf(b Berlin)|Hohen Neuendorf West|Birkenwerder(b Berlin)|Oranienburg"/>
+		<tra t="v" id="-4285470329057367318" ref-to="-1958728093294620143-2612211940" s="a" o="p"/>
+	</s>
+</timetable>
