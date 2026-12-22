@@ -1,0 +1,106 @@
+<?xml version="1.0" ?>
+<timetable station="Offenburg">
+	<s id="3952514927742044059-2612221242-11">
+		<tl f="F" t="p" o="80" c="ICE" n="375"/>
+		<ar pt="2612221830" pp="1" fb="ICE 375" ppth="Berlin Hbf|Berlin Südkreuz|Halle(Saale)Hbf|Erfurt Hbf|Fulda|Hanau Hbf|Frankfurt(Main)Hbf|Mannheim Hbf|Karlsruhe Hbf|Baden-Baden"/>
+		<dp pt="2612221831" pp="1" fb="ICE 375" ppth="Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Liestal|Olten|Bern|Thun|Spiez|Interlaken West|Interlaken Ost"/>
+	</s>
+	<s id="-7971996062035411059-2612221438-8">
+		<tl f="F" t="p" o="85" c="ICE" n="102"/>
+		<ar pt="2612221827" pp="3" fb="ICE 102" ppth="Chur|Landquart|Sargans|Zürich HB|Basel SBB|Basel Bad Bf|Freiburg(Breisgau) Hbf"/>
+		<dp pt="2612221829" pp="3" fb="ICE 102" ppth="Baden-Baden|Karlsruhe Hbf|Mannheim Hbf|Frankfurt(M) Flughafen Fernbf|Köln Hbf|Düsseldorf Hbf|Duisburg Hbf|Essen Hbf|Bochum Hbf|Dortmund Hbf|Hamm(Westf)Hbf|Gütersloh Hbf|Bielefeld Hbf|Herford|Bad Oeynhausen|Minden(Westf)|Hannover Hbf"/>
+	</s>
+	<s id="-1319256561770637436-2612221632-21">
+		<tl f="N" t="p" o="8006C5" c="RE" n="5334"/>
+		<ar pt="2612221836" pp="5" l="RE7" fb="RE7" ppth="Basel SBB|Basel Bad Bf|Weil am Rhein|Haltingen|Efringen-Kirchen|Bad Bellingen|Schliengen|Müllheim im Markgräflerland|Heitersheim|Bad Krozingen|Schallstadt|Freiburg(Breisgau) Hbf|Denzlingen|Emmendingen|Riegel-Malterdingen|Kenzingen|Herbolzheim(Breisg)|Ringsheim/Europa-Park|Orschweier|Lahr(Schwarzw)"/>
+		<dp pt="2612221840" pp="5" l="RE7" fb="RE7" ppth="Appenweier|Renchen|Achern|Bühl(Baden)|Baden-Baden|Rastatt|Karlsruhe Hbf"/>
+	</s>
+	<s id="8583086337008771208-2612221639-16">
+		<tl f="N" t="p" o="800647" c="RE" n="4730"/>
+		<ar pt="2612221859" pp="6" l="RE2" fb="RE2" ppth="Konstanz|Konstanz-Petershausen|Allensbach|Radolfzell|Singen(Hohentwiel)|Engen|Immendingen|Donaueschingen|Villingen(Schwarzw)|St Georgen(Schwarzw)|Triberg|Hornberg(Schwarzw)|Hausach|Haslach|Gengenbach"/>
+		<dp pt="2612221902" pp="6" l="RE2" fb="RE2" ppth="Appenweier|Renchen|Achern|Bühl(Baden)|Baden-Baden|Rastatt|Karlsruhe Hbf"/>
+	</s>
+	<s id="-1980731663042843565-2612221701-13">
+		<tl f="D" t="p" o="S6" c="SWE" n="87536"/>
+		<ar pt="2612221816" pp="6" l="RS1" fb="RS1" ppth="Freudenstadt Hbf|Alpirsbach|Schiltach Mitte|Schiltach|Halbmeil|Wolfach|Hausach|Haslach|Steinach(Baden)|Biberach(Baden)|Gengenbach|Offenburg Kreisschulzentrum"/>
+	</s>
+	<s id="5538397102070467607-2612221714-14">
+		<tl f="D" t="p" o="S6" c="SWE" n="87379"/>
+		<ar pt="2612221803" pp="7" l="RS2" fb="RS2" tra="-2363892513997562691-2612221811-1" ppth="Bad Griesbach(Schwarzwald)|Bad Peterstal|Löcherberg|Ibach|Oppenau|Ramsbach Birkhof|Ramsbach Höfle|Hubacker|Lautenbach(Baden)|Oberkirch-Köhlersiedlung|Oberkirch|Zusenhofen|Appenweier"/>
+		<tra t="d" id="-3141494227528660942" ref-to="-2363892513997562691-2612221811-1" s="a" o="p"/>
+	</s>
+	<s id="192549098234684695-2612221717-5">
+		<tl f="N" t="p" o="800647" c="RE" n="4742"/>
+		<ar pt="2612221758" pp="3" l="RE2" fb="RE2" ppth="Freiburg(Breisgau) Hbf|Emmendingen|Ringsheim/Europa-Park|Lahr(Schwarzw)"/>
+		<dp pt="2612221802" pp="3" l="RE2" fb="RE2" ppth="Appenweier|Renchen|Achern|Bühl(Baden)|Baden-Baden|Rastatt|Karlsruhe Hbf"/>
+	</s>
+	<s id="5118931609484317740-2612221738-8">
+		<tl f="N" t="p" o="8006C5" c="RE" n="17023"/>
+		<ar pt="2612221825" pp="4" l="RE7" fb="RE7" ppth="Karlsruhe Hbf|Rastatt|Baden-Baden|Bühl(Baden)|Achern|Renchen|Appenweier"/>
+		<dp pt="2612221838" pp="4" l="RE7" fb="RE7" ppth="Lahr(Schwarzw)|Herbolzheim(Breisg)|Kenzingen|Riegel-Malterdingen|Emmendingen|Denzlingen|Freiburg(Breisgau) Hbf|Bad Krozingen|Heitersheim|Müllheim im Markgräflerland|Weil am Rhein|Basel Bad Bf"/>
+	</s>
+	<s id="6101321021892319464-2612221752-5">
+		<tl f="D" t="p" o="S6" c="SWE" n="87449"/>
+		<ar pt="2612221822" pp="2" l="RS4" fb="RS4" pde="Strasbourg" ppth="Kehl|Kork|Legelshurst|Appenweier"/>
+	</s>
+	<s id="-2569697611425168711-2612221800-15">
+		<tl f="N" t="p" o="8006C4" c="RB" n="17126"/>
+		<ar pt="2612221852" pp="2" l="RB26" fb="RB26" pde="Müllheim im Markgräflerland" ppth="Freiburg(Breisgau) Hbf|Gundelfingen(Breisgau)|Denzlingen|Kollmarsreute|Emmendingen|Teningen-Mundingen|Köndringen|Riegel-Malterdingen|Kenzingen|Herbolzheim(Breisg)|Ringsheim/Europa-Park|Orschweier|Lahr(Schwarzw)|Friesenheim(Baden)"/>
+	</s>
+	<s id="6101321021892319464-2612221752-5">
+		<tl f="D" t="p" o="S6" c="SWE" n="87449"/>
+		<ar pt="2612221822" pp="2" l="RS4" fb="RS4" pde="Strasbourg" ppth="Kehl|Kork|Legelshurst|Appenweier"/>
+	</s>
+	<s id="-699914488884553922-2612221805-1">
+		<tl f="D" t="p" o="S6" c="SWE" n="87452"/>
+		<dp pt="2612221805" pp="5" l="RS4" fb="RS4" ppth="Appenweier|Legelshurst|Kork|Kehl|Krimmeri-Meinau|Strasbourg"/>
+	</s>
+	<s id="-2339874425089981239-2612221806-1">
+		<tl f="N" t="p" o="8006C4" c="RB" n="17129"/>
+		<dp pt="2612221806" pp="2" l="RB26" fb="RB26" ppth="Friesenheim(Baden)|Lahr(Schwarzw)|Orschweier|Ringsheim/Europa-Park|Herbolzheim(Breisg)|Kenzingen|Riegel-Malterdingen|Köndringen|Teningen-Mundingen|Emmendingen|Kollmarsreute|Denzlingen|Gundelfingen(Breisgau)|Freiburg(Breisgau) Hbf"/>
+	</s>
+	<s id="-1674819187503185044-2612221808-8">
+		<tl f="N" t="p" o="800647" c="RE" n="4735"/>
+		<ar pt="2612221855" pp="4" l="RE2" fb="RE2" ppth="Karlsruhe Hbf|Rastatt|Baden-Baden|Bühl(Baden)|Achern|Renchen|Appenweier"/>
+		<dp pt="2612221858" pp="4" l="RE2" fb="RE2" ppth="Gengenbach|Haslach|Hausach|Hornberg(Schwarzw)|Triberg|St Georgen(Schwarzw)|Villingen(Schwarzw)|Donaueschingen|Immendingen|Engen|Singen(Hohentwiel)|Radolfzell|Allensbach|Konstanz-Petershausen|Konstanz"/>
+	</s>
+	<s id="-2363892513997562691-2612221811-1">
+		<tl f="D" t="p" o="S6" c="SWE" n="87539"/>
+		<dp pt="2612221811" pp="7" l="RS1" fb="RS1" tra="5538397102070467607-2612221714-14" ppth="Offenburg Kreisschulzentrum|Gengenbach|Biberach(Baden)|Steinach(Baden)|Haslach|Hausach"/>
+		<tra t="d" id="-3141494227528660942" ref-from="5538397102070467607-2612221714-14" s="a" o="p"/>
+	</s>
+	<s id="-8272045774114483423-2612221817-4">
+		<tl f="D" t="p" o="S6" c="SWE" n="87381"/>
+		<ar pt="2612221833" pp="6" l="RS2" fb="RS2" ppth="Oberkirch|Zusenhofen|Appenweier"/>
+	</s>
+	<s id="6002161310336664544-2612221819-7">
+		<tl f="D" t="p" o="S6" c="SWE" n="87538"/>
+		<ar pt="2612221846" pp="7" l="RS1" fb="RS1" tra="-5965563425411842992-2612221857-1" ppth="Hausach|Haslach|Steinach(Baden)|Biberach(Baden)|Gengenbach|Offenburg Kreisschulzentrum"/>
+		<tra t="d" id="8167975673975995010" ref-to="-5965563425411842992-2612221857-1" s="a" o="p"/>
+	</s>
+	<s id="-7025342573325258090-2612221822-5">
+		<tl f="D" t="p" o="S6" c="SWE" n="87451"/>
+		<ar pt="2612221852" pp="5" l="RS4" fb="RS4" pde="Strasbourg" ppth="Kehl|Kork|Legelshurst|Appenweier"/>
+	</s>
+	<s id="-7025342573325258090-2612221822-5">
+		<tl f="D" t="p" o="S6" c="SWE" n="87451"/>
+		<ar pt="2612221852" pp="5" l="RS4" fb="RS4" pde="Strasbourg" ppth="Kehl|Kork|Legelshurst|Appenweier"/>
+	</s>
+	<s id="-2875975469120001900-2612221834-1">
+		<tl f="D" t="p" o="S6" c="SWE" n="88602"/>
+		<dp pt="2612221834" pp="7" l="RS3" fb="RS3" ppth="Appenweier|Renchen|Achern|Kappelrodeck|Ottenhöfen"/>
+	</s>
+	<s id="7497209711040766921-2612221835-1">
+		<tl f="D" t="p" o="S6" c="SWE" n="87454"/>
+		<dp pt="2612221835" pp="2" l="RS4" fb="RS4" ppth="Appenweier|Legelshurst|Kork|Kehl|Krimmeri-Meinau|Strasbourg"/>
+	</s>
+	<s id="5846138654356084650-2612221841-1">
+		<tl f="D" t="p" o="S6" c="SWE" n="87541"/>
+		<dp pt="2612221841" pp="6" l="RS1" fb="RS1" ppth="Offenburg Kreisschulzentrum|Gengenbach|Biberach(Baden)|Steinach(Baden)|Haslach|Hausach|Wolfach|Halbmeil|Schiltach|Schiltach Mitte|Alpirsbach|Freudenstadt Hbf"/>
+	</s>
+	<s id="-5965563425411842992-2612221857-1">
+		<tl f="D" t="p" o="S6" c="SWE" n="87388"/>
+		<dp pt="2612221857" pp="7" l="RS2" fb="RS2" tra="6002161310336664544-2612221819-7" ppth="Appenweier|Zusenhofen|Oberkirch|Oberkirch-Köhlersiedlung|Lautenbach(Baden)|Hubacker|Ramsbach Höfle|Ramsbach Birkhof|Oppenau|Ibach|Löcherberg|Bad Peterstal|Bad Griesbach(Schwarzwald)"/>
+		<tra t="d" id="8167975673975995010" ref-from="6002161310336664544-2612221819-7" s="a" o="p"/>
+	</s>
+</timetable>
