@@ -1,0 +1,71 @@
+<?xml version="1.0" ?>
+<timetable station="Mainz Hbf">
+	<s id="8500911987032616383-2612211856-8">
+		<tl t="p" o="88" c="NJ" n="469"/>
+		<ar pt="2612220022" pp="4a/b" fb="NJ 469" hi="1" ppth="Bruxelles Midi|Bruxelles-Nord|Verviers Central|Aachen Hbf|Köln Hbf|Bonn-Beuel|Koblenz Hbf"/>
+		<dp pt="2612220024" pp="4a/b" fb="NJ 469" hi="1" ppth="Mannheim Hbf|München Ost|Rosenheim|Freilassing|Salzburg Hbf|Linz/Donau Hbf|St.Pölten Hbf|Wien Meidling|Wien Hbf"/>
+	</s>
+	<s id="-3823254010841261196-2612211900-9">
+		<tl t="p" o="84" c="NJ" n="421"/>
+		<ar pt="2612220008" pp="4" fb="NJ 421" wings="8189390973610143032-2612211900" ppth="Amsterdam Centraal|Utrecht Centraal|Arnhem Centraal|Oberhausen Hbf|Düsseldorf Hbf|Köln Hbf|Bonn Hbf|Koblenz Hbf"/>
+		<dp pt="2612220011" pp="4" fb="NJ 421" wings="8189390973610143032-2612211900" ppth="Frankfurt(M) Flughafen Fernbf|Frankfurt(Main)Süd|Würzburg Hbf|Nürnberg Hbf|Ingolstadt Hbf|München Hbf|Rosenheim|Kufstein|Wörgl Hbf|Jenbach|Innsbruck Hbf"/>
+		<tra t="v" id="-3258798206469769509" ref-to="8189390973610143032-2612211900" s="a" o="p"/>
+	</s>
+	<s id="8189390973610143032-2612211900-9">
+		<tl t="p" o="84" c="NJ" n="40421"/>
+		<ar pt="2612220008" pp="4" fb="NJ 40421" ppth="Amsterdam Centraal|Utrecht Centraal|Arnhem Centraal|Oberhausen Hbf|Düsseldorf Hbf|Köln Hbf|Bonn Hbf|Koblenz Hbf"/>
+		<dp pt="2612220011" pp="4" fb="NJ 40421" ppth="Frankfurt(M) Flughafen Fernbf|Frankfurt(Main)Süd|Würzburg Hbf|Nürnberg Hbf|München Ost|Salzburg Hbf|Wels Hbf|Linz/Donau Hbf|St.Pölten Hbf|Wien Meidling|Wien Hbf"/>
+		<tra t="v" id="-3258798206469769509" ref-from="-3823254010841261196-2612211900" s="a" o="p"/>
+	</s>
+	<s id="5351133746540780755-2612212012-9">
+		<tl f="F" t="p" o="80" c="ICE" n="79"/>
+		<ar pt="2612220049" pp="3a/b" fb="ICE 79" ppth="Hamburg Dammtor|Hamburg Hbf|Hannover Hbf|Göttingen|Kassel-Wilhelmshöhe|Fulda|Frankfurt(Main)Hbf|Frankfurt(M) Flughafen Fernbf"/>
+		<dp pt="2612220051" pp="3a/b" fb="ICE 79" ppth="Wiesbaden Hbf"/>
+	</s>
+	<s id="1009515177850501551-2612212247-19">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="24538"/>
+		<ar pt="2612220012" pp="2a" l="RB75" fb="RB75" ppth="Aschaffenburg Hbf|Mainaschaff|Stockstadt(Main)|Babenhausen(Hess)|Hergershausen|Altheim(Hess)|Dieburg|Messel|Darmstadt-Kranichstein|Darmstadt Nord|Darmstadt Hbf|Weiterstadt|Klein Gerau|Groß Gerau|Nauheim(b Gr.Gerau)|Mainz-Bischofsheim|Mainz-Gustavsburg|Mainz Römisches Theater"/>
+		<dp pt="2612220013" pp="2a" l="RB75" fb="RB75" ppth="Wiesbaden Hbf"/>
+	</s>
+	<s id="8503777394879306018-2612212323-3">
+		<tl f="F" t="p" o="80" c="ICE" n="920"/>
+		<ar pt="2612212359" pp="3a/b" fb="ICE 920" ppth="Frankfurt(Main)Hbf|Frankfurt(M) Flughafen Fernbf"/>
+		<dp pt="2612220001" pp="3a/b" fb="ICE 920" ppth="Bingen(Rhein) Hbf|Koblenz Hbf|Andernach|Remagen|Bonn Hbf|Köln Hbf|Düsseldorf Hbf|Düsseldorf Flughafen|Duisburg Hbf|Essen Hbf|Bochum Hbf|Dortmund Hbf|Hamm(Westf)Hbf|Münster(Westf)Hbf|Osnabrück Hbf|Diepholz|Bremen Hbf|Hamburg-Harburg|Hamburg Hbf|Hamburg-Altona"/>
+	</s>
+	<s id="-880810415062774514-2612212328-22">
+		<tl f="S" t="p" o="800528" c="S" n="35880"/>
+		<ar pt="2612220025" pp="1a" l="S8" fb="S8" ppth="Offenbach(Main)Ost|Offenbach(Main) Marktplatz|Offenbach(Main) Ledermuseum|Offenbach(Main) Kaiserlei|Frankfurt(M)Mühlberg|Frankfurt(M)Ostendstraße|Frankfurt(M)Konstablerwache|Frankfurt(M)Hauptwache|Frankfurt(M)Taunusanlage|Frankfurt Hbf (tief)|Frankfurt-Niederrad|Frankfurt am Main - Stadion|Frankfurt(Main)-Gateway Gardens|Frankfurt(M) Flughafen Regionalbf|Kelsterbach|Raunheim|Rüsselsheim|Rüsselsheim Opelwerk|Mainz-Bischofsheim|Mainz-Gustavsburg|Mainz Römisches Theater"/>
+		<dp pt="2612220029" pp="1a" l="S8" fb="S8" ppth="Mainz Nord|Wiesbaden Ost|Wiesbaden Hbf"/>
+	</s>
+	<s id="9052498231267208473-2612212341-9">
+		<tl t="p" o="V6RB" c="vlx" n="29589"/>
+		<ar pt="2612220019" pp="8" l="RB33" fb="RB33" ppth="Bad Kreuznach|Gensingen-Horrweiler|Ockenheim|Gau Algesheim|Ingelheim|Heidesheim(Rheinhess)|Uhlerborn|Budenheim"/>
+	</s>
+	<s id="-3980742219635790362-2612212348-4">
+		<tl f="S" t="p" o="800528" c="S" n="35883"/>
+		<ar pt="2612220000" pp="5a" l="S8" fb="S8" ppth="Wiesbaden Hbf|Wiesbaden Ost|Mainz Nord"/>
+		<dp pt="2612220002" pp="5a" l="S8" fb="S8" ppth="Mainz Römisches Theater|Mainz-Gustavsburg|Mainz-Bischofsheim|Rüsselsheim Opelwerk|Rüsselsheim|Raunheim|Kelsterbach|Frankfurt(M) Flughafen Regionalbf|Frankfurt(Main)-Gateway Gardens|Frankfurt am Main - Stadion|Frankfurt-Niederrad|Frankfurt Hbf (tief)|Frankfurt(M)Taunusanlage|Frankfurt(M)Hauptwache|Frankfurt(M)Konstablerwache|Frankfurt(M)Ostendstraße|Frankfurt(M)Mühlberg|Offenbach(Main) Kaiserlei|Offenbach(Main) Ledermuseum|Offenbach(Main) Marktplatz|Offenbach(Main)Ost"/>
+	</s>
+	<s id="1758682459816229765-2612212358-22">
+		<tl f="S" t="p" o="800528" c="S" n="35882"/>
+		<ar pt="2612220055" pp="1a" l="S8" fb="S8" ppth="Offenbach(Main)Ost|Offenbach(Main) Marktplatz|Offenbach(Main) Ledermuseum|Offenbach(Main) Kaiserlei|Frankfurt(M)Mühlberg|Frankfurt(M)Ostendstraße|Frankfurt(M)Konstablerwache|Frankfurt(M)Hauptwache|Frankfurt(M)Taunusanlage|Frankfurt Hbf (tief)|Frankfurt-Niederrad|Frankfurt am Main - Stadion|Frankfurt(Main)-Gateway Gardens|Frankfurt(M) Flughafen Regionalbf|Kelsterbach|Raunheim|Rüsselsheim|Rüsselsheim Opelwerk|Mainz-Bischofsheim|Mainz-Gustavsburg|Mainz Römisches Theater"/>
+		<dp pt="2612220059" pp="1a" l="S8" fb="S8" ppth="Mainz Nord|Wiesbaden Ost|Wiesbaden Hbf"/>
+	</s>
+	<s id="-4679947521529972973-2612220008-1">
+		<tl f="S" t="p" o="801518" c="S" n="38601"/>
+		<dp pt="2612220008" pp="2a" l="S6" fb="S6" ppth="Mainz Römisches Theater|Mainz-Laubenheim|Bodenheim|Nackenheim|Nierstein|Oppenheim|Dienheim|Guntersblum|Alsheim|Mettenheim|Osthofen|Worms Hbf"/>
+	</s>
+	<s id="-5001783618104495561-2612220010-1">
+		<tl t="p" o="TR" c="TR" n="25350"/>
+		<dp pt="2612220010" pp="11" l="RB26" fb="RB26" ppth="Mainz-Mombach|Budenheim|Uhlerborn|Heidesheim(Rheinhess)|Ingelheim|Gau Algesheim|Bingen-Gaulsheim|Bingen(Rhein) Stadt|Bingen(Rhein) Hbf"/>
+	</s>
+	<s id="5709441247663412535-2612220010-1">
+		<tl t="p" o="V6RB" c="vlx" n="29278"/>
+		<dp pt="2612220010" pp="8" l="RB31" fb="RB31" ppth="Mainz Waggonfabrik|Mainz-Gonsenheim|Mainz-Marienborn|Klein Winternheim-Ober Olm|Nieder Olm|Saulheim|Wörrstadt|Armsheim|Albig|Alzey"/>
+	</s>
+	<s id="6253310933074160155-2612220018-4">
+		<tl f="S" t="p" o="800528" c="S" n="35885"/>
+		<ar pt="2612220030" pp="5a" l="S8" fb="S8" ppth="Wiesbaden Hbf|Wiesbaden Ost|Mainz Nord"/>
+		<dp pt="2612220032" pp="5a" l="S8" fb="S8" ppth="Mainz Römisches Theater|Mainz-Gustavsburg|Mainz-Bischofsheim|Rüsselsheim Opelwerk|Rüsselsheim|Raunheim|Kelsterbach|Frankfurt(M) Flughafen Regionalbf|Frankfurt(Main)-Gateway Gardens|Frankfurt am Main - Stadion|Frankfurt-Niederrad|Frankfurt Hbf (tief)|Frankfurt(M)Taunusanlage|Frankfurt(M)Hauptwache|Frankfurt(M)Konstablerwache|Frankfurt(M)Ostendstraße|Frankfurt(M)Mühlberg|Offenbach(Main) Kaiserlei|Offenbach(Main) Ledermuseum|Offenbach(Main) Marktplatz|Offenbach(Main)Ost"/>
+	</s>
+</timetable>

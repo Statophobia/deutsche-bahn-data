@@ -1,0 +1,49 @@
+<?xml version="1.0" ?>
+<timetable station="Erfurt Hbf">
+	<s id="6920528767594072536-2612211831-11">
+		<tl f="F" t="p" o="54" c="EN" n="40458"/>
+		<ar pt="2612220059" pp="" fb="EN 40458" hi="1" wings="-8572647521164952896-2612211831" ppth="Praha hl.n.|Praha-Holesovice|Usti nad Labem hl.n.|Decin hl.n.|Bad Schandau|Dresden Hbf|Dresden-Neustadt|Riesa|Leipzig Messe|Halle(Saale)Hbf"/>
+		<dp pt="2612220101" pp="" fb="EN 40458" hi="1" wings="-8572647521164952896-2612211831" ppth="Fulda|Darmstadt Hbf|Heidelberg Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="9061541136314528948" ref-to="-8572647521164952896-2612211831" s="a" o="p"/>
+	</s>
+	<s id="-8572647521164952896-2612211831-11">
+		<tl f="F" t="p" o="54" c="EC" n="458"/>
+		<ar pt="2612220059" pp="9" fb="EC 458" ppth="Praha hl.n.|Praha-Holesovice|Usti nad Labem hl.n.|Decin hl.n.|Bad Schandau|Dresden Hbf|Dresden-Neustadt|Riesa|Leipzig Messe|Halle(Saale)Hbf"/>
+		<dp pt="2612220101" pp="9" fb="EC 458" hi="1" ppth="Fulda|Darmstadt Hbf|Heidelberg Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="9061541136314528948" ref-from="6920528767594072536-2612211831" s="a" o="p"/>
+	</s>
+	<s id="3499338043235512572-2612212018-10">
+		<tl f="F" t="p" o="80" c="ICE" n="609"/>
+		<ar pt="2612220040" pp="1" fb="ICE 609" ppth="Hamburg-Altona|Hamburg Dammtor|Hamburg Hbf|Berlin-Spandau|Berlin Hbf|Berlin Südkreuz|Lutherstadt Wittenberg Hbf|Bitterfeld|Leipzig Hbf"/>
+	</s>
+	<s id="7506180915462800781-2612212051-6">
+		<tl f="F" t="p" o="80" c="IC" n="60408"/>
+		<ar pt="2612220059" pp="9" fb="IC 60408" wings="5331894847185138451-2612212051" ppth="Berlin Hbf|Berlin Südkreuz|Lutherstadt Wittenberg Hbf|Bitterfeld|Halle(Saale)Hbf"/>
+		<dp pt="2612220101" pp="9" fb="IC 60408" wings="5331894847185138451-2612212051" ppth="Fulda|Darmstadt Hbf|Heidelberg Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="-2782659964091087758" ref-to="5331894847185138451-2612212051" s="a" o="p"/>
+	</s>
+	<s id="5331894847185138451-2612212051-6">
+		<tl t="p" o="81" c="NJ" n="408"/>
+		<ar pt="2612220059" pp="9" fb="NJ 408" ppth="Berlin Hbf|Berlin Südkreuz|Lutherstadt Wittenberg Hbf|Bitterfeld|Halle(Saale)Hbf"/>
+		<dp pt="2612220101" pp="9" fb="NJ 408" hi="1" ppth="Fulda|Darmstadt Hbf|Heidelberg Hbf|Karlsruhe Hbf|Baden-Baden|Offenburg|Freiburg(Breisgau) Hbf|Basel Bad Bf|Basel SBB|Zürich HB"/>
+		<tra t="v" id="-2782659964091087758" ref-from="7506180915462800781-2612212051" s="a" o="p"/>
+	</s>
+	<s id="6795599129610537782-2612220007-11">
+		<tl f="D" t="p" o="AMRB" c="ABR" n="74640"/>
+		<ar pt="2612220058" pp="3a" l="RB20" fb="RB20" ppth="Naumburg(Saale)Hbf|Bad Kösen|Großheringen|Bad Sulza|Niedertrebra|Apolda|Oßmannstedt|Weimar|Hopfgarten(Weimar)|Vieselbach"/>
+	</s>
+	<s id="-3796177029764269513-2612220009-1">
+		<tl f="D" t="p" o="SB" c="STB" n="81225"/>
+		<dp pt="2612220009" pp="7" l="RB46" fb="RB46" wings="1303923717844056709-2612220009" ppth="Erfurt-Bischleben|Neudietendorf|Sülzenbrücken|Haarhausen|Arnstadt Hbf|Arnstadt Süd|Plaue(Thür)|Martinroda|Geraberg|Elgersburg|Ilmenau-Roda|Ilmenau Pörlitzer Höhe|Ilmenau"/>
+		<tra t="v" id="-7579694237502860914" ref-to="1303923717844056709-2612220009" s="a" o="p" jt="j"/>
+	</s>
+	<s id="1303923717844056709-2612220009-1">
+		<tl f="D" t="p" o="SB" c="STB" n="81289"/>
+		<dp pt="2612220009" pp="7" l="RB44" fb="RB44" ppth="Erfurt-Bischleben|Neudietendorf|Sülzenbrücken|Haarhausen|Arnstadt Hbf|Arnstadt Süd|Plaue(Thür)|Gräfenroda|Dörrberg|Gehlberg|Zella-Mehlis|Suhl|Suhl-Heinrichs|Dietzhausen|Rohr(Thür)|Grimmenthal|Untermaßfeld|Meiningen"/>
+		<tra t="v" id="-7579694237502860914" ref-from="-3796177029764269513-2612220009" s="a" o="p" jt="j"/>
+	</s>
+	<s id="431697781262288527-2612220047-1">
+		<tl f="D" t="p" o="EB" c="EB" n="80915"/>
+		<dp pt="2612220047" pp="3" l="RB21" fb="RB21" ppth="Vieselbach|Hopfgarten(Weimar)|Weimar|Oberweimar|Mellingen(Thür)|Großschwabhausen|Jena West|Jena-Göschwitz"/>
+	</s>
+</timetable>
