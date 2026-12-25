@@ -1,0 +1,86 @@
+<?xml version="1.0" ?>
+<timetable station="Gießen">
+	<s id="1486447814106764313-2612250817-4">
+		<tl f="D" t="p" o="K4RE" c="HLB" n="15126"/>
+		<ar pt="2612250900" pp="1" l="RE99" fb="RE99" wings="4254217593813575356-2612250817" ppth="Frankfurt(Main)Hbf|Frankfurt(Main)West|Friedberg(Hess)"/>
+		<dp pt="2612250908" pp="1" l="RE99" fb="RE99" ppth="Wetzlar|Herborn(Dillkr)|Dillenburg|Haiger|Siegen Hbf"/>
+		<tra t="v" id="-3594760008317299914" ref-to="4254217593813575356-2612250817" s="a" o="p" jt="s"/>
+	</s>
+	<s id="4254217593813575356-2612250817-4">
+		<tl f="D" t="p" o="K4RE" c="HLB" n="15006"/>
+		<ar pt="2612250900" pp="1" l="RE98" fb="RE98" ppth="Frankfurt(Main)Hbf|Frankfurt(Main)West|Friedberg(Hess)"/>
+		<dp pt="2612250902" pp="1" l="RE98" fb="RE98" ppth="Marburg(Lahn)|Kirchhain(Bz Kassel)|Stadtallendorf|Neustadt(Kr Marburg)|Treysa|Borken(Hess)|Wabern(Bz Kassel)|Kassel-Wilhelmshöhe|Kassel Hbf"/>
+		<tra t="v" id="-3594760008317299914" ref-from="1486447814106764313-2612250817" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-4999582036478520738-2612250819-10">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="29352"/>
+		<ar pt="2612250916" pp="14" l="RB45" fb="RB45" ppth="Alsfeld(Oberhess)|Zell-Romrod|Ehringshausen(Oberhess)|Burg-u. Nieder Gemünden|Mücke(Hess)|Grünberg(Oberhess)|Reiskirchen(Kr Gi)|Großen Buseck|Gießen Licher Str"/>
+	</s>
+	<s id="-5259891829179048699-2612250823-18">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="29409"/>
+		<ar pt="2612250938" pp="14" l="RB45" fb="RB45" ppth="Limburg(Lahn)|Eschhofen|Kerkerbach|Runkel|Villmar|Arfurt(Lahn)|Aumenau|Fürfurt|Gräveneck|Weilburg|Löhnberg|Stockhausen(Lahn)|Leun/Braunfels|Solms|Albshausen|Wetzlar|Dutenhofen(Wetzlar)"/>
+	</s>
+	<s id="357216455508944088-2612250823-10">
+		<tl f="N" t="p" o="8005MW" c="RE" n="4155"/>
+		<ar pt="2612250954" pp="3" l="RE30" fb="RE30" ppth="Kassel Hbf|Kassel-Wilhelmshöhe|Wabern(Bz Kassel)|Borken(Hess)|Treysa|Neustadt(Kr Marburg)|Stadtallendorf|Kirchhain(Bz Kassel)|Marburg(Lahn)"/>
+		<dp pt="2612250956" pp="3" l="RE30" fb="RE30" ppth="Friedberg(Hess)|Frankfurt(Main)West|Frankfurt(Main)Hbf"/>
+	</s>
+	<s id="2176206511841937257-2612250832-13">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="24747"/>
+		<ar pt="2612250915" pp="4" l="RB41" fb="RB41" ppth="Kirchhain(Bz Kassel)|Anzefahr|Bürgeln|Cölbe|Marburg(Lahn)|Marburg Süd|Niederweimar|Niederwalgern|Fronhausen(Lahn)|Friedelhausen|Lollar|Gießen Oswaldsgarten"/>
+	</s>
+	<s id="2973216063340214300-2612250833-11">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="24608"/>
+		<ar pt="2612250926" pp="3" l="RB37" fb="RB37" ppth="Frankfurt(Main)Hbf|Frankfurt(Main)West|Bad Vilbel|Friedberg(Hess)|Bad Nauheim|Ostheim(b Butzbach)|Butzbach|Kirch Göns|Lang Göns|Großen Linden"/>
+	</s>
+	<s id="-159827292794610900-2612250845-5">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="29056"/>
+		<ar pt="2612250917" pp="" l="RB46" fb="RB46" ppth="Hungen|Lich(Oberhess)|Garbenteich|Gießen Erdkauter Weg"/>
+	</s>
+	<s id="-1297812944017753260-2612250849-6">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="24706"/>
+		<ar pt="2612250934" pp="1" l="RB41" fb="RB41" wings="-8533204907889789375-2612250849" ppth="Frankfurt(Main)Hbf|Frankfurt(Main)West|Friedberg(Hess)|Bad Nauheim|Butzbach"/>
+		<dp pt="2612250939" pp="1" l="RB41" fb="RB41" ppth="Gießen Oswaldsgarten|Lollar|Friedelhausen|Fronhausen(Lahn)|Niederwalgern|Niederweimar|Marburg Süd|Marburg(Lahn)"/>
+		<tra t="v" id="-4836401744784865078" ref-to="-8533204907889789375-2612250849" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-8533204907889789375-2612250849-6">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="24806"/>
+		<ar pt="2612250934" pp="1" l="RB42" fb="RB42" ppth="Frankfurt(Main)Hbf|Frankfurt(Main)West|Friedberg(Hess)|Bad Nauheim|Butzbach"/>
+		<dp pt="2612250940" pp="1" l="RB42" fb="RB42" ppth="Dutenhofen(Wetzlar)|Wetzlar|Aßlar|Werdorf|Ehringshausen(Kr Wetzlar)|Katzenfurt|Edingen(Wetzlar)|Sinn|Herborn(Dillkr)|Burg(Dillkr) Nord|Niederscheld(Dillkr)Süd|Dillenburg|Sechshelden|Haiger|Rodenbach(Dillkr)|Dillbrecht|Wilnsdorf-Rudersdorf|Siegen Hbf"/>
+		<tra t="v" id="-4836401744784865078" ref-from="-1297812944017753260-2612250849" s="a" o="p" jt="s"/>
+	</s>
+	<s id="-4746601975893891304-2612250904-3">
+		<tl f="F" t="p" o="80" c="ICE" n="2374"/>
+		<ar pt="2612250949" pp="2" fb="ICE 2374" ppth="Frankfurt(Main)Hbf|Friedberg(Hess)"/>
+		<dp pt="2612250951" pp="2" fb="ICE 2374" ppth="Marburg(Lahn)|Treysa|Wabern(Bz Kassel)|Kassel-Wilhelmshöhe|Hannover Hbf|Lüneburg|Hamburg Hbf|Itzehoe|Heide(Holst)|Husum|Niebüll|Westerland(Sylt)"/>
+	</s>
+	<s id="4254973027519373413-2612250906-3">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="24847"/>
+		<ar pt="2612250919" pp="4" l="RB42" fb="RB42" ppth="Wetzlar|Dutenhofen(Wetzlar)"/>
+		<dp pt="2612250924" pp="4" l="RB42" fb="RB42" ppth="Butzbach|Bad Nauheim|Friedberg(Hess)|Frankfurt(Main)West|Frankfurt(Main)Hbf"/>
+	</s>
+	<s id="-7686001575487320046-2612250913-1">
+		<tl f="N" t="p" o="801526" c="RE" n="4282"/>
+		<dp pt="2612250913" pp="13" l="RE25" fb="RE25" ppth="Wetzlar|Weilburg|Limburg(Lahn)|Diez|Nassau(Lahn)|Bad Ems|Niederlahnstein|Koblenz Hbf"/>
+	</s>
+	<s id="7208748299522453867-2612250924-1">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="29412"/>
+		<dp pt="2612250924" pp="14" l="RB45" fb="RB45" ppth="Dutenhofen(Wetzlar)|Wetzlar|Albshausen|Solms|Leun/Braunfels|Stockhausen(Lahn)|Löhnberg|Weilburg|Gräveneck|Fürfurt|Aumenau|Arfurt(Lahn)|Villmar|Runkel|Kerkerbach|Eschhofen|Limburg(Lahn)"/>
+	</s>
+	<s id="-7662386276844413563-2612250932-1">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="24611"/>
+		<dp pt="2612250932" pp="5" l="RB37" fb="RB37" ppth="Großen Linden|Lang Göns|Kirch Göns|Butzbach|Ostheim(b Butzbach)|Bad Nauheim|Friedberg(Hess)|Bad Vilbel|Frankfurt(Main)West|Frankfurt(Main)Hbf"/>
+	</s>
+	<s id="6410510078427877516-2612250942-2">
+		<tl f="D" t="p" o="K4RE" c="HLB" n="15051"/>
+		<ar pt="2612250952" pp="11" l="RE24" fb="RE24" ppth="Wetzlar"/>
+	</s>
+	<s id="-8511647244445570306-2612250947-1">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="29317"/>
+		<dp pt="2612250947" pp="11" l="RB45" fb="RB45" ppth="Gießen Licher Str|Großen Buseck|Reiskirchen(Kr Gi)|Grünberg(Oberhess)|Mücke(Hess)|Burg-u. Nieder Gemünden|Ehringshausen(Oberhess)|Zell-Romrod|Alsfeld(Oberhess)|Lauterbach(Hess)Nord|Angersbach|Bad Salzschlirf|Großenlüder|Oberbimbach|Fulda"/>
+	</s>
+	<s id="-2607251814847045040-2612250950-1">
+		<tl f="D" t="p" o="K4RB" c="HLB" n="29059"/>
+		<dp pt="2612250950" pp="" l="RB46" fb="RB46" ppth="Gießen Erdkauter Weg|Garbenteich|Lich(Oberhess)|Hungen"/>
+	</s>
+</timetable>
