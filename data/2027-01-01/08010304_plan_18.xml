@@ -1,0 +1,82 @@
+<?xml version="1.0" ?>
+<timetable station="Rostock Hbf">
+	<s id="-2543008509222161707-2701010845-17">
+		<tl f="F" t="p" o="80" c="ICE" n="690"/>
+		<ar pt="2701011836" pp="3" fb="ICE 690" ppth="München Hbf|München-Pasing|Augsburg Hbf|Ulm Hbf|Stuttgart Hbf|Mannheim Hbf|Frankfurt(Main)Hbf|Fulda|Eisenach Hbf|Erfurt Hbf|Leipzig Hbf|Lutherstadt Wittenberg Hbf|Berlin Südkreuz|Berlin Hbf|Berlin Gesundbrunnen|Waren(Müritz)"/>
+		<dp pt="2701011842" pp="3" fb="ICE 690" ppth="Warnemünde"/>
+	</s>
+	<s id="-8383510629709959657-2701011642-16">
+		<tl f="N" t="p" o="800156" c="RB" n="13131"/>
+		<ar pt="2701011751" pp="11" l="RB11" fb="RB11" ppth="Wismar|Hornstorf|Kalsow|Steinhausen-Neuburg|Hagebök|Teschow|Neubukow|Sandhagen(b Bad Dob)|Kröpelin|Reddelich|Bad Doberan|Althof|Parkentin|Groß Schwaß|Rostock Thierfelder Str."/>
+		<dp pt="2701011802" pp="11" l="RB11" fb="RB11" ppth="Roggentin|Broderstorf|Groß Lüsewitz|Sanitz(b Rostock)|Tessin West|Tessin"/>
+	</s>
+	<s id="-5986250745294872837-2701011706-6">
+		<tl f="D" t="p" o="OWRE" c="OE" n="63992"/>
+		<ar pt="2701011824" pp="10" l="RE50" fb="RE50" ppth="Neustrelitz Hbf|Kratzeburg|Waren(Müritz)|Langhagen|Güstrow"/>
+	</s>
+	<s id="6495696309644166488-2701011714-7">
+		<tl f="N" t="p" o="800156" c="RB" n="13132"/>
+		<ar pt="2701011747" pp="10" l="RB11" fb="RB11" ppth="Tessin|Tessin West|Sanitz(b Rostock)|Groß Lüsewitz|Broderstorf|Roggentin"/>
+		<dp pt="2701011806" pp="10" l="RB11" fb="RB11" ppth="Rostock Thierfelder Str.|Groß Schwaß|Parkentin|Althof|Bad Doberan|Reddelich|Kröpelin|Sandhagen(b Bad Dob)|Neubukow|Teschow|Hagebök|Steinhausen-Neuburg|Kalsow|Hornstorf|Wismar"/>
+	</s>
+	<s id="5194758811148430015-2701011742-16">
+		<tl f="N" t="p" o="800156" c="RB" n="13133"/>
+		<ar pt="2701011851" pp="11" l="RB11" fb="RB11" ppth="Wismar|Hornstorf|Kalsow|Steinhausen-Neuburg|Hagebök|Teschow|Neubukow|Sandhagen(b Bad Dob)|Kröpelin|Reddelich|Bad Doberan|Althof|Parkentin|Groß Schwaß|Rostock Thierfelder Str."/>
+		<dp pt="2701011902" pp="11" l="RB11" fb="RB11" ppth="Roggentin|Broderstorf|Groß Lüsewitz|Sanitz(b Rostock)|Tessin West|Tessin"/>
+	</s>
+	<s id="-2218370783540656927-2701011749-10">
+		<tl f="S" t="p" o="800156" c="S" n="33427"/>
+		<ar pt="2701011811" pp="2" l="S2" fb="S2" ppth="Warnemünde|Warnemünde Werft|Rostock-Lichtenhagen|Rostock-Lütten Klein|Rostock-Evershagen|Rostock-Marienehe|Rostock-Bramow|Rostock Holbeinplatz|Rostock Parkstraße"/>
+	</s>
+	<s id="8883652730926797595-2701011754-2">
+		<tl f="F" t="p" o="80" c="IC" n="2275"/>
+		<ar pt="2701011815" pp="3" fb="IC 2275" ppth="Warnemünde"/>
+		<dp pt="2701011820" pp="3" fb="IC 2275" ppth="Waren(Müritz)|Neustrelitz Hbf|Oranienburg|Berlin Gesundbrunnen|Berlin Hbf|Berlin Südkreuz|Flughafen BER|Elsterwerda|Dresden-Neustadt|Dresden Hbf"/>
+	</s>
+	<s id="3012608651240645244-2701011803-9">
+		<tl f="N" t="p" o="800156" c="RB" n="13244"/>
+		<ar pt="2701011840" pp="4" l="RB12" fb="RB12" ppth="Graal-Müritz|Graal-Müritz Koppelweg|Rostock-Torfbrücke|Rövershagen|Rövershagen Karls Erlebnisdorf|Mönchhagen|Bentwisch|Rostock-Kassebohm"/>
+	</s>
+	<s id="5250693174813802124-2701011806-1">
+		<tl f="S" t="p" o="800156" c="S" n="33467"/>
+		<dp pt="2701011806" pp="2" l="S3" fb="S3" ppth="Kavelstorf|Scharstorf|Kronskamp|Laage(Meckl)|Subzin-Liessow|Plaaz|Priemerburg|Güstrow"/>
+	</s>
+	<s id="-2235475115367385920-2701011807-1">
+		<tl f="S" t="p" o="800156" c="S" n="33388"/>
+		<dp pt="2701011807" pp="1" l="S1" fb="S1" ppth="Rostock Parkstraße|Rostock Holbeinplatz|Rostock-Bramow|Rostock-Marienehe|Rostock-Evershagen|Rostock-Lütten Klein|Rostock-Lichtenhagen|Warnemünde Werft|Warnemünde"/>
+	</s>
+	<s id="-4651091680957662997-2701011808-1">
+		<tl f="N" t="p" o="800155" c="RE" n="4316"/>
+		<dp pt="2701011808" pp="7" l="RE1" fb="RE1" ppth="Schwaan|Bützow|Blankenberg(Meckl)|Ventschow|Bad Kleinen|Schwerin Hbf|Schwerin Mitte|Schwerin Süd|Holthusen|Hagenow Land|Pritzier|Brahlstorf|Boizenburg(Elbe)|Schwanheide|Büchen|Müssen|Schwarzenbek|Hamburg-Bergedorf|Hamburg Hbf"/>
+	</s>
+	<s id="-1603431646474314770-2701011809-10">
+		<tl f="S" t="p" o="800156" c="S" n="33533"/>
+		<ar pt="2701011831" pp="2" l="S1" fb="S1" ppth="Warnemünde|Warnemünde Werft|Rostock-Lichtenhagen|Rostock-Lütten Klein|Rostock-Evershagen|Rostock-Marienehe|Rostock-Bramow|Rostock Holbeinplatz|Rostock Parkstraße"/>
+	</s>
+	<s id="6893089989310714913-2701011814-8">
+		<tl f="S" t="p" o="800156" c="S" n="33426"/>
+		<ar pt="2701011844" pp="1" l="S2" fb="S2" ppth="Güstrow|Lüssow(Meckl)|Mistorf|Schwaan|Huckstorf|Pölchow|Papendorf"/>
+		<dp pt="2701011847" pp="1" l="S2" fb="S2" ppth="Rostock Parkstraße|Rostock Holbeinplatz|Rostock-Bramow|Rostock-Marienehe|Rostock-Evershagen|Rostock-Lütten Klein|Rostock-Lichtenhagen|Warnemünde Werft|Warnemünde"/>
+	</s>
+	<s id="2010615375919347411-2701011814-7">
+		<tl f="N" t="p" o="800156" c="RB" n="13134"/>
+		<ar pt="2701011847" pp="10" l="RB11" fb="RB11" ppth="Tessin|Tessin West|Sanitz(b Rostock)|Groß Lüsewitz|Broderstorf|Roggentin"/>
+		<dp pt="2701011906" pp="10" l="RB11" fb="RB11" ppth="Rostock Thierfelder Str.|Groß Schwaß|Parkentin|Althof|Bad Doberan|Reddelich|Kröpelin|Sandhagen(b Bad Dob)|Neubukow|Teschow|Hagebök|Steinhausen-Neuburg|Kalsow|Hornstorf|Wismar"/>
+	</s>
+	<s id="8595409384286240929-2701011817-1">
+		<tl f="N" t="p" o="800156" c="RB" n="13247"/>
+		<dp pt="2701011817" pp="9" l="RB12" fb="RB12" ppth="Rostock-Kassebohm|Bentwisch|Mönchhagen|Rövershagen Karls Erlebnisdorf|Rövershagen|Rostock-Torfbrücke|Graal-Müritz Koppelweg|Graal-Müritz"/>
+	</s>
+	<s id="3002040199715161235-2701011827-1">
+		<tl f="S" t="p" o="800156" c="S" n="33390"/>
+		<dp pt="2701011827" pp="2" l="S1" fb="S1" ppth="Rostock Parkstraße|Rostock Holbeinplatz|Rostock-Bramow|Rostock-Marienehe|Rostock-Evershagen|Rostock-Lütten Klein|Rostock-Lichtenhagen|Warnemünde Werft|Warnemünde"/>
+	</s>
+	<s id="5925021046513679425-2701011829-10">
+		<tl f="S" t="p" o="800156" c="S" n="33535"/>
+		<ar pt="2701011851" pp="1" l="S1" fb="S1" ppth="Warnemünde|Warnemünde Werft|Rostock-Lichtenhagen|Rostock-Lütten Klein|Rostock-Evershagen|Rostock-Marienehe|Rostock-Bramow|Rostock Holbeinplatz|Rostock Parkstraße"/>
+	</s>
+	<s id="8691778266180455341-2701011834-1">
+		<tl f="N" t="p" o="800158" c="RE" n="4367"/>
+		<dp pt="2701011834" pp="8" l="RE5" fb="RE5" ppth="Güstrow|Langhagen|Waren(Müritz)|Kratzeburg|Neustrelitz Hbf|Fürstenberg(Havel)|Dannenwalde(Gransee)|Gransee|Oranienburg|Berlin Gesundbrunnen|Berlin Hbf|Berlin Potsdamer Platz|Berlin Südkreuz"/>
+	</s>
+</timetable>
